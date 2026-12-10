@@ -59,3 +59,33 @@ key_binder:
 
 punctuator:
   import_preset: default
+  # 英文标点（顶层=半角态）：所有标点直接输出英文符号
+  ",": {commit: ","}
+  ".": {commit: "."}
+  "?": {commit: "?"}
+  "!": {commit: "!"}
+  ":": {commit: ":"}
+  ";": {commit: ";"}
+  "'": {pair: ["'", "'"]}
+  '"': {pair: ['"', '"']}
+  "(": {pair: ["(", ")"]}
+  "[": {pair: ["[", "]"]}
+  "{": {pair: ["{", "}"]}
+  "-": {commit: "-"}
+  "_": {commit: "_"}
+  "/": {commit: "/"}
+  "\\": {commit: "\\"}
+  "@": {commit: "@"}
+  "#": {commit: "#"}
+  "$": {commit: "$"}
+  "%": {commit: "%"}
+  "^": {commit: "^"}
+  "&": {commit: "&"}
+  "*": {commit: "*"}
+  "+": {commit: "+"}
+  "=": {commit: "="}
+  "~": {commit: "~"}
+  "`": {commit: "`"}
+  "<": {commit: "<"}
+  ">": {commit: ">"}
+  "|": {commit: "|"}
