@@ -8,4 +8,6 @@ sort: by_weight
 import_tables:
   - cn_dicts/wanxiang/wanxiang_a
   - cn_dicts/wanxiang/wanxiang_b
+  - cn_dicts/wanxiang/wanxiang_c
+  - cn_dicts/wanxiang/wanxiang_d
 ...

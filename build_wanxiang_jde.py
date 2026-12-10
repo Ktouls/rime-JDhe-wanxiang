@@ -15,6 +15,7 @@ def parse_args():
     ap.add_argument("--jdhe", default=os.environ.get("JDHE_DIR", "."), help="简单鹤方案仓库根目录")
     ap.add_argument("--wanxiang", default=os.environ.get("WX_DIR", "../rime-wanxiang-data"), help="万象数据仓库根目录")
     ap.add_argument("--out", default=os.environ.get("OUT_DIR", "."), help="输出仓库根目录（按 out/cn_dicts/wanxiang/ 写入）")
+    ap.add_argument("--rime-ice", default=os.environ.get("RIME_ICE_DIR", "../rime-ice"), help="雾凇拼音(rime-ice)仓库根目录")
     return ap.parse_args()
 
 def parse_dict(path):
@@ -40,6 +41,8 @@ def parse_dict(path):
                     weight = int(parts[2].strip())
                 except ValueError:
                     weight = None
+            elif len(parts) == 2 and parts[1].strip().isdigit():
+                weight = int(parts[1].strip())
             rows.append((word, code, weight))
     return rows
 
@@ -50,10 +53,15 @@ WX_FILES = [
     "dicts/fangyan.dict.yaml", "dicts/taifeng.dict.yaml", "dicts/mixed.dict.yaml",
     "dicts/cuoyin.dict.yaml", "dicts/duoyin.dict.yaml",
 ]
+# 雾凇拼音（iDvel/rime-ice）词库：跳过 8105/41448 单字表
+RIME_ICE_FILES = [
+    "cn_dicts/base.dict.yaml", "cn_dicts/ext.dict.yaml",
+    "cn_dicts/tencent.dict.yaml", "cn_dicts/others.dict.yaml",
+]
 
 def main():
     args = parse_args()
-    JDHE_DIR, WX_DIR, OUT = args.jdhe, args.wanxiang, args.out
+    JDHE_DIR, WX_DIR, OUT, RIME_ICE_DIR = args.jdhe, args.wanxiang, args.out, args.rime_ice
 
     jde_rows = parse_dict(os.path.join(JDHE_DIR, "cn_dicts/jde/jde.dict.yaml"))
     ext_rows = parse_dict(os.path.join(JDHE_DIR, "cn_dicts/jde/jde_ext.dict.yaml"))
@@ -66,19 +74,28 @@ def main():
     print(f"[简单鹤] 词条={len(jde_words)} 单字={len(char_code)} 编码={len(jde_codes)}")
 
     wx_words = {}
-    for rel in WX_FILES:
-        rows = parse_dict(os.path.join(WX_DIR, rel))
-        add = 0
-        for w, c, wt in rows:
-            if not w or len(w) < 2:
+
+    def load_source(files, base_dir, label):
+        for rel in files:
+            path = os.path.join(base_dir, rel)
+            if not os.path.exists(path):
+                print(f"[{label}] 跳过缺失: {rel}")
                 continue
-            if w in wx_words:
-                if wt and (wx_words[w] is None or wt > wx_words[w]):
-                    wx_words[w] = wt
-            else:
-                wx_words[w] = wt; add += 1
-        print(f"[万象] {os.path.basename(rel)}: +{add} (累计 {len(wx_words)})")
-    print(f"[万象] 合计={len(wx_words)}")
+            rows = parse_dict(path)
+            add = 0
+            for w, c, wt in rows:
+                if not w or len(w) < 2:
+                    continue
+                if w in wx_words:
+                    if wt and (wx_words[w] is None or wt > wx_words[w]):
+                        wx_words[w] = wt
+                else:
+                    wx_words[w] = wt; add += 1
+            print(f"[{label}] {os.path.basename(rel)}: +{add} (累计 {len(wx_words)})")
+
+    load_source(WX_FILES, WX_DIR, "万象")
+    load_source(RIME_ICE_FILES, RIME_ICE_DIR, "rime-ice")
+    print(f"[补充池] 合计候选词={len(wx_words)}")
 
     def gen_code(word):
         n = len(word)
@@ -109,9 +126,11 @@ def main():
 
     print(f"[统计] 重复={stats['dup_in_jde']} 缺字={stats['missing_char']} 冲突={stats['code_conflict']} 补充={len(extra)}")
 
-    high = [(w, c, wt) for (w, c, wt) in extra if wt >= -OFFSET + 100]
-    low = [(w, c, wt) for (w, c, wt) in extra if wt < -OFFSET + 100]
-    print(f"[分档] 高频={len(high)} 低频={len(low)}")
+    a_rows = [(w, c, wt) for (w, c, wt) in extra if wt >= -OFFSET + 1000]
+    b_rows = [(w, c, wt) for (w, c, wt) in extra if -OFFSET + 300 <= wt < -OFFSET + 1000]
+    c_rows = [(w, c, wt) for (w, c, wt) in extra if -OFFSET + 100 <= wt < -OFFSET + 300]
+    d_rows = [(w, c, wt) for (w, c, wt) in extra if wt < -OFFSET + 100]
+    print(f"[分档] a(>=1000)={len(a_rows)} b(300-999)={len(b_rows)} c(100-299)={len(c_rows)} d(<100)={len(d_rows)}")
 
     OUTDIR = os.path.join(OUT, "cn_dicts/wanxiang")
     os.makedirs(OUTDIR, exist_ok=True)
@@ -128,8 +147,10 @@ def main():
                 f.write(f"{w}\t{c}\t{wt}\n")
         print(f"[输出] {path} {len(rows)} 行 {os.path.getsize(path)/1024/1024:.1f} MB")
 
-    write_dict(os.path.join(OUTDIR, "wanxiang_a.dict.yaml"), "wanxiang_a", high)
-    write_dict(os.path.join(OUTDIR, "wanxiang_b.dict.yaml"), "wanxiang_b", low)
+    write_dict(os.path.join(OUTDIR, "wanxiang_a.dict.yaml"), "wanxiang_a", a_rows)
+    write_dict(os.path.join(OUTDIR, "wanxiang_b.dict.yaml"), "wanxiang_b", b_rows)
+    write_dict(os.path.join(OUTDIR, "wanxiang_c.dict.yaml"), "wanxiang_c", c_rows)
+    write_dict(os.path.join(OUTDIR, "wanxiang_d.dict.yaml"), "wanxiang_d", d_rows)
     # 壳（保留兼容；当前 jde_fixed 直接 import a/b）
     with open(os.path.join(OUTDIR, "wanxiang_extra.dict.yaml"), "w", encoding="utf-8") as f:
         f.write("# Rime dictionary: wanxiang_extra\n# encoding: utf-8\n")
@@ -137,7 +158,7 @@ def main():
         f.write("name: wanxiang_extra\n")
         f.write('version: "2026-12-11"\n')
         f.write("sort: by_weight\n")
-        f.write("import_tables:\n  - cn_dicts/wanxiang/wanxiang_a\n  - cn_dicts/wanxiang/wanxiang_b\n...\n")
+        f.write("import_tables:\n  - cn_dicts/wanxiang/wanxiang_a\n  - cn_dicts/wanxiang/wanxiang_b\n  - cn_dicts/wanxiang/wanxiang_c\n  - cn_dicts/wanxiang/wanxiang_d\n...\n")
     print("完成。")
 
 if __name__ == "__main__":

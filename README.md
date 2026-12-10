@@ -11,7 +11,7 @@
 ## 特点
 
 - 简单鹤原方案完整保留：字词避重、简词、魔然 Lua、拆分注释、拼音/部件反查、整句等全部原样
-- 补充约 **198 万**词条（来自万象：基础词库、地名、名人、艺人、化学、药品、医学、动植物、诗词等）
+- 补充约 **288 万**词条（来自万象：基础词库、地名、名人、艺人、化学、药品、医学、动植物、诗词等 + 雾凇拼音 rime-ice：基础/扩展/腾讯词向量等）
 - 补充词编码由简单鹤单字主码按规则自动生成，与简单鹤编码风格一致
 - **权重为负值**：打码时先出简单鹤原词，补充词排在其后；补充词内部按万象词频排序
 - 去重：简单鹤已有的词、以及缺字的词不重复补充（约 2260 个含生僻字的词跳过）
@@ -30,9 +30,11 @@
 | 词库 | 说明 |
 |---|---|
 | `cn_dicts/jde/jde`、`jde_ext`、`my_user` | 简单鹤原有词库（原样保留，约 19.9 万词条） |
-| `cn_dicts/wanxiang/wanxiang_a` | 万象补充（词频 ≥100，约 94 万） |
-| `cn_dicts/wanxiang/wanxiang_b` | 万象补充（词频 <100，约 104 万） |
-| `cn_dicts/wanxiang/wanxiang_extra` | 备用壳（当前 `jde_fixed` 直接导入 a/b，避免两层嵌套 import；Rime 客户端对嵌套 import 兼容性不一） |
+| `cn_dicts/wanxiang/wanxiang_a` | 补充词库 a 档（词频 ≥1000，约 17 万） |
+| `cn_dicts/wanxiang/wanxiang_b` | 补充词库 b 档（词频 300-999，约 60 万） |
+| `cn_dicts/wanxiang/wanxiang_c` | 补充词库 c 档（词频 100-299，约 122 万） |
+| `cn_dicts/wanxiang/wanxiang_d` | 补充词库 d 档（词频 <100，约 89 万） |
+| `cn_dicts/wanxiang/wanxiang_extra` | 备用壳（当前 `jde_fixed` 直接导入 a/b/c/d，避免两层嵌套 import） |
 
 补充词库由 `build_wanxiang_jde.py` 生成：解析简单鹤单字主码 → 遍历万象词库去重/缺字过滤 → 按规则生成编码 → 权重 = 词频 − 10,000,000。
 
@@ -40,7 +42,7 @@
 
 ## 自动跟随万象更新
 
-万象词库上游是 [amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data)。**自动更新直接跟踪官方 amzxyz**，不依赖任何 fork 镜像。
+数据源两个：万象词库 [amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data) 和雾凇拼音 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)。**自动更新直接跟踪这两个官方仓库**，不依赖任何 fork 镜像。
 
 本仓库内置 GitHub Actions（`.github/workflows/update-wanxiang.yml`）：
 

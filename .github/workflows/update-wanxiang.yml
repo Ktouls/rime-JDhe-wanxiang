@@ -29,9 +29,14 @@ jobs:
           git clone --depth 1 https://github.com/amzxyz/rime-wanxiang-data.git /tmp/wanxiang
           cd /tmp/wanxiang && git log -1 --format='commit: %H %s'
 
-      - name: 重新生成万象补充词库（简单鹤编码）
+      - name: 拉取雾凇拼音词库（iDvel/rime-ice）
         run: |
-          python3 build_wanxiang_jde.py --jdhe . --wanxiang /tmp/wanxiang --out .
+          git clone --depth 1 https://github.com/iDvel/rime-ice.git /tmp/rime-ice
+          cd /tmp/rime-ice && git log -1 --format='commit: %H %s'
+
+      - name: 重新生成补充词库（简单鹤编码）
+        run: |
+          python3 build_wanxiang_jde.py --jdhe . --wanxiang /tmp/wanxiang --rime-ice /tmp/rime-ice --out .
 
       - name: 检查并提交变化
         run: |
