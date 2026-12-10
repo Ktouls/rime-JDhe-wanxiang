@@ -16,6 +16,7 @@ schema:
     - jdh_sentence
     - jde_pinyin
     - radical_pinyin
+    - english
 
 switches:
   - name: ascii_mode
@@ -31,6 +32,7 @@ engine:
   processors:
     - lua_processor@*chaifen_toggle
     - lua_processor@*moran_pin*pin_processor
+    - lua_processor@english_processor
     - ascii_composer
     - recognizer
     - key_binder
@@ -40,6 +42,7 @@ engine:
     - navigator
     - express_editor
   segmentors:
+    - lua_segmentor@english_segmentor
     - ascii_segmentor
     - matcher
     - affix_segmentor@pinyin_lookup
@@ -49,8 +52,10 @@ engine:
     - fallback_segmentor
   translators:
     - punct_translator
+    - table_translator@translator
     - table_translator@pinyin_lookup
     - table_translator@radical_lookup
+    - table_translator@melt_eng
     - lua_translator@*moran_express_translator@with_reorder
     - lua_translator@*moran_pin*panacea_translator
   filters:
@@ -59,6 +64,7 @@ engine:
     - lua_filter@*moran_hint_filter
     - reverse_lookup_filter@jde_rev
     - lua_filter@*moran_pin*pin_filter
+    - lua_filter@english_filter
     - simplifier@chaifen
     - uniquifier
 
@@ -67,6 +73,23 @@ speller:
   initials: 'zyxwvutsrqponmlkjihgfedcba`'
   delimiter: " '"
   max_code_length: 32
+
+# 英文输入（中/英切换，En 模式打英文单词；由 english_processor/segmentor/filter 接管）
+translator:
+  dictionary: english
+  enable_completion: true
+  enable_sentence: false
+  enable_user_dict: false
+  delimiter: ""
+  used_punct: "-.'"
+  wildcard: "`~"
+
+english:
+  num_selection: false
+  fold_comments: true
+  used_punct: "-.'"
+  wildcard: "`~"
+  page_size: 8
 
 # 固定码表翻译器（挂载上游 v9.3 简单鹤码表 jde_fixed）
 fixed:
