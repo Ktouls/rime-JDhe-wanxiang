@@ -27,11 +27,15 @@ switches:
     states: [ 不拆, 扌斥 ]
   - name: inflexible
     reset: 1
+  - name: context_reorder
+    reset: 1
+    states: [ 上下文关, 上下文开 ]
 
 engine:
   processors:
     - lua_processor@*chaifen_toggle
     - lua_processor@*moran_pin*pin_processor
+    - lua_processor@*wanxiang.context_reorder*P
     - ascii_composer
     - recognizer
     - key_binder
@@ -61,6 +65,7 @@ engine:
     - lua_filter@*moran_hint_filter
     - reverse_lookup_filter@jde_rev
     - lua_filter@*moran_pin*pin_filter
+    - lua_filter@*wanxiang.context_reorder*F
     - simplifier@chaifen
     - uniquifier
 
@@ -120,7 +125,7 @@ moran:
     enable: true
     show_hint: true
     suffix: "o"
-    enable_word: false
+    enable_word: true
     enable_word_defer: 1
     enable_word_delay: 200
   enable_aux_hint: false
@@ -199,3 +204,8 @@ punctuator:
   import_preset: default
   half_shape:
     '"': {pair: ["“", "”"]}
+
+# 上下文调频：学习真实上屏习惯（1-Gram/2-Gram），常用词越用越靠前
+context_reorder:
+  db_name: context_reorder
+  context_timeout: 5000
