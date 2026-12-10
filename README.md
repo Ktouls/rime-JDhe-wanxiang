@@ -38,6 +38,18 @@
 
 > **部署提示**：Rime 客户端（如小狐狸）按文件时间戳判断是否重编词库。用 zip 解压时源文件时间戳可能比旧 `build/` 产物还早，导致不重新编译。更新词库后请确保 `build/` 里的旧产物被删除（或在客户端点「重新部署」强制重编），否则补充词不会生效。
 
+## 自动跟随万象更新
+
+万象词库（[amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data)）已 fork 到 [Ktouls/rime-wanxiang-data](https://github.com/Ktouls/rime-wanxiang-data) 作为上游镜像。
+
+本仓库内置 GitHub Actions（`.github/workflows/update-wanxiang.yml`）：
+
+- **每天北京时间 04:00** 自动拉取上游最新词库，重新生成 `wanxiang_a/b` 补充词库，有变化就自动提交
+- 也可在仓库 **Actions 页面手动触发**（Run workflow），可选强制提交
+- 上游词库更新后，无需手动操作，仓库会自动跟上
+
+> 若想立即同步一次，进入 Actions → 「自动跟随万象词库更新」→ Run workflow。
+
 ## 安装
 
 1. 把本仓库全部文件放进 Rime 用户目录（如 Android 上小狐狸、同文、仓、CyIME 等的 rime 目录）
