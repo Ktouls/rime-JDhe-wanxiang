@@ -180,3 +180,9 @@ jde_rev:
   comment_format:
     - 'xform/^.*?\[([^]]+)\]([a-z]+).*$/[$1·$2]/'
     - 'xform/^[a-z]+$//'
+
+# 标点：中英文引号成对（“ ” / " "）
+punctuator:
+  import_preset: default
+  half_shape:
+    '"': {pair: ["“", "”"]}
