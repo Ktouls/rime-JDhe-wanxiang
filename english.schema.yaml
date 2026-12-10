@@ -8,8 +8,8 @@ schema:
 
 switches:
   - name: ascii_mode
-    reset: 1
-    states: [ 候选, 直输 ]
+    reset: 0
+    states: [ 单词, 直输 ]
   - name: ascii_punct
     reset: 1
     states: [ 。，, ．， ]
