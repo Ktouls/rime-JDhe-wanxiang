@@ -32,9 +32,11 @@
 | `cn_dicts/jde/jde`、`jde_ext`、`my_user` | 简单鹤原有词库（原样保留，约 19.9 万词条） |
 | `cn_dicts/wanxiang/wanxiang_a` | 万象补充（词频 ≥100，约 94 万） |
 | `cn_dicts/wanxiang/wanxiang_b` | 万象补充（词频 <100，约 104 万） |
-| `cn_dicts/wanxiang/wanxiang_extra` | 补充词库总入口（`import_tables` 引入上面两个） |
+| `cn_dicts/wanxiang/wanxiang_extra` | 备用壳（当前 `jde_fixed` 直接导入 a/b，避免两层嵌套 import；Rime 客户端对嵌套 import 兼容性不一） |
 
 补充词库由 `build_wanxiang_jde.py` 生成：解析简单鹤单字主码 → 遍历万象词库去重/缺字过滤 → 按规则生成编码 → 权重 = 词频 − 10,000,000。
+
+> **部署提示**：Rime 客户端（如小狐狸）按文件时间戳判断是否重编词库。用 zip 解压时源文件时间戳可能比旧 `build/` 产物还早，导致不重新编译。更新词库后请确保 `build/` 里的旧产物被删除（或在客户端点「重新部署」强制重编），否则补充词不会生效。
 
 ## 安装
 

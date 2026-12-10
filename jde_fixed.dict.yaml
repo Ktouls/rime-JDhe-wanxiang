@@ -13,7 +13,8 @@ import_tables:
   - cn_dicts/jde/jde                   
   - cn_dicts/my_user          # 用户词组 
   - cn_dicts/jde/jde_ext      # 扩展字集
-  - cn_dicts/wanxiang/wanxiang_extra  # 万象补充词库（简单鹤编码自动生成，负权重排在原词之后）
+  - cn_dicts/wanxiang/wanxiang_a  # 万象补充词库（高频，负权重排在原词之后）
+  - cn_dicts/wanxiang/wanxiang_b  # 万象补充词库（低频）
 
   # ---------------------------------------  
 columns:
