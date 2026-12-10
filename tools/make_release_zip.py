@@ -53,6 +53,9 @@ FILES = [
     "cn_dicts/wanxiang/wanxiang_extra.dict.yaml",
     "cn_dicts/wanxiang/wanxiang_a.dict.yaml",
     "cn_dicts/wanxiang/wanxiang_b.dict.yaml",
+    "cn_dicts/wanxiang/wanxiang_c.dict.yaml",
+    "cn_dicts/wanxiang/wanxiang_d.dict.yaml",
+    "hot_words.dict.yaml",
 ]
 
 PACKAGES = [
