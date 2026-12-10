@@ -11,7 +11,7 @@
 ## 特点
 
 - 简单鹤原方案完整保留：字词避重、简词、魔然 Lua、拆分注释、拼音/部件反查、整句等全部原样
-- 补充约 **288 万**词条（来自万象：基础词库、地名、名人、艺人、化学、药品、医学、动植物、诗词等 + 雾凇拼音 rime-ice：基础/扩展/腾讯词向量等）
+- 补充约 **288 万**词条（万象：基础词库/地名/名人/化学/医学/动植物/诗词等；雾凇拼音 rime-ice：基础/扩展/腾讯词向量等；小鹤音形：搜狗热词）
 - 补充词编码由简单鹤单字主码按规则自动生成，与简单鹤编码风格一致
 - **权重为负值**：打码时先出简单鹤原词，补充词排在其后；补充词内部按万象词频排序
 - 去重：简单鹤已有的词、以及缺字的词不重复补充（约 2260 个含生僻字的词跳过）
@@ -42,7 +42,7 @@
 
 ## 自动跟随万象更新
 
-数据源两个：万象词库 [amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data) 和雾凇拼音 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)。**自动更新直接跟踪这两个官方仓库**，不依赖任何 fork 镜像。
+数据源三个：万象 [amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data)、雾凇拼音 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)、小鹤音形 [boomker/Rime-flyhe-dict](https://github.com/boomker/Rime-flyhe-dict)（仅取搜狗热词，长尾/股票不纳入）。**自动更新直接跟踪这三个官方仓库**，不依赖任何 fork 镜像。
 
 本仓库内置 GitHub Actions（`.github/workflows/update-wanxiang.yml`）：
 

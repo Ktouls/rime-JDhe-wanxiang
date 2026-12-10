@@ -34,9 +34,14 @@ jobs:
           git clone --depth 1 https://github.com/iDvel/rime-ice.git /tmp/rime-ice
           cd /tmp/rime-ice && git log -1 --format='commit: %H %s'
 
+      - name: 拉取小鹤音形词库（boomker/Rime-flyhe-dict）
+        run: |
+          git clone --depth 1 https://github.com/boomker/Rime-flyhe-dict.git /tmp/flyhe
+          cd /tmp/flyhe && git log -1 --format='commit: %H %s'
+
       - name: 重新生成补充词库（简单鹤编码）
         run: |
-          python3 build_wanxiang_jde.py --jdhe . --wanxiang /tmp/wanxiang --rime-ice /tmp/rime-ice --out .
+          python3 build_wanxiang_jde.py --jdhe . --wanxiang /tmp/wanxiang --rime-ice /tmp/rime-ice --flyhe /tmp/flyhe --out .
 
       - name: 检查并提交变化
         run: |

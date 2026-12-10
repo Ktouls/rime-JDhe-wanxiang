@@ -16,6 +16,7 @@ def parse_args():
     ap.add_argument("--wanxiang", default=os.environ.get("WX_DIR", "../rime-wanxiang-data"), help="万象数据仓库根目录")
     ap.add_argument("--out", default=os.environ.get("OUT_DIR", "."), help="输出仓库根目录（按 out/cn_dicts/wanxiang/ 写入）")
     ap.add_argument("--rime-ice", default=os.environ.get("RIME_ICE_DIR", "../rime-ice"), help="雾凇拼音(rime-ice)仓库根目录")
+    ap.add_argument("--flyhe", default=os.environ.get("FLYHE_DIR", "../Rime-flyhe-dict"), help="小鹤音形词库(Rime-flyhe-dict)仓库根目录")
     return ap.parse_args()
 
 def parse_dict(path):
@@ -58,10 +59,16 @@ RIME_ICE_FILES = [
     "cn_dicts/base.dict.yaml", "cn_dicts/ext.dict.yaml",
     "cn_dicts/tencent.dict.yaml", "cn_dicts/others.dict.yaml",
 ]
+# 小鹤音形词库（boomker/Rime-flyhe-dict）：只取高质量部分
+# 只取 sghot=搜狗热词；stock=股票（用户不需要）、ext1-5/zhwiki 是 500 万+ 词频 1 的长尾词，
+# 全量会让词库膨胀到 178MB+ 且手机端无法编译，故不纳入
+FLYHE_FILES = [
+    "flypy_sghot.dict.yaml",
+]
 
 def main():
     args = parse_args()
-    JDHE_DIR, WX_DIR, OUT, RIME_ICE_DIR = args.jdhe, args.wanxiang, args.out, args.rime_ice
+    JDHE_DIR, WX_DIR, OUT, RIME_ICE_DIR, FLYHE_DIR = args.jdhe, args.wanxiang, args.out, args.rime_ice, args.flyhe
 
     jde_rows = parse_dict(os.path.join(JDHE_DIR, "cn_dicts/jde/jde.dict.yaml"))
     ext_rows = parse_dict(os.path.join(JDHE_DIR, "cn_dicts/jde/jde_ext.dict.yaml"))
@@ -95,6 +102,7 @@ def main():
 
     load_source(WX_FILES, WX_DIR, "万象")
     load_source(RIME_ICE_FILES, RIME_ICE_DIR, "rime-ice")
+    load_source(FLYHE_FILES, FLYHE_DIR, "flyhe")
     print(f"[补充池] 合计候选词={len(wx_words)}")
 
     def gen_code(word):
