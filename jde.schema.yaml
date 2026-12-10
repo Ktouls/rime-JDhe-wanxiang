@@ -16,7 +16,6 @@ schema:
     - jdh_sentence
     - jde_pinyin
     - radical_pinyin
-    - english
 
 switches:
   - name: ascii_mode
@@ -32,7 +31,6 @@ engine:
   processors:
     - lua_processor@*chaifen_toggle
     - lua_processor@*moran_pin*pin_processor
-    - lua_processor@switch_processor
     - ascii_composer
     - recognizer
     - key_binder
