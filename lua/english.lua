@@ -134,6 +134,7 @@ local function english()
 									end):lower() .. "$"
 			preedit.w = #preedit.a > 2
 			segmentation.input = preedit.l
+			segmentation:change_tag("eng")
 		end
 		return true
 	end
