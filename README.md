@@ -40,7 +40,9 @@
 
 ## 自动跟随万象更新
 
-万象词库（[amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data)）已 fork 到 [Ktouls/rime-wanxiang-data](https://github.com/Ktouls/rime-wanxiang-data) 作为上游镜像。
+万象词库上游是 [amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data)（另 fork 了一份镜像 [Ktouls/rime-wanxiang-data](https://github.com/Ktouls/rime-wanxiang-data) 作备份）。
+
+**自动更新直接跟踪官方 amzxyz**——不依赖 fork 是否同步，所以即使你不更新自己的 fork，也不会跟丢。
 
 本仓库内置 GitHub Actions（`.github/workflows/update-wanxiang.yml`）：
 
