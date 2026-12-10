@@ -1,6 +1,6 @@
 # Rime dictionary: wanxiang_extra
 # encoding: utf-8
-# 万象补充词库总入口（import 高低频两个子库）
+# 万象补充词库总入口（备用；当前 jde_fixed 直接导入 a/b）
 ---
 name: wanxiang_extra
 version: "2026-12-11"
