@@ -44,6 +44,13 @@ jobs:
           git clone --depth 1 https://github.com/ximeiorg/rime-wbpy-full.git /tmp/rime-wbpy-full
           cp /tmp/rime-wbpy-full/english.dict.yaml english.dict.yaml
           cp /tmp/rime-wbpy-full/english.schema.yaml english.schema.yaml
+          # 中英键切方案时无人翻 ascii_mode，强制默认候选态（reset:0），否则切过去是直输态打不出词
+          python3 -c "
+p='english.schema.yaml'
+s=open(p,encoding='utf-8').read()
+s=s.replace('  - name: ascii_mode\n    reset: 1\n    states: [ 候选, 直输 ]', '  - name: ascii_mode\n    reset: 0\n    states: [ 候选, 直输 ]')
+open(p,'w',encoding='utf-8').write(s)
+"
           # english_spacing.lua 在仓库中缺失，用随包固定的副本（本仓库 lua/english_spacing.lua）
 
       - name: 重新生成补充词库（简单鹤编码）
