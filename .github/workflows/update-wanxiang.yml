@@ -39,36 +39,10 @@ jobs:
           git clone --depth 1 https://github.com/boomker/Rime-flyhe-dict.git /tmp/flyhe
           cd /tmp/flyhe && git log -1 --format='commit: %H %s'
 
-      - name: 拉取英文词库（BlindingDark/rime-easy-en，74万词，大语料词频排序）
+      - name: 拉取英文词库（BlindingDark/rime-easy-en + 专有名词）
         run: |
           git clone --depth 1 https://github.com/BlindingDark/rime-easy-en.git /tmp/easy-en
-          python3 -c "
-src='/tmp/easy-en/easy_en.dict.yaml'
-lines=open(src,encoding='utf-8').read().split('
-')
-idx=next(i for i,l in enumerate(lines) if l.strip()=='...')
-out=['# Rime dictionary: english','# encoding: utf-8','# 来源：BlindingDark/rime-easy-en','---','name: english','version: "2026-12-11"','sort: by_weight','use_preset_vocabulary: false','...']
-open('english.dict.yaml','w',encoding='utf-8').write('
-'.join(out+lines[idx+1:]))
-"
-          # 合并专有名词（GitHub/ChatGPT/Gemini 等品牌/IT 词，通用词典不收）
-          python3 -c "
-p='english.dict.yaml'
-lines=open(p,encoding='utf-8').read().split('\n')
-idx=next(i for i,l in enumerate(lines) if l.strip()=='...')
-header,body=lines[:idx+1],lines[idx+1:]
-exist={}
-for l in body:
-    if '\t' in l: exist[l.split('\t')[0].strip().lower()]=l
-extra=[]
-for w in [x.strip() for x in open('tools/proper_nouns.txt') if x.strip()]:
-    for v in {w, w.capitalize(), w.lower(), w.upper()}:
-        if v.lower() in exist: continue
-        exist[v.lower()]=v+'\t'+v.lower()+'\t900300'
-        extra.append(v+'\t'+v.lower()+'\t900300')
-open(p,'w',encoding='utf-8').write('\n'.join(header+body+extra))
-print('专有名词补充:', len(extra))
-"
+          python3 tools/build_english_final.py --easy-en /tmp/easy-en --out english.dict.yaml
           # english.schema.yaml / english_spacing.lua 用本仓库固定版本（ascii_mode reset:0 + 自动空格）
 
       - name: 重新生成补充词库（简单鹤编码）
