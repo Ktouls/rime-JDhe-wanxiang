@@ -1,0 +1,16 @@
+# 万象智能全拼词库（配合语法模型）
+# encoding: utf-8
+---
+name: wanxiang_smart
+version: "LTS"
+sort: by_weight
+use_preset_vocabulary: false
+import_tables:
+  - cn_dicts/wxsmart/dicts/zi
+  - cn_dicts/wxsmart/dicts/jichu
+  - cn_dicts/wxsmart/dicts/cuoyin
+  - cn_dicts/wxsmart/dicts/duoyin
+  - cn_dicts/wxsmart/dicts/diming
+  - cn_dicts/wxsmart/dicts/mingren
+  - cn_dicts/wxsmart/dicts/yiren
+...

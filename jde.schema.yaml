@@ -209,3 +209,13 @@ punctuator:
 context_reorder:
   db_name: context_reorder
   context_timeout: 5000
+
+# 语法模型：提升整句候选的合理性（万象 48GB 语料模型）
+grammar:
+  language: wanxiang-lts-zh-hans
+  collocation_max_length: 6
+  collocation_min_length: 2
+  collocation_penalty: -14
+  non_collocation_penalty: -6
+  weak_collocation_penalty: -100
+  rear_penalty: -18

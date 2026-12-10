@@ -1,0 +1,67 @@
+# 万象智能整句方案（实验版）：全拼输入 + 语法模型
+# 用于验证 librime 语法模型能否在小狐狸加载并改善候选
+schema:
+  schema_id: wanxiang_smart
+  name: 万象智能
+  version: "1.0"
+  author:
+    - amzxyz (词库与模型)
+  description: |
+    万象全拼词库 + 48GB 语法模型，智能整句候选。
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [ 中文, En ]
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - script_translator
+  filters:
+    - uniquifier
+
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  delimiter: " '"
+  max_code_length: 32
+  # 全拼输入（词库与语法模型均为全拼音节）
+
+translator:
+  dictionary: wanxiang_smart
+  prism: wanxiang_smart
+  enable_completion: true
+  enable_sentence: true
+  enable_user_dict: false
+  initial_quality: 3
+  core_word_length: 4
+  max_word_length: 7
+  max_homophones: 8
+  spelling_hints: 0
+
+grammar:
+  language: wanxiang-lts-zh-hans
+  collocation_max_length: 6
+  collocation_min_length: 2
+  collocation_penalty: -14
+  non_collocation_penalty: -6
+  weak_collocation_penalty: -100
+  rear_penalty: -18
+
+punctuator:
+  import_preset: default
