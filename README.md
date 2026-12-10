@@ -40,6 +40,16 @@
 
 > **部署提示**：Rime 客户端（如小狐狸）按文件时间戳判断是否重编词库。用 zip 解压时源文件时间戳可能比旧 `build/` 产物还早，导致不重新编译。更新词库后请确保 `build/` 里的旧产物被删除（或在客户端点「重新部署」强制重编），否则补充词不会生效。
 
+## 英文输入（English 方案）
+
+仓库内置独立英文方案 **English**（`english.schema.yaml` + `english.dict.yaml`，约 5.8 万词，来源 [rime-english](https://github.com/sdadonkey/rime-english) / ECDICT）。
+
+- 部署后在方案选单选择「English」即可当英文键盘用
+- 输入字母出英文单词候选（前缀补全），例如打 `hel` 出 `hello`
+- 词库由自动更新每天从上游重新生成
+
+说明：简单鹤是形码方案（字母即字码），**中文整句里混入英文单词会与形码冲突**，所以没有做中英混输；需要英文时切换到 English 方案。
+
 ## 自动跟随万象更新
 
 数据源三个：万象 [amzxyz/rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data)、雾凇拼音 [iDvel/rime-ice](https://github.com/iDvel/rime-ice)、小鹤音形 [boomker/Rime-flyhe-dict](https://github.com/boomker/Rime-flyhe-dict)（仅取搜狗热词，长尾/股票不纳入）。**自动更新直接跟踪这三个官方仓库**，不依赖任何 fork 镜像。
