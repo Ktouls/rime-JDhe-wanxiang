@@ -1,0 +1,11 @@
+# Rime dictionary: wanxiang_extra
+# encoding: utf-8
+# 万象补充词库总入口（import 高低频两个子库）
+---
+name: wanxiang_extra
+version: "2026-12-11"
+sort: by_weight
+import_tables:
+  - cn_dicts/wanxiang/wanxiang_a
+  - cn_dicts/wanxiang/wanxiang_b
+...

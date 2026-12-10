@@ -1,0 +1,7 @@
+# Trime / 同文（以及键灵 Keyspirit，Trime 式主题，待实机验证）
+# 放到 Rime 用户目录根，命名为 trime.custom.yaml；若已有同名文件请只合并 patch 段。
+# 字体 ChaiPUA.ttf 随方案附带，放在用户目录 fonts/ 下（值只写文件名，不带路径）。
+patch:
+  "style/comment_font": ChaiPUA.ttf
+  # 可选：注释字号，若嫌字根注释太小可打开
+  # "style/comment_text_size": 13

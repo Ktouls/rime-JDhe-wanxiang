@@ -1,0 +1,7 @@
+# CyIME 专用：放到 Rime 用户目录根，命名为 xime.custom.yaml。
+# 这是 CyIME 的应用层用户配置（字段级覆盖内置 xime.yaml）。
+# 若你已有自己的 xime.custom.yaml，只合并下面三行，切勿整文件覆盖。
+# 字体 ChaiPUA.ttf 随方案附带，放在用户目录 fonts/ 下。
+keyboard:
+  fonts:
+    comment_font: fonts/ChaiPUA.ttf
