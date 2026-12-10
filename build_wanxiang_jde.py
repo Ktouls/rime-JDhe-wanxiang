@@ -17,6 +17,8 @@ def parse_args():
     ap.add_argument("--out", default=os.environ.get("OUT_DIR", "."), help="输出仓库根目录（按 out/cn_dicts/wanxiang/ 写入）")
     ap.add_argument("--rime-ice", default=os.environ.get("RIME_ICE_DIR", "../rime-ice"), help="雾凇拼音(rime-ice)仓库根目录")
     ap.add_argument("--flyhe", default=os.environ.get("FLYHE_DIR", "../Rime-flyhe-dict"), help="小鹤音形词库(Rime-flyhe-dict)仓库根目录")
+    ap.add_argument("--hot-api", default=os.environ.get("HOT_API", "https://v2.xxapi.cn/api/douyinhot"), help="网络热榜 API（抖音，失败自动尝试百度热搜）；传空字符串禁用")
+    ap.add_argument("--hot-history", default=os.environ.get("HOT_HISTORY", os.path.join(".", "hot_words.dict.yaml")), help="热词累积表路径（跨天累积，不重复）")
     return ap.parse_args()
 
 def parse_dict(path):
@@ -59,6 +61,73 @@ RIME_ICE_FILES = [
     "cn_dicts/base.dict.yaml", "cn_dicts/ext.dict.yaml",
     "cn_dicts/tencent.dict.yaml", "cn_dicts/others.dict.yaml",
 ]
+def load_hot_api(url):
+    """调用网络热榜 API，返回词列表；失败返回空列表。"""
+    if not url:
+        return []
+    import urllib.request
+    import json as _json
+    for u in [url, "https://v2.xxapi.cn/api/baiduhot"]:
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = _json.load(r)
+            items = data.get("data", []) if isinstance(data, dict) else []
+            words = []
+            for it in items:
+                if not isinstance(it, dict):
+                    continue
+                w = it.get("word") or it.get("desc") or ""
+                if w:
+                    words.append(w.strip())
+            if words:
+                print(f"[热榜] {u} 获取 {len(words)} 条")
+                return words
+        except Exception as e:
+            print(f"[热榜] {u} 失败（尝试下一个）: {e}")
+    return []
+
+
+def load_history(path):
+    """读取热词累积表（词\t词频），返回 dict。"""
+    words = {}
+    if not path or not os.path.exists(path):
+        return words
+    with open(path, encoding="utf-8") as f:
+        in_body = False
+        for line in f:
+            line = line.rstrip("\n")
+            if line == "...":
+                in_body = True
+                continue
+            if not in_body or not line or line.startswith("#"):
+                continue
+            parts = line.split("\t")
+            if len(parts) >= 1 and parts[0].strip():
+                wt = 100
+                if len(parts) > 1 and parts[1].strip().isdigit():
+                    wt = int(parts[1].strip())
+                words[parts[0].strip()] = wt
+    return words
+
+
+def save_history(path, words):
+    """保存热词累积表。"""
+    if not path:
+        return
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("# 网络热词累积表（抖音热榜/百度热搜 + 搜狗网络新词）\n")
+        f.write("# 由自动更新每日累积，不直接导入方案；热词按简单鹤规则生成编码后进入 wanxiang_a-d\n")
+        f.write("---\n")
+        f.write("name: hot_words\n")
+        f.write('version: "2026-12-11"\n')
+        f.write("sort: by_weight\n...\n")
+        for w in sorted(words):
+            f.write(f"{w}\t{words[w]}\n")
+    print(f"[历史] 已保存 {len(words)} 条热词到 {path}")
+
+
 # 小鹤音形词库（boomker/Rime-flyhe-dict）：只取高质量部分
 # 只取 sghot=搜狗热词；stock=股票（用户不需要）、ext1-5/zhwiki 是 500 万+ 词频 1 的长尾词，
 # 全量会让词库膨胀到 178MB+ 且手机端无法编译，故不纳入
@@ -103,6 +172,30 @@ def main():
     load_source(WX_FILES, WX_DIR, "万象")
     load_source(RIME_ICE_FILES, RIME_ICE_DIR, "rime-ice")
     load_source(FLYHE_FILES, FLYHE_DIR, "flyhe")
+
+    # 搜狗热词（Rime-flyhe-dict 每日转码产物）词集
+    sghot_words = set()
+    sghot_path = os.path.join(FLYHE_DIR, "flypy_sghot.dict.yaml")
+    if os.path.exists(sghot_path):
+        for w, c, wt in parse_dict(sghot_path):
+            if w and len(w) >= 2:
+                sghot_words.add(w)
+
+    # 抖音/百度热搜直连
+    hot_words = set()
+    for w in load_hot_api(args.hot_api):
+        if w and len(w) >= 2:
+            hot_words.add(w)
+
+    # 历史累积热词
+    history = load_history(args.hot_history)
+    for w in history:
+        if len(w) >= 2:
+            wx_words.setdefault(w, history[w])
+    # 本次热词进入补充池（词频 200，略高于搜狗热词的 100）
+    for w in (hot_words | sghot_words):
+        wx_words.setdefault(w, 200)
+    print(f"[热词] 搜狗转码 {len(sghot_words)} + 热搜 {len(hot_words)} + 历史 {len(history)}")
     print(f"[补充池] 合计候选词={len(wx_words)}")
 
     def gen_code(word):
@@ -159,6 +252,14 @@ def main():
     write_dict(os.path.join(OUTDIR, "wanxiang_b.dict.yaml"), "wanxiang_b", b_rows)
     write_dict(os.path.join(OUTDIR, "wanxiang_c.dict.yaml"), "wanxiang_c", c_rows)
     write_dict(os.path.join(OUTDIR, "wanxiang_d.dict.yaml"), "wanxiang_d", d_rows)
+
+    # 热词累积（旧历史 ∪ 搜狗转码 ∪ 热搜）
+    merged_history = dict(history)
+    for w in sghot_words:
+        merged_history.setdefault(w, 100)
+    for w in hot_words:
+        merged_history.setdefault(w, 200)
+    save_history(args.hot_history, merged_history)
     # 壳（保留兼容；当前 jde_fixed 直接 import a/b）
     with open(os.path.join(OUTDIR, "wanxiang_extra.dict.yaml"), "w", encoding="utf-8") as f:
         f.write("# Rime dictionary: wanxiang_extra\n# encoding: utf-8\n")

@@ -47,7 +47,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cn_dicts/wanxiang/
+          git add cn_dicts/wanxiang/ hot_words.dict.yaml
           if git diff --cached --quiet && [ "${{ github.event.inputs.force }}" != "true" ]; then
             echo "词库无变化，跳过提交"
           else
