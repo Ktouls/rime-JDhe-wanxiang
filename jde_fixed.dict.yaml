@@ -13,10 +13,6 @@ import_tables:
   - cn_dicts/jde/jde                   
   - cn_dicts/my_user          # 用户词组 
   - cn_dicts/jde/jde_ext      # 扩展字集
-  - cn_dicts/wanxiang/wanxiang_a  # 补充词库 a 档（词频≥1000）
-  - cn_dicts/wanxiang/wanxiang_b  # 补充词库 b 档（词频300-999）
-  - cn_dicts/wanxiang/wanxiang_c  # 补充词库 c 档（词频100-299）
-  - cn_dicts/wanxiang/wanxiang_d  # 补充词库 d 档（词频<100）
 
   # ---------------------------------------  
 columns:

@@ -16,6 +16,7 @@ schema:
     - jdh_sentence
     - jde_pinyin
     - radical_pinyin
+    - jde_extra
 
 switches:
   - name: ascii_mode
@@ -53,6 +54,7 @@ engine:
     - table_translator@radical_lookup
     - lua_translator@*moran_express_translator@with_reorder
     - lua_translator@*moran_pin*panacea_translator
+    - table_translator@extra
   filters:
     - lua_filter@*moran_reorder_filter
     - lua_filter@*moran_ijrq_filter
@@ -67,6 +69,17 @@ speller:
   initials: 'zyxwvutsrqponmlkjihgfedcba`'
   delimiter: " '"
   max_code_length: 32
+
+# 补充词独立翻译器（低优先级：排在精确原词与整句补全之后）
+extra:
+  dictionary: jde_extra
+  enable_encoder: false
+  enable_sentence: false
+  enable_completion: false
+  enable_user_dict: false
+  initial_quality: 0.1
+  comment_format:
+    - xform/^.*$//
 
 # 固定码表翻译器（挂载上游 v9.3 简单鹤码表 jde_fixed）
 fixed:

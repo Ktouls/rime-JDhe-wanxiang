@@ -21,6 +21,8 @@ FILES = [
     "jde.schema.yaml",
     "jde_fixed.schema.yaml",
     "jde_fixed.dict.yaml",
+    "jde_extra.dict.yaml",
+    "jde_extra.schema.yaml",
     "jdh_sentence.schema.yaml",
     "jdh_sentence.dict.yaml",
     "jde_pinyin.schema.yaml",

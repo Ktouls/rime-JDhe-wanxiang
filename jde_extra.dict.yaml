@@ -1,0 +1,12 @@
+# Rime dictionary: jde_extra（万象等补充词，独立翻译器低优先级）
+# encoding: utf-8
+---
+name: jde_extra
+version: "2026-12-11"
+sort: by_weight
+import_tables:
+  - cn_dicts/wanxiang/wanxiang_a
+  - cn_dicts/wanxiang/wanxiang_b
+  - cn_dicts/wanxiang/wanxiang_c
+  - cn_dicts/wanxiang/wanxiang_d
+...
