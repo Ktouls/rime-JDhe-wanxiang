@@ -1,15 +1,24 @@
-# English 英文单词方案（照搬 CyIME/Xime 商店 english 方案的实现）
-# 秘密：ascii_mode reset:1 / states:[候选,直输]，出候选态=ascii_mode=0
-# 中英键(toggle ascii_mode)按下：直输(1) <-> 候选(0)
+# Rime schema settings
+# encoding: utf-8
+#
+# 纯英文方案：默认直输（字母/标点直接上屏）；地球键切到「候选」时
+# 用 english.dict.yaml 出英文单词候选（table_translator）。
+# 选中本方案即进入英文键盘，并在新输入会话中保持。
+
 schema:
   schema_id: english
-  name: English
+  name: "English"
   version: "1.1"
+  description: |
+    纯英文输入：默认直输；切到候选模式后可按词库补全英文单词。
 
 switches:
   - name: ascii_mode
-    reset: 0
-    states: [ 单词, 直输 ]
+    reset: 1
+    states: [ 候选, 直输 ]
+  - name: english_spacing
+    reset: 1
+    states: [ 空格关, 空格开 ]
   - name: ascii_punct
     reset: 1
     states: [ 。，, ．， ]
@@ -32,7 +41,7 @@ engine:
     - table_translator
     - punct_translator
   filters:
-    - uniquifier
+    - lua_filter@*english_spacing
 
 translator:
   dictionary: english
@@ -44,3 +53,9 @@ translator:
 speller:
   alphabet: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
   delimiter: " '"
+
+key_binder:
+  import_preset: default
+
+punctuator:
+  import_preset: default
