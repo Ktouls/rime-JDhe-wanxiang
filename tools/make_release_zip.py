@@ -98,5 +98,15 @@ def main():
                 assert z.read(top + "/" + rel), rel
 
 
+def print_model_hint():
+    print("\n" + "=" * 60)
+    print("提示：整句语法模型 wanxiang-lts-zh-hans.gram (366MB) 未包含在 zip 中。")
+    print("如需整句智能，请下载并放到 Rime 用户目录根目录：")
+    print("  https://github.com/amzxyz/rime-wanxiang-data/releases/download/LTS/wanxiang-lts-zh-hans.gram")
+    print("放好后重新部署。没有它不影响其它功能。")
+    print("=" * 60)
+
+
 if __name__ == "__main__":
     main()
+    print_model_hint()
