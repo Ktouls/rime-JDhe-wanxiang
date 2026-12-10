@@ -1,23 +1,22 @@
-# 英文单词输入方案（纯配置，不依赖 lua，兼容所有 Rime 客户端）
-# 词库来源：rime-english / ECDICT
+# English 英文单词方案（照搬 CyIME/Xime 商店 english 方案的实现）
+# 秘密：ascii_mode reset:1 / states:[候选,直输]，出候选态=ascii_mode=0
+# 中英键(toggle ascii_mode)按下：直输(1) <-> 候选(0)
 schema:
   schema_id: english
   name: English
-  version: "0.1"
-  author:
-    - Dicky Cheng (原 rime-english)
-  description: |
-    英文单词输入：输入字母出英文单词候选（前缀补全）。
-    词库约 5.8 万词，来源 rime-english / ECDICT。
+  version: "1.1"
 
 switches:
-  - name: full_shape
-    states: [ 半角, 全角 ]
+  - name: ascii_mode
+    reset: 1
+    states: [ 候选, 直输 ]
+  - name: ascii_punct
+    reset: 1
+    states: [ 。，, ．， ]
 
 engine:
   processors:
     - ascii_composer
-    - recognizer
     - key_binder
     - speller
     - punctuator
@@ -26,31 +25,22 @@ engine:
     - express_editor
   segmentors:
     - ascii_segmentor
-    - matcher
     - abc_segmentor
     - punct_segmentor
     - fallback_segmentor
   translators:
-    - punct_translator
     - table_translator
+    - punct_translator
   filters:
     - uniquifier
-
-speller:
-  alphabet: 'abcdefghijklmnopqrstuvwxyz'
-  delimiter: " '"
 
 translator:
   dictionary: english
   enable_completion: true
   enable_sentence: false
-  enable_user_dict: true
+  enable_user_dict: false
+  initial_quality: 1
 
-punctuator:
-  import_preset: default
-
-recognizer:
-  import_preset: default
-
-menu:
-  page_size: 8
+speller:
+  alphabet: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+  delimiter: " '"
