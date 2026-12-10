@@ -23,18 +23,11 @@ jobs:
       - name: 检出本仓库
         uses: actions/checkout@v4
 
-      - name: 拉取万象词库（官方上游，失败回退本账号 fork）
+      - name: 拉取万象词库（官方上游）
         run: |
           set -e
-          # 直接跟踪官方 amzxyz，保证永远最新；fork 不会自动同步，只作为备份
-          if git clone --depth 1 https://github.com/amzxyz/rime-wanxiang-data.git /tmp/wanxiang 2>/dev/null; then
-            echo "使用官方上游: amzxyz/rime-wanxiang-data"
-            cd /tmp/wanxiang && git log -1 --format='commit: %H %s'
-          else
-            echo "官方不可用，回退本账号 fork: ${{ github.repository_owner }}/rime-wanxiang-data"
-            git clone --depth 1 https://github.com/${{ github.repository_owner }}/rime-wanxiang-data.git /tmp/wanxiang
-            cd /tmp/wanxiang && git log -1 --format='commit: %H %s'
-          fi
+          git clone --depth 1 https://github.com/amzxyz/rime-wanxiang-data.git /tmp/wanxiang
+          cd /tmp/wanxiang && git log -1 --format='commit: %H %s'
 
       - name: 重新生成万象补充词库（简单鹤编码）
         run: |
