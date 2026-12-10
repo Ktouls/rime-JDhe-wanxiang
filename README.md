@@ -69,11 +69,9 @@
 
 主方案已挂上**万象语法模型**（48GB 语料训练），打整句时自动启用智能候选，并可用简单鹤字根在整句中筛字——**不用切换方案**，打单字/词仍是原来的简单鹤打法。
 
-> ⚠️ **模型文件不随仓库/zip 提供**（366MB，超过 GitHub 单文件限制）。安装后如需整句智能，请自行下载并放到 Rime 用户目录根目录：
+> ⚠️ **模型文件较大（366MB），不放在 zip 里**，已在 [Release 页面](https://github.com/Ktouls/rime-JDhe-wanxiang/releases/tag/v9.3) 单独提供：`wanxiang-lts-zh-hans.gram`。下载后放到 Rime 用户目录根目录，重新部署即可启用整句智能。
 >
-> `https://github.com/amzxyz/rime-wanxiang-data/releases/download/LTS/wanxiang-lts-zh-hans.gram`
->
-> 文件名必须是 `wanxiang-lts-zh-hans.gram`，放好后重新部署即可。没有这个模型不影响其它功能，只是整句不那么智能。
+> 文件名必须是 `wanxiang-lts-zh-hans.gram`。没有这个模型不影响其它功能，只是整句不那么智能。
 
 ## 安装
 
