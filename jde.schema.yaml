@@ -17,6 +17,7 @@ schema:
     - jde_pinyin
     - radical_pinyin
     - jde_extra
+    - melt_eng
 
 switches:
   - name: ascii_mode
@@ -47,6 +48,7 @@ engine:
   segmentors:
     - ascii_segmentor
     - matcher
+    - matcher@recognizer_secondary
     - affix_segmentor@pinyin_lookup
     - affix_segmentor@radical_lookup
     - abc_segmentor
@@ -59,6 +61,7 @@ engine:
     - lua_translator@*moran_express_translator@with_reorder
     - lua_translator@*moran_pin*panacea_translator
     - table_translator@extra
+    - table_translator@melt_eng
   filters:
     - lua_filter@*moran_reorder_filter
     - lua_filter@*moran_ijrq_filter
@@ -219,3 +222,17 @@ grammar:
   non_collocation_penalty: -6
   weak_collocation_penalty: -100
   rear_penalty: -18
+
+# 中英混输：英文翻译器（输入≥4英文字母或含大写时触发）
+melt_eng:
+  dictionary: melt_eng
+  enable_sentence: false
+  enable_user_dict: false
+  initial_quality: 0
+  comment_format:
+    - xform/.*\/\/
+
+# 中英混输识别：输入≥4英文字母或含大写时，标记为 english 段交给 melt_eng
+recognizer_secondary:
+  patterns:
+    english: '(^[A-Za-z]{4}[A-Za-z]*)|(^[A-Z][A-Za-z]*)|(^[a-z][A-Z][a-zA-Z]*)|(^[a-z][a-z][A-Z][a-zA-Z]*)'
