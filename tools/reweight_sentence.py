@@ -28,24 +28,12 @@ def main():
     args=ap.parse_args()
     wx_freq=load_wx_freq(args.wx)
     print(f'万象词频表: {len(wx_freq)} 词')
+    # 只用万象词频：其数值是48GB语料TF-IDF+对数归一化的真实频率，有区分度。
+    # 雾凇词库的数字是"拼音顺序+权重逆序"的排序编号(集中在50万)，不是真实频率，
+    # 量级不可比，融合会污染排序，故不参与。
     import math
-    # 统一转成 log 分数（0-99999），两个来源取较高分
     score={w:min(99999,int(math.log10(v+1)*12000)) for w,v in wx_freq.items() if v>0}
-    ice_path=os.path.join(args.ice,'cn_dicts/base.dict.yaml')
-    ice_n=0
-    if os.path.exists(ice_path):
-        for line in open(ice_path,encoding='utf-8'):
-            parts=line.rstrip('\n').split('\t')
-            if len(parts)>=3 and parts[0] and not parts[0].startswith('#'):
-                try:
-                    v=int(parts[2])
-                    if v>0:
-                        sc=min(99999,int(math.log10(v+1)*12000))
-                        if sc>score.get(parts[0],0):
-                            score[parts[0]]=sc
-                            ice_n+=1
-                except: pass
-        print(f'雾凇词频融合: {ice_n} 词, 合并后 {len(score)} 词')
+    print(f'词频表(仅万象): {len(score)} 词')
 
     files=['base','tencent','8105','moe','words','41448']
     total=0; matched=0

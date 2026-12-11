@@ -45,10 +45,10 @@ jobs:
           python3 tools/build_english_final.py --easy-en /tmp/easy-en --out english.dict.yaml
           # english.schema.yaml / english_spacing.lua 用本仓库固定版本（ascii_mode reset:0 + 自动空格）
 
-      - name: 整句词库补真实词频（万象+雾凇）
+      - name: 整句词库补真实词频（万象，48GB语料TF-IDF）
         run: |
           pip install -q opencc || true
-          python3 tools/reweight_sentence.py --wx /tmp/wanxiang --ice /tmp/rime-ice --dir cn_dicts/pinyin
+          python3 tools/reweight_sentence.py --wx /tmp/wanxiang --dir cn_dicts/pinyin
 
       - name: 重新生成补充词库（简单鹤编码）
         run: |

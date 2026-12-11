@@ -2048,7 +2048,7 @@ columns:
 一只昆虫	yi;dd zhi;of kun;va chong;ff	30888
 一只杯子	yi;dd zhi;of bei;wh,wf zi;aa	32884
 一只松鼠	yi;dd zhi;of song;wp shu;sr	32968
-一只桶	yi;dd zhi;of tong;wp	24590
+一只桶	yi;dd zhi;of tong;wp	17548
 一只棕熊	yi;dd zhi;of zong;wf xiong;pn	30142
 一只橘猫	yi;dd zhi;of ju;wo mao;bw	30558
 一只母鸡	yi;dd zhi;of mu;rh ji;lc	32968
@@ -3020,7 +3020,7 @@ columns:
 一大桌	yi;dd da;xx zhuo;pw	36449
 一大桌子	yi;dd da;xx zhuo;pw zi;aa	1
 一大桥	yi;dd da;xx qiao;wz,wp	33134
-一大桶	yi;dd da;xx tong;wp	32602
+一大桶	yi;dd da;xx tong;wp	28712
 一大桶水	yi;dd da;xx tong;wp shui;oo	31302
 一大法宝	yi;dd da;xx fa;kp bao;ia,ih	1
 一大波	yi;dd da;xx bo;kl	37282
@@ -8097,7 +8097,7 @@ columns:
 一至九	yi;dd zhi;dg jiu;ur	32207
 一至五	yi;dd zhi;dg wu;gg	23732
 一至六	yi;dd zhi;dg liu;if	34028
-一至十	yi;dd zhi;dg shi;ss	36057
+一至十	yi;dd zhi;dg shi;ss	29039
 一致共识	yi;dd zhi;dj gong;zf shi;cf	32439
 一致决定	yi;dd zhi;dj jue;fx,fe ding;ie	35047
 一致努力	yi;dd zhi;dj nu;yu li;uu	31302
@@ -8637,7 +8637,7 @@ columns:
 一起合照	yi;dd qi;qt,gt he;eo zhao;vn	1
 一起吐槽	yi;dd qi;qt,gt tu;og cao;wv	1
 一起向前	yi;dd qi;qt,gt xiang;uo qian;fi	1
-一起吗	yi;dd qi;qt,gt ma;oz	36553
+一起吗	yi;dd qi;qt,gt ma;oz	36386
 一起听听	yi;dd qi;qt,gt ting;op ting;op	1
 一起听歌	yi;dd qi;qt,gt ting;op ge;je	1
 一起听课	yi;dd qi;qt,gt ting;op ke;cw	1
@@ -11387,7 +11387,7 @@ columns:
 万妮恩	wan;du ni;ya en;nn	22637
 万妮达	wan;du ni;ya da;xq	32250
 万字牌	wan;du zi;ia pai;us	28226
-万字符	wan;du zi;ia fu;nw,nk	35439
+万字符	wan;du zi;ia fu;nw,nk	32207
 万字纹	wan;du zi;ia wen;ej	30206
 万孚生物	wan;du fu;ha sheng;eg wu;bi,bu	30747
 万宁兴隆	wan;du ning;ij xing;hf long;ba,bg	1
@@ -12945,7 +12945,7 @@ columns:
 三十余米	san;uu shi;ss yu;ef mi;ll	28837
 三十余载	san;uu shi;ss yu;ef zai;st,ha,sh,gh,gt	16340
 三十余里	san;uu shi;ss yu;ef li;vg	10141
-三十倍	san;uu shi;ss bei;xo	29742
+三十倍	san;uu shi;ss bei;xo	24051
 三十克	san;uu shi;ss ke;sk	31366
 三十八军	san;uu shi;ss ba;ff jun;it	33134
 三十八岁	san;uu shi;ss ba;ff sui;pf	21423
@@ -13240,7 +13240,7 @@ columns:
 三四亿	san;uu si;nk yi;xr	35638
 三四代	san;uu si;nk dai;xa,xh	24682
 三四位	san;uu si;nk wei;xb	20490
-三四倍	san;uu si;nk bei;xo	30393
+三四倍	san;uu si;nk bei;xo	28939
 三四八	san;uu si;nk ba;ff	22965
 三四公里	san;uu si;nk gong;fp li;vg	1
 三四六	san;uu si;nk liu;if	23333
@@ -15576,7 +15576,7 @@ columns:
 上一分	shang;pd,pu yi;dd fen;fu,fi	30237
 上一分钟	shang;pd,pu yi;dd fen;fu,fi zhong;dp	34295
 上一则	shang;pd,pu yi;dd ze;mi	33674
-上一刻	shang;pd,pu yi;dd ke;ii	42200
+上一刻	shang;pd,pu yi;dd ke;ii	29059
 上一号	shang;pd,pu yi;dd hao;or	22637
 上一回	shang;pd,pu yi;dd hui;no	35781
 上一堂课	shang;pd,pu yi;dd tang;hg ke;cw	32009
@@ -15760,7 +15760,7 @@ columns:
 上下移动	shang;pd,pu xia;dh yi;uf dong;uu	1
 上下站	shang;pd,pu xia;dh zhan;bo	31685
 上下篇	shang;pd,pu xia;dh pian;nj,nd,nz	32250
-上下结构	shang;pd,pu xia;dh jie;eo gou;wp	24103
+上下结构	shang;pd,pu xia;dh jie;eo gou;wp	20691
 上下统一	shang;pd,pu xia;dh tong;ek yi;dd	30818
 上下统筹	shang;pd,pu xia;dh tong;ek chou;nk	0
 上下翻	shang;pd,pu xia;dh fan;hd,ud	34965
@@ -18712,7 +18712,7 @@ columns:
 下一节课	xia;dh yi;dd jie;zb ke;cw	32759
 下一讲	xia;dh yi;dd jiang;cp,cz	30362
 下一话	xia;dh yi;dd hua;co	25078
-下一课	xia;dh yi;dd ke;cw	31780
+下一课	xia;dh yi;dd ke;cw	30888
 下一趟	xia;dh yi;dd tang;go,qo	33567
 下一跳	xia;dh yi;dd tiao;gh,gf	21337
 下一辆	xia;dh yi;dd liang;te	35134
@@ -20160,7 +20160,7 @@ columns:
 不交闪现	bu;dh,df jiao;iy shan;oe xian;ak,ar	26546
 不亦可乎	bu;dh,df yi;ih,if ke;jj,jo hu;up	30483
 不亦快哉	bu;dh,df yi;ih,if kuai;nx,ne zai;so,ha,sh,gh,go	33483
-不亦说乎	bu;dh,df yi;ih,if yue;ck hu;up	33802
+不亦说乎	bu;dh,df yi;ih,if yue;ck hu;up	33294
 不亮灯	bu;dh,df liang;ii deng;tj	31416
 不亮眼	bu;dh,df liang;ii yan;sh	32292
 不亲人	bu;dh,df qin;bf,bw ren;ee	31803
@@ -24180,7 +24180,7 @@ columns:
 不想来	bu;dh,df xiang;wn lai;uf,dl,ef	35835
 不想欠	bu;dh,df xiang;wn qian;ge	35781
 不想欠你	bu;dh,df xiang;wn qian;ge ni;xf	0
-不想死	bu;dh,df xiang;wn si;ff	40163
+不想死	bu;dh,df xiang;wn si;ff	34287
 不想毕业	bu;dh,df xiang;wn bi;as ye;pd,hd	0
 不想治	bu;dh,df xiang;wn zhi;ko	33525
 不想洗	bu;dh,df xiang;wn xi;kk	36298
@@ -24852,7 +24852,7 @@ columns:
 不改装	bu;dh,df gai;tj zhuang;lk	31589
 不改进	bu;dh,df gai;tj jin;uq	33778
 不改造	bu;dh,df gai;tj zao;bq	31685
-不攻击	bu;dh,df gong;pj ji;up	36553
+不攻击	bu;dh,df gong;pj ji;up	27507
 不攻而破	bu;dh,df gong;pj er;ee po;tl	30690
 不放人	bu;dh,df fang;fj ren;ee	29879
 不放任	bu;dh,df fang;fj ren;xd,xg,xa	29328
@@ -26908,7 +26908,7 @@ columns:
 不用药物	bu;dh,df yong;lp yao;zh wu;bi,bu	0
 不用装	bu;dh,df yong;lp zhuang;lk	34521
 不用见面	bu;dh,df yong;lp jian;pk,pr mian;dd,du	0
-不用解释	bu;dh,df yong;lp jie;gb shi;hp,up	40163
+不用解释	bu;dh,df yong;lp jie;gb shi;hp,up	31378
 不用言语	bu;dh,df yong;lp yan;cc,io yu;co	0
 不用讨论	bu;dh,df yong;lp tao;ck lun;ca	0
 不用记	bu;dh,df yong;lp ji;ct	29271
@@ -27189,7 +27189,7 @@ columns:
 不神奇	bu;dh,df shen;hp qi;xj,xo	32174
 不神秘	bu;dh,df shen;hp mi;uu	34295
 不神经	bu;dh,df shen;hp jing;ep	30423
-不祥之人	bu;dh,df xiang;hp,hs zhi;hh ren;ee	25640
+不祥之人	bu;dh,df xiang;hp,hs zhi;hh ren;ee	20691
 不祥之感	bu;dh,df xiang;hp,hs zhi;hh gan;rn,hn	30998
 不祥之物	bu;dh,df xiang;hp,hs zhi;hh wu;bi,bu	32531
 不祥征兆	bu;dh,df xiang;hp,hs zheng;hr zhao;uh,kh,kf,uf,ff	27372
@@ -27264,7 +27264,7 @@ columns:
 不突然	bu;dh,df tu;ib,ih ran;fn,un	32931
 不突破	bu;dh,df tu;ib,ih po;tl	34058
 不立体	bu;dh,df li;bb ti;xd	32582
-不立即	bu;dh,df li;bb ji;sb,rb	40163
+不立即	bu;dh,df li;bb ji;sb,rb	24682
 不立皇后	bu;dh,df li;bb huang;sa hou;uo	29996
 不竞争	bu;dh,df jing;bk zheng;gp	32250
 不端庄	bu;dh,df duan;be zhuang;rg	24051
@@ -29397,7 +29397,7 @@ columns:
 不识人	bu;dh,df shi;cf ren;ee	32779
 不识水性	bu;dh,df shi;cf shui;oo xing;ng,na	31896
 不识趣	bu;dh,df shi;cf qu;ql,gl	31540
-不识路	bu;dh,df shi;cf lu;go	35994
+不识路	bu;dh,df shi;cf lu;go	31964
 不诉离殇	bu;dh,df su;ch li;ih,ip shang;fu	0
 不诉苦	bu;dh,df su;ch ku;zo	31803
 不诋毁	bu;dh,df di;ch hui;sl	32009
@@ -34051,7 +34051,7 @@ columns:
 东北玉米	dong;df,af bei;la yu;ah,aa mi;ll	0
 东北王	dong;df,af bei;la wang;aa	31601
 东北生活	dong;df,af bei;la sheng;eg huo;ko	0
-东北电力	dong;df,af bei;la dian;ee,ve li;uu	11450
+东北电力	dong;df,af bei;la dian;ee,ve li;uu	0
 东北电气	dong;df,af bei;la dian;ee,ve qi;ss	32345
 东北男	dong;df,af bei;la nan;wu	33858
 东北男人	dong;df,af bei;la nan;wu ren;ee	0
@@ -35095,7 +35095,7 @@ columns:
 丝印玻璃	si;ee,rd yin;ub bo;al li;ah,ap	24000
 丝印设备	si;ee,rd yin;ub she;cl bei;jw	20490
 丝圈脚垫	si;ee,rd quan;nt jiao;lb dian;jg	31065
-丝塔芙	si;ee,rd ta;go fu;ze	42275
+丝塔芙	si;ee,rd ta;go fu;ze	21674
 丝巾围巾	si;ee,rd jin;yy wei;np jin;yy	0
 丝巾搭配	si;ee,rd jin;yy da;jo pei;pt	0
 丝带绣	si;ee,rd dai;zy xiu;eu	31685
@@ -35518,7 +35518,7 @@ columns:
 两个人生	liang;de ge;ep ren;ee sheng;eg	0
 两个人过	liang;de ge;ep ren;ee guo;kq	34423
 两个人选	liang;de ge;ep ren;ee xuan;bq	0
-两个亿	liang;de ge;ep yi;xr	40163
+两个亿	liang;de ge;ep yi;xr	30573
 两个他	liang;de ge;ep ta;xr	33674
 两个代表	liang;de ge;ep dai;xa,xh biao;ah	0
 两个价值	liang;de ge;ep jia;xp,xz zhi;xd,xu,xs	0
@@ -35621,7 +35621,7 @@ columns:
 两个同学	liang;de ge;ep tong;oo xue;ha	35268
 两个名字	liang;de ge;ep ming;fo zi;ia	35220
 两个名额	liang;de ge;ep ming;fo e;im	33889
-两个吧	liang;de ge;ep ba;ot	36553
+两个吧	liang;de ge;ep ba;ot	34423
 两个周	liang;de ge;ep zhou;oo,uo	34791
 两个周期	liang;de ge;ep zhou;oo,uo qi;vl	0
 两个命令	liang;de ge;ep ming;eb ling;ep,eh	0
@@ -48077,7 +48077,7 @@ columns:
 主食类	zhu;ig,ha shi;eh lei;lx	34644
 主餐厅	zhu;ig,ha can;ph ting;rj	33329
 主驱动	zhu;ig,ha qu;zr dong;uu	31637
-主驾驶	zhu;ig,ha jia;uz shi;zy,zh	39264
+主驾驶	zhu;ig,ha jia;uz shi;zy,zh	36941
 主驾驶位	zhu;ig,ha jia;uz shi;zy,zh wei;xb	32345
 主龙骨	zhu;ig,ha long;sh,dh gu;cc	31185
 丽丝库	li;dh si;ee,rd ku;rt	0
@@ -50645,7 +50645,7 @@ columns:
 书香苑	shu;rh xiang;uv yuan;zt	3612
 书香里	shu;rh xiang;uv li;vg	26514
 书香雅苑	shu;rh xiang;uv ya;da yuan;zt	0
-买一买	mai;rx yi;dd mai;rx	34771
+买一买	mai;rx yi;dd mai;rx	32931
 买一件	mai;rx yi;dd jian;xb	36449
 买一份	mai;rx yi;dd fen;xi,xu	36337
 买一包	mai;rx yi;dd bao;ut	34791
@@ -51858,7 +51858,7 @@ columns:
 予以通报	yu;pp yi;re tong;pq bao;jl	34229
 予以配合	yu;pp yi;re pei;pt he;eo	33214
 予以驳回	yu;pp yi;re bo;zy hui;no	32250
-争一争	zheng;gp yi;dd zheng;gp	34338
+争一争	zheng;gp yi;dd zheng;gp	24496
 争一时	zheng;gp yi;dd shi;vk	33052
 争不到	zheng;gp bu;dh,df dao;di	32153
 争不过	zheng;gp bu;dh,df guo;kq	35404
@@ -52545,7 +52545,7 @@ columns:
 事项通知	shi;dp xiang;pm tong;pq zhi;eo	34817
 二〇一	er;uu ling;rr,oo yi;dd	0
 二〇一四	er;uu ling;rr,oo yi;dd si;nk	0
-二〇二〇	er;uu ling;rr,oo er;uu ling;rr,oo	25602
+二〇二〇	er;uu ling;rr,oo er;uu ling;rr,oo	0
 二一七	er;uu yi;dd qi;aa	1
 二一三	er;uu yi;dd san;uu	7224
 二一五	er;uu yi;dd wu;gg	10141
@@ -60754,7 +60754,7 @@ columns:
 亭枫公路	ting;ij feng;wy gong;fp lu;go	31302
 亭江镇	ting;ij jiang;kp zhen;df	12496
 亭洪路	ting;ij hong;kf lu;go	28363
-亮一亮	liang;ii yi;dd liang;ii	25121
+亮一亮	liang;ii yi;dd liang;ii	20884
 亮一点	liang;ii yi;dd dian;pn	35952
 亮个相	liang;ii ge;ep xiang;ws	32054
 亮丽名片	liang;ii li;dh ming;fo pian;ur	32439
@@ -65269,7 +65269,7 @@ columns:
 仅拿到	jin;xl na;ep dao;di	33778
 仅接受	jin;xl jie;jy shou;hl	34359
 仅接收	jin;xl jie;jy shou;rj	30588
-仅支持	jin;xl zhi;sl chi;jk	40163
+仅支持	jin;xl zhi;sl chi;jk	37318
 仅春节	jin;xl chun;uv jie;zb	29118
 仅是个人	jin;xl shi;ve ge;ep ren;ee	35456
 仅有一人	jin;xl you;sl,dl yi;dd ren;ee	0
@@ -67744,7 +67744,7 @@ columns:
 仟元整	qian;xs yuan;uk zheng;dr	7224
 仟夕瑶	qian;xs xi;ff yao;ap	0
 仟源医药	qian;xs yuan;kf yi;dr yao;zh	30943
-代一代	dai;xa,xh yi;dd dai;xa,xh	26856
+代一代	dai;xa,xh yi;dd dai;xa,xh	20691
 代下载	dai;xa,xh xia;dh zai;st,ha,sh,gh,gt	30078
 代为保管	dai;xa,xh wei;hh,uu bao;xw guan;nd	33449
 代为办理	dai;xa,xh wei;hh,uu ban;uf li;ag	34359
@@ -74575,7 +74575,7 @@ columns:
 会员申请	hui;ep yuan;om shen;vp qing;cl	0
 会员电商	hui;ep yuan;om dian;ee,ve shang;io	0
 会员登入	hui;ep yuan;om deng;rd ru;ee,uh	0
-会员登录	hui;ep yuan;om deng;rd lu;so,sf	46066
+会员登录	hui;ep yuan;om deng;rd lu;so,sf	31850
 会员登记	hui;ep yuan;om deng;rd ji;ct	30423
 会员看	hui;ep yuan;om kan;us	32931
 会员礼包	hui;ep yuan;om li;hr bao;ut	29019
@@ -74784,7 +74784,7 @@ columns:
 会工作	hui;ep gong;pp zuo;xu	38046
 会带兵	hui;ep dai;zy bing;uf	31528
 会带孩子	hui;ep dai;zy hai;ae,ah zi;aa	0
-会带走	hui;ep dai;zy zou;qq,ge	42840
+会带走	hui;ep dai;zy zou;qq,ge	34882
 会席料理	hui;ep xi;ry liao;ls,lh li;ag	0
 会帮助	hui;ep bang;uy,ay zhu;pu	37355
 会帮忙	hui;ep bang;uy,ay mang;nr	36046
@@ -76971,7 +76971,7 @@ columns:
 低分子量	di;xh fen;fu,fi zi;aa liang;vg	32398
 低分局	di;xh fen;fu,fi ju;qo	29996
 低分考生	di;xh fen;fu,fi kao;gr sheng;eg	0
-低利息	di;xh li;ui xi;sn	44937
+低利息	di;xh li;ui xi;sn	25716
 低利润	di;xh li;ui run;ka	35022
 低到尘埃	di;xh dao;di chen;pg ai;gx	34295
 低刺激	di;xh ci;di ji;kj	33959
@@ -80912,7 +80912,7 @@ columns:
 你也能	ni;xf ye;rr neng;pa	36678
 你也试试	ni;xf ye;rr shi;cp shi;cp	33746
 你也辛苦	ni;xf ye;rr xin;bs ku;zo	0
-你买不买	ni;xf mai;rx bu;dh,df mai;rx	43424
+你买不买	ni;xf mai;rx bu;dh,df mai;rx	28013
 你买不到	ni;xf mai;rx bu;dh,df dao;di	0
 你买不起	ni;xf mai;rx bu;dh,df qi;qt,gt	33997
 你买东西	ni;xf mai;rx dong;df,af xi;pp	34058
@@ -81250,7 +81250,7 @@ columns:
 你单位	ni;xf dan;fs wei;xb	35298
 你单纯	ni;xf dan;fs chun;er	33818
 你单身	ni;xf dan;fs shen;uu	34229
-你卖不卖	ni;xf mai;sx bu;dh,df mai;sx	39415
+你卖不卖	ni;xf mai;sx bu;dh,df mai;sx	28562
 你印象中	ni;xf yin;ub xiang;gh zhong;op	34576
 你即永恒	ni;xf ji;sb,rb yong;hh heng;nd	19953
 你却不在	ni;xf que;gb bu;dh,df zai;dg,sg	31065
@@ -82064,7 +82064,7 @@ columns:
 你本人	ni;xf ben;wd ren;ee	35683
 你本身	ni;xf ben;wd shen;uu	36000
 你来之前	ni;xf lai;uf,dl,ef zhi;hh qian;fi	0
-你来吗	ni;xf lai;uf,dl,ef ma;oz	40163
+你来吗	ni;xf lai;uf,dl,ef ma;oz	19092
 你来听	ni;xf lai;uf,dl,ef ting;op	33006
 你来呀	ni;xf lai;uf,dl,ef ya;ou	31685
 你来唱	ni;xf lai;uf,dl,ef chang;ov	32582
@@ -84403,7 +84403,7 @@ columns:
 使馆认证	shi;xy guan;gd ren;ce zheng;cr	0
 使馆证明	shi;xy guan;gd zheng;cr ming;vl	0
 使驾驶员	shi;xy jia;uz shi;zy,zh yuan;om	33294
-侃一侃	kan;xr yi;dd kan;xr	31637
+侃一侃	kan;xr yi;dd kan;xr	30747
 侃侃大山	kan;xr kan;xr da;xx shan;pp	32009
 侃历史	kan;xr li;ru shi;oy,oh	0
 侄儿侄女	zhi;xg er;kk zhi;xg nv;yy	31302
@@ -87239,7 +87239,7 @@ columns:
 保护物	bao;xw hu;jq wu;bi,bu	34731
 保护物种	bao;xw hu;jq wu;bi,bu zhong;up	0
 保护特性	bao;xw hu;jq te;bk xing;ng,na	0
-保护状况	bao;xw hu;jq zhuang;lb,lh kuang;fk	35593
+保护状况	bao;xw hu;jq zhuang;lb,lh kuang;fk	34521
 保护玩家	bao;xw hu;jq wan;ak jia;ih	0
 保护环	bao;xw hu;jq huan;ah,af	7224
 保护现状	bao;xw hu;jq xian;ak,ar zhuang;lb,lh	0
@@ -92480,7 +92480,7 @@ columns:
 做曲奇	zuo;xj qu;pd,vp qi;xj,xo	32153
 做更好	zuo;xj geng;dy,dh hao;ya	35189
 做替身	zuo;xj ti;ev shen;uu	32439
-做最好	zuo;xj zui;vl hao;ya	42275
+做最好	zuo;xj zui;vl hao;ya	1
 做最新	zuo;xj zui;vl xin;bp	32153
 做月嫂	zuo;xj yue;ll sao;yl	31302
 做月饼	zuo;xj yue;ll bing;gz,gp	33567
@@ -93246,7 +93246,7 @@ columns:
 停止招聘	ting;xj zhi;rr zhao;jo pin;dr	0
 停止按钮	ting;xj zhi;rr an;jy niu;dg	32884
 停止接单	ting;xj zhi;rr jie;jy dan;fs	0
-停止播放	ting;xj zhi;rr bo;jw fang;fj	44937
+停止播放	ting;xj zhi;rr bo;jw fang;fj	32931
 停止支付	ting;xj zhi;rr zhi;sl fu;ww,xk	32207
 停止支持	ting;xj zhi;rr zhi;sl chi;jk	33746
 停止收购	ting;xj zhi;rr shou;rj gou;mp	0
@@ -94520,7 +94520,7 @@ columns:
 偷盗事件	tou;xi dao;fa,fd shi;dp jian;xb	30423
 偷盗抢劫	tou;xi dao;fa,fd qiang;jt jie;gu	0
 偷盗者	tou;xi dao;fa,fd zhe;gv	31896
-偷看她	tou;xi kan;us ta;yr	24590
+偷看她	tou;xi kan;us ta;yr	23392
 偷看手机	tou;xi kan;us shou;up ji;wi	0
 偷看电视	tou;xi kan;us dian;ee,ve shi;hk,hr	0
 偷看美女	tou;xi kan;us mei;fx nv;yy	0
@@ -104356,7 +104356,7 @@ columns:
 全部进入	quan;ea bu;bb jin;uq ru;ee,uh	34549
 全部退出	quan;ea bu;bb tui;sq,rq chu;pp,rp	33674
 全部退款	quan;ea bu;bb tui;sq,rq kuan;ge	0
-全部选择	quan;ea bu;bb xuan;bq ze;jp	45887
+全部选择	quan;ea bu;bb xuan;bq ze;jp	25486
 全部通关	quan;ea bu;bb tong;pq guan;fx	0
 全部通知	quan;ea bu;bb tong;pq zhi;eo	0
 全部配件	quan;ea bu;bb pei;pt jian;xb	0
@@ -113483,7 +113483,7 @@ columns:
 兹拉坦	zi;fp la;jb tan;gd	24543
 兹证明	zi;fp zheng;cr ming;vl	31185
 兹霍迪诺	zi;fp huo;ya di;vq,pq nuo;co	0
-养一养	yang;fp,fz yi;dd yang;fp,fz	25121
+养一养	yang;fp,fz yi;dd yang;fp,fz	21423
 养一只	yang;fp,fz yi;dd zhi;of	36618
 养一只狗	yang;fp,fz yi;dd zhi;of gou;bi	34266
 养一只猫	yang;fp,fz yi;dd zhi;of mao;bw	34028
@@ -117712,7 +117712,7 @@ columns:
 写武侠	xie;id wu;dr,ha xia;xx	33259
 写母亲	xie;id mu;rh qin;bf,bw	31896
 写汉字	xie;id han;kl zi;ia	35047
-写清楚	xie;id qing;kl chu;we	42275
+写清楚	xie;id qing;kl chu;we	40829
 写游戏	xie;id you;ka xi;la,lh	34610
 写游记	xie;id you;ka ji;ct	34324
 写满故事	xie;id man;ke gu;sj shi;dp	0
@@ -122152,7 +122152,7 @@ columns:
 凌先生	ling;fj xian;bk sheng;eg	32836
 凌公主	ling;fj gong;fp zhu;ig,ha	0
 凌公子	ling;fj gong;fp zi;aa	32531
-凌凌漆	ling;fj ling;fj qi;kf,ko	10837
+凌凌漆	ling;fj ling;fj qi;kf,ko	53
 凌力尔特	ling;fj li;uu er;gf te;bk	29365
 凌华科技	ling;fj hua;xs ke;uh,us ji;jl	30632
 凌厉感	ling;fj li;ru,ee gan;rn,hn	29845
@@ -122271,7 +122271,7 @@ columns:
 凌驾一切	ling;fj jia;uz yi;dd qie;ai,au	30362
 凌魅儿	ling;fj mei;se,ue er;kk	0
 凌龙棋牌	ling;fj long;sh,dh qi;wf pai;us	1
-减一减	jian;fh yi;dd jian;fh	34771
+减一减	jian;fh yi;dd jian;fh	28363
 减一半	jian;fh yi;dd ban;fp,fs	28132
 减不减肥	jian;fh bu;dh,df jian;fh fei;lt	31366
 减不掉	jian;fh bu;dh,df diao;js	20788
@@ -124084,7 +124084,7 @@ columns:
 凯尔森	kai;pi er;gf sen;ww	17548
 凯尔洛瑞	kai;pi er;gf luo;ko rui;ae	32661
 凯尔茜	kai;pi er;gf qian;zp	30362
-凯尔西	kai;pi er;gf xi;pp	28919
+凯尔西	kai;pi er;gf xi;pp	20691
 凯布利	kai;pi bu;sy,dy li;ui	29602
 凯库拉	kai;pi ku;rt la;jb	32836
 凯德广场	kai;pi de;hn guang;rr chang;gu	0
@@ -130788,7 +130788,7 @@ columns:
 创变者	chuang;ei bian;il zhe;gv	14765
 创口小	chuang;ei kou;oo xiao;pf	31065
 创口愈合	chuang;ei kou;oo yu;en he;eo	31302
-创口贴	chuang;ei kou;oo tie;mo	36491
+创口贴	chuang;ei kou;oo tie;mo	33259
 创和谐	chuang;ei he;uo xie;cs	32098
 创品牌	chuang;ei pin;oo pai;us	35456
 创响中国	chuang;ei xiang;oo zhong;op guo;na,nh	32153
@@ -133640,7 +133640,7 @@ columns:
 别骗我	bie;oi pian;zd,zj,zz wo;ah,ud,ha,ua,uh	34324
 别骗自己	bie;oi pian;zd,zj,zz zi;ss ji;tt	0
 别黑我	bie;oi hei;nn wo;ah,ud,ha,ua,uh	32439
-刮一刮	gua;si yi;dd gua;si	25121
+刮一刮	gua;si yi;dd gua;si	18528
 刮刮奖	gua;si gua;si jiang;lx	30747
 刮刮油	gua;si gua;si you;kp,kd	31589
 刮台风	gua;si tai;po feng;iy	33052
@@ -134199,7 +134199,7 @@ columns:
 到时候看	dao;di shi;vk hou;xx kan;us	34486
 到时尚	dao;di shi;vk shang;ho	34671
 到时看	dao;di shi;vk kan;us	33134
-到时间	dao;di shi;vk jian;ov	27638
+到时间	dao;di shi;vk jian;ov	15866
 到时间后	dao;di shi;vk jian;ov hou;uo	31065
 到昆明	dao;di kun;va ming;vl	0
 到明代	dao;di ming;vl dai;xa,xh	33959
@@ -134407,7 +134407,7 @@ columns:
 到第二部	dao;di di;nu er;uu bu;bb	33567
 到第八	dao;di di;nu ba;ff	0
 到第六	dao;di di;nu liu;if	0
-到第十	dao;di di;nu shi;ss	5725
+到第十	dao;di di;nu shi;ss	1
 到第四天	dao;di di;nu si;nk tian;ue	33134
 到第四季	dao;di di;nu si;nk ji;ua	33259
 到第四节	dao;di di;nu si;nk jie;zb	32759
@@ -135940,19 +135940,19 @@ columns:
 刻录碟	ke;ii lu;so,sf die;tw	7224
 刻意丑化	ke;ii yi;bn,cn chou;rg hua;xa	31366
 刻意为难	ke;ii yi;bn,cn wei;hh,uu nan;la	32098
-刻意保持	ke;ii yi;bn,cn bao;xw chi;jk	5725
+刻意保持	ke;ii yi;bn,cn bao;xw chi;jk	1
 刻意关注	ke;ii yi;bn,cn guan;fx zhu;kg,ka	31649
 刻意减肥	ke;ii yi;bn,cn jian;fh fei;lt	35781
 刻意刁难	ke;ii yi;bn,cn diao;rd nan;la	31896
 刻意制造	ke;ii yi;bn,cn zhi;bi,ei zao;bq	35878
-刻意去做	ke;ii yi;bn,cn qu;gp zuo;xj	5725
+刻意去做	ke;ii yi;bn,cn qu;gp zuo;xj	1
 刻意回避	ke;ii yi;bn,cn hui;no bi;qq	34731
 刻意培养	ke;ii yi;bn,cn pei;go yang;fp,fz	36723
 刻意夸大	ke;ii yi;bn,cn kua;xr da;xx	32622
-刻意学习	ke;ii yi;bn,cn xue;ha xi;dd	5725
+刻意学习	ke;ii yi;bn,cn xue;ha xi;dd	1
 刻意安排	ke;ii yi;bn,cn an;iy pai;ju,jp	33042
 刻意引导	ke;ii yi;bn,cn yin;rp dao;tk	35835
-刻意忘记	ke;ii yi;bn,cn wang;in ji;ct	5725
+刻意忘记	ke;ii yi;bn,cn wang;in ji;ct	1
 刻意忽略	ke;ii yi;bn,cn hu;in,un lve;wo	37355
 刻意忽视	ke;ii yi;bn,cn hu;in,un shi;hk,hr	27453
 刻意打压	ke;ii yi;bn,cn da;jj ya;rh	32661
@@ -137085,7 +137085,7 @@ columns:
 前进小学	qian;fi jin;uq xiao;pf xue;ha	0
 前进帽	qian;fi jin;uq mao;ys	28363
 前进性	qian;fi jin;uq xing;ng,na	31416
-前进挡	qian;fi jin;uq dang;js	39250
+前进挡	qian;fi jin;uq dang;js	33449
 前进方式	qian;fi jin;uq fang;ff shi;dh,ha,ap	0
 前进时	qian;fi jin;uq shi;vk	34193
 前进村	qian;fi jin;uq cun;wk	1
@@ -137678,7 +137678,7 @@ columns:
 剩馒头	sheng;si man;gl tou;hx	30078
 剪一刀	jian;fu,fi yi;dd dao;ii,ru	36362
 剪一剪	jian;fu,fi yi;dd jian;fu,fi	29476
-剪不剪	jian;fu,fi bu;dh,df jian;fu,fi	24590
+剪不剪	jian;fu,fi bu;dh,df jian;fu,fi	17548
 剪个刘海	jian;fu,fi ge;ep liu;ji hai;kh	32439
 剪个头	jian;fu,fi ge;ep tou;hx	34028
 剪个短发	jian;fu,fi ge;ep duan;ed fa;rh,rl	32582
@@ -139235,7 +139235,7 @@ columns:
 加一件	jia;uo yi;dd jian;xb	34324
 加一份	jia;uo yi;dd fen;xi,xu	36678
 加一分	jia;uo yi;dd fen;fu,fi	33881
-加一加	jia;uo yi;dd jia;uo	29512
+加一加	jia;uo yi;dd jia;uo	22569
 加一勺	jia;uo yi;dd shao;uh	34486
 加一勺盐	jia;uo yi;dd shao;uh yan;gd,ga	30690
 加一半	jia;uo yi;dd ban;fp,fs	32042
@@ -143527,7 +143527,7 @@ columns:
 匀速前进	yun;uf su;dq qian;fi jin;uq	0
 匀速直线	yun;uf su;dq zhi;sd,su,ss xian;ea	1
 匀速跑	yun;uf su;dq pao;gt	32622
-包一包	bao;ut yi;dd bao;ut	34771
+包一包	bao;ut yi;dd bao;ut	28340
 包一年	bao;ut yi;dd nian;es	31697
 包一顿	bao;ut yi;dd dun;dm	19953
 包三餐	bao;ut san;uu can;ph	31745
@@ -143704,7 +143704,7 @@ columns:
 包子加盟	bao;ut zi;aa jia;uo meng;vd,va	0
 包子哥	bao;ut zi;aa ge;jj	0
 包子培训	bao;ut zi;aa pei;go xun;cp	0
-包子头	bao;ut zi;aa tou;hx	28179
+包子头	bao;ut zi;aa tou;hx	24818
 包子姐	bao;ut zi;aa jie;yu	30888
 包子姐姐	bao;ut zi;aa jie;yu jie;yu	0
 包子机	bao;ut zi;aa ji;wi	32250
@@ -148926,7 +148926,7 @@ columns:
 十几门	shi;ss ji;ii men;oo	30790
 十几间	shi;ss ji;ii jian;ov	22771
 十几页	shi;ss ji;ii ye;dm	32827
-十几项	shi;ss ji;ii xiang;pm	40163
+十几项	shi;ss ji;ii xiang;pm	24051
 十几颗	shi;ss ji;ii ke;vm	24682
 十分一致	shi;ss fen;fu,fi yi;dd zhi;dj	32292
 十分上心	shi;ss fen;fu,fi shang;pd,pu xin;nn	33600
@@ -150144,7 +150144,7 @@ columns:
 千与千寻	qian;ss yu;dd qian;ss xun;sk	40769
 千世界	qian;ss shi;vr jie;wp,wz	0
 千两茶	qian;ss liang;de cha;zf	31850
-千个字	qian;ss ge;ep zi;ia	5725
+千个字	qian;ss ge;ep zi;ia	4
 千乃杏美	qian;ss nai;ru xing;wo mei;fx	0
 千书真	qian;ss shu;rh zhen;sf	0
 千二百	qian;ss er;uu bai;ds	34309
@@ -150729,7 +150729,7 @@ columns:
 升州路	sheng;uz,up zhou;hp lu;go	7224
 升平公主	sheng;uz,up ping;ds,sf gong;fp zhu;ig,ha	32207
 升序排列	sheng;uz,up xu;rp pai;ju,jp lie;fi	0
-升序排序	sheng;uz,up xu;rp pai;ju,jp xu;rp	24590
+升序排序	sheng;uz,up xu;rp pai;ju,jp xu;rp	0
 升技能	sheng;uz,up ji;jl neng;pa	35660
 升挂国旗	sheng;uz,up gua;jg guo;na,nh qi;ff	30818
 升旗山	sheng;uz,up qi;ff shan;pp	31366
@@ -151015,7 +151015,7 @@ columns:
 午夜梦回	wu;es ye;ih meng;wf hui;no	34423
 午夜派对	wu;es ye;ih pai;kh dui;lk	25936
 午夜漫画	wu;es ye;ih man;kl hua;dp	0
-午夜激情	wu;es ye;ih ji;kj qing;nl	40308
+午夜激情	wu;es ye;ih ji;kj qing;nl	7224
 午夜片	wu;es ye;ih pian;ur	19953
 午夜版	wu;es ye;ih ban;ul	9337
 午夜狂奔	wu;es ye;ih kuang;ba ben;xp,xz	30632
@@ -151372,7 +151372,7 @@ columns:
 半户外	ban;fp,fs hu;qq wai;fh	30888
 半手工	ban;fp,fs shou;up gong;pp	32710
 半扎发	ban;fp,fs zha;jr fa;rh,rl	32153
-半扎马尾	ban;fp,fs zha;jr ma;zz yi;qr,qa	24103
+半扎马尾	ban;fp,fs zha;jr ma;zz yi;qr,qa	24000
 半托管	ban;fp,fs tuo;ja,jr guan;nd	30483
 半拉链	ban;fp,fs la;jb lian;dq	29602
 半拖鞋	ban;fp,fs tuo;jr xie;vg	20490
@@ -154400,7 +154400,7 @@ columns:
 南京公司	nan;ss,sp jing;if gong;fp si;ro	0
 南京公安	nan;ss,sp jing;if gong;fp an;iy	0
 南京公用	nan;ss,sp jing;if gong;fp yong;lp	0
-南京六合	nan;ss,sp jing;if liu;if he;eo	31930
+南京六合	nan;ss,sp jing;if liu;if he;eo	12496
 南京农业	nan;ss,sp jing;if nong;ih ye;pd,hd	1
 南京农大	nan;ss,sp jing;if nong;ih da;xx	0
 南京出发	nan;ss,sp jing;if chu;pp,rp fa;rh,rl	0
@@ -156228,7 +156228,7 @@ columns:
 卡利斯	ka;ph li;ui si;vp	1
 卡利朱里	ka;ph li;ui zhu;ee li;vg	0
 卡利集团	ka;ph li;ui ji;xw tuan;nu	0
-卡刷包	ka;ph shua;qi bao;ut	24051
+卡刷包	ka;ph shua;qi bao;ut	15612
 卡加利	ka;ph jia;uo li;ui	0
 卡加延	ka;ph jia;uo yan;uq	32759
 卡加斯	ka;ph jia;uo si;vp	1
@@ -156506,9 +156506,9 @@ columns:
 卡牌类	ka;ph pai;us lei;lx	33889
 卡特兰	ka;ph te;bk lan;fu	27989
 卡特总统	ka;ph te;bk zong;fn tong;ek	0
-卡特林	ka;ph te;bk lin;ww	35433
+卡特林	ka;ph te;bk lin;ww	17548
 卡特特工	ka;ph te;bk te;bk gong;pp	0
-卡特琳	ka;ph te;bk lin;aw	24000
+卡特琳	ka;ph te;bk lin;aw	18061
 卡玛拉	ka;ph ma;az la;jb	0
 卡玛泰姬	ka;ph ma;az tai;uf,uo ji;yr	0
 卡琳娜	ka;ph lin;aw na;yb	0
@@ -156574,7 +156574,7 @@ columns:
 卡若区	ka;ph ruo;zo qu;dr	25446
 卡莉斯塔	ka;ph li;zi si;vp ta;go	31637
 卡莉芙拉	ka;ph li;zi fu;ze la;jb	26546
-卡莫拉	ka;ph mo;zx la;jb	5725
+卡莫拉	ka;ph mo;zx la;jb	31
 卡莱尔	ka;ph lai;zf,zl er;gf	32054
 卡莱布	ka;ph lai;zf,zl bu;sy,dy	0
 卡莱罗	ka;ph lai;zf,zl luo;af	0
@@ -156709,7 +156709,7 @@ columns:
 卡马尔	ka;ph ma;zz er;gf	0
 卡马波夫	ka;ph ma;zz bo;kl fu;ee	0
 卡骆驰	ka;ph luo;zo chi;zr	22965
-卡魔拉	ka;ph mo;ds,rs,rp,dp la;jb	36010
+卡魔拉	ka;ph mo;ds,rs,rp,dp la;jb	100
 卢一峰	lu;pq yi;dd feng;pa	1
 卢世瑜	lu;pq shi;vr yu;ai	0
 卢东亮	lu;pq dong;df,af liang;ii	0
@@ -162719,7 +162719,7 @@ columns:
 又上进	you;ll shang;pd,pu jin;uq	31366
 又下一城	you;ll xia;dh yi;dd cheng;gh	30690
 又下令	you;ll xia;dh ling;ep,eh	33329
-又下雨	you;ll xia;dh yu;yy	28179
+又下雨	you;ll xia;dh yu;yy	21423
 又不会做	you;ll bu;dh,df hui;ep zuo;xj	0
 又不允许	you;ll bu;dh,df yun;pk xu;cs	0
 又不同	you;ll bu;dh,df tong;oo	35479
@@ -162859,7 +162859,7 @@ columns:
 又想起来	you;ll xiang;wn qi;qt,gt lai;uf,dl,ef	35134
 又感慨	you;ll gan;rn,hn kai;nk,nr	33134
 又成功	you;ll cheng;rh gong;pu	34933
-又或者	you;ll huo;ad,ha,ah,dh zhe;gv	45051
+又或者	you;ll huo;ad,ha,ah,dh zhe;gv	37954
 又或者是	you;ll huo;ad,ha,ah,dh zhe;gv shi;ve	36618
 又或许	you;ll huo;ad,ha,ah,dh xu;cs	35760
 又打不过	you;ll da;jj bu;dh,df guo;kq	33567
@@ -162902,7 +162902,7 @@ columns:
 又显瘦	you;ll xian;vd shou;ml	34644
 又显示	you;ll xian;vd shi;uf	23732
 又暖又甜	you;ll nuan;vl you;ll tian;sv	29118
-又更新	you;ll geng;dy,dh xin;bp	36866
+又更新	you;ll geng;dy,dh xin;bp	33432
 又有一次	you;ll you;sl,dl yi;dd ci;fe	34058
 又有人问	you;ll you;sl,dl ren;ee wen;oo	32759
 又有何难	you;ll you;sl,dl he;xj,xo nan;la	21674
@@ -163371,7 +163371,7 @@ columns:
 及时施肥	ji;uh,rh shi;vk shi;fr fei;lt	29365
 及时曝光	ji;uh,rh shi;vk bao;vo,vf guang;hk	0
 及时更换	ji;uh,rh shi;vk geng;dy,dh huan;jx,je	1
-及时更新	ji;uh,rh shi;vk geng;dy,dh xin;bp	44299
+及时更新	ji;uh,rh shi;vk geng;dy,dh xin;bp	33633
 及时更正	ji;uh,rh shi;vk geng;dy,dh zheng;dr	0
 及时有效	ji;uh,rh shi;vk you;sl,dl xiao;ij	35905
 及时服务	ji;uh,rh shi;vk fu;ll wu;ju	33097
@@ -165040,7 +165040,7 @@ columns:
 反伏击	fan;ul fu;xb,xh ji;up	30558
 反伤甲	fan;ul shang;xu jia;vp	27940
 反体制	fan;ul ti;xd zhi;bi,ei	33567
-反侦查	fan;ul zhen;xm cha;wd	37100
+反侦查	fan;ul zhen;xm cha;wd	34163
 反修例	fan;ul xiu;xu li;xi	35159
 反假币	fan;ul jia;xl bi;uy	31589
 反假货币	fan;ul jia;xl huo;xm bi;uy	30284
@@ -165595,7 +165595,7 @@ columns:
 反映真实	fan;ul ying;ve,vx zhen;sf shi;ix	34058
 反映诉求	fan;ul ying;ve,vx su;ch qiu;dh,df	32622
 反映迅速	fan;ul ying;ve,vx xun;rq su;dq	29879
-反映过	fan;ul ying;ve,vx guo;kq	37529
+反映过	fan;ul ying;ve,vx guo;kq	35078
 反映迟钝	fan;ul ying;ve,vx chi;qq dun;dr	32582
 反暴力	fan;ul bao;vf,vo li;uu	33259
 反暴恐	fan;ul bao;vf,vo kong;pn	7224
@@ -170484,7 +170484,7 @@ columns:
 古北口镇	gu;so bei;la kou;oo zhen;df	12496
 古北水镇	gu;so bei;la shui;oo zhen;df	0
 古医书	gu;so yi;dr shu;rh	25753
-古县城	gu;so xian;pp cheng;gh	27034
+古县城	gu;so xian;pp cheng;gh	18061
 古史辨	gu;so shi;oy,oh bian;bu,bs	32622
 古商城	gu;so shang;io cheng;gh	34882
 古商道	gu;so shang;io dao;fq	30483
@@ -172210,7 +172210,7 @@ columns:
 只顾埋头	zhi;of gu;rm mai;gg tou;hx	0
 只顾赚钱	zhi;of gu;rm zhuan;mf qian;da	0
 只高不低	zhi;of gao;io bu;dh,df di;xh	32931
-叫一叫	jiao;op yi;dd jiao;op	31565
+叫一叫	jiao;op yi;dd jiao;op	28430
 叫三声	jiao;op san;uu sheng;gp,gu	32098
 叫上朋友	jiao;op shang;pd,pu peng;ll you;dl,sl	33134
 叫不上名	jiao;op bu;dh,df shang;pd,pu ming;fo	35220
@@ -172794,7 +172794,7 @@ columns:
 可以喝茶	ke;jj,jo yi;re he;or cha;zf	0
 可以喝酒	ke;jj,jo yi;re he;or jiu;kd	0
 可以喷	ke;jj,jo yi;re pen;om	34671
-可以嘛	ke;jj,jo yi;re ma;od,ow	31733
+可以嘛	ke;jj,jo yi;re ma;od,ow	25204
 可以回味	ke;jj,jo yi;re hui;no wei;oe	0
 可以回复	ke;jj,jo yi;re hui;no fu;ej	34251
 可以回头	ke;jj,jo yi;re hui;no tou;hx	0
@@ -172916,7 +172916,7 @@ columns:
 可以忍受	ke;jj,jo yi;re ren;in,rn shou;hl	36046
 可以忍耐	ke;jj,jo yi;re ren;in,rn nai;ek	0
 可以忘掉	ke;jj,jo yi;re wang;in diao;js	0
-可以忘记	ke;jj,jo yi;re wang;in ji;ct	24590
+可以忘记	ke;jj,jo yi;re wang;in ji;ct	38
 可以快速	ke;jj,jo yi;re kuai;nx,ne su;dq	38327
 可以念	ke;jj,jo yi;re nian;en	33449
 可以怎样	ke;jj,jo yi;re zen;en yang;wp,ws	34933
@@ -175907,7 +175907,7 @@ columns:
 叶浅予	ye;os qian;ka yu;pp	20788
 叶浩然	ye;os hao;ko ran;fn,un	0
 叶浮生	ye;os fu;ka sheng;eg	0
-叶海亚	ye;os hai;kh ya;dd	9337
+叶海亚	ye;os hai;kh ya;dd	1
 叶海棠	ye;os hai;kh tang;hw	1
 叶海波	ye;os hai;kh bo;kl	0
 叶海燕	ye;os hai;kh yan;vn	30747
@@ -181817,7 +181817,7 @@ columns:
 同意协议	tong;oo yi;bn,cn xie;sf yi;ch,cy	31896
 同意变更	tong;oo yi;bn,cn bian;il geng;dy,dh	31685
 同意同意	tong;oo yi;bn,cn tong;oo yi;bn,cn	33259
-同意吗	tong;oo yi;bn,cn ma;oz	42275
+同意吗	tong;oo yi;bn,cn ma;oz	35610
 同意安装	tong;oo yi;bn,cn an;iy zhuang;lk	30126
 同意实施	tong;oo yi;bn,cn shi;ix shi;fr	33134
 同意对方	tong;oo yi;bn,cn dui;lk fang;ff	33567
@@ -183580,7 +183580,7 @@ columns:
 后背箱	hou;uo bei;ll xiang;ns	0
 后背纹身	hou;uo bei;ll wen;ej shen;uu	0
 后背部	hou;uo bei;ll bu;bb	33097
-后背门	hou;uo bei;ll men;oo	24590
+后背门	hou;uo bei;ll men;oo	20691
 后脑勺疼	hou;uo nao;lp,ly shao;uh teng;mh	30558
 后脖子	hou;uo bo;la zi;aa	34096
 后腰位置	hou;uo yao;ly wei;xb zhi;ad,au,as	33415
@@ -183699,7 +183699,7 @@ columns:
 吏治腐败	li;dh,dy zhi;ko fu;re bai;mj	31637
 吏部郎中	li;dh,dy bu;bb lang;hb zhong;op	32681
 吐一口	tu;og yi;dd kou;oo	34096
-吐一吐	tu;og yi;dd tu;og	32377
+吐一吐	tu;og yi;dd tu;og	22215
 吐丝机	tu;og si;ee,rd ji;wi	19838
 吐丝管	tu;og si;ee,rd guan;nd	19953
 吐个槽	tu;og ge;ep cao;wv	35268
@@ -185950,7 +185950,7 @@ columns:
 吴汝纶	wu;ox ru;ky lun;ea	1
 吴江一	wu;ox jiang;kp yi;dd	0
 吴江人	wu;ox jiang;kp ren;ee	0
-吴江区	wu;ox jiang;kp qu;dr	34972
+吴江区	wu;ox jiang;kp qu;dr	29365
 吴江汾湖	wu;ox jiang;kp fen;ki,ku hu;kl	0
 吴江法院	wu;ox jiang;kp fa;kp yuan;bk	0
 吴江红五	wu;ox jiang;kp hong;ep wu;gg	0
@@ -186643,7 +186643,7 @@ columns:
 吸鼻子	xi;oh bi;sp,sz zi;aa	35857
 吸鼻涕	xi;oh bi;sp,sz ti;ku	32582
 吹一口气	chui;oe yi;dd kou;oo qi;ss	32531
-吹一吹	chui;oe yi;dd chui;oe	37560
+吹一吹	chui;oe yi;dd chui;oe	34133
 吹一年	chui;oe yi;dd nian;es	31745
 吹一波	chui;oe yi;dd bo;kl	33889
 吹一辈子	chui;oe yi;dd bei;pt,ut zi;aa	34486
@@ -186769,7 +186769,7 @@ columns:
 呀呀呀呀	ya;ou ya;ou ya;ou ya;ou	0
 呀哈哈	ya;ou ha;oo ha;oo	36318
 呀诺达	ya;ou nuo;co da;xq	33889
-呃呃呃	e;ot e;ot e;ot	36553
+呃呃呃	e;ot e;ot e;ot	28340
 呆一天	dai;ow yi;dd tian;ue	34058
 呆上几天	dai;ow shang;pd,pu ji;ii tian;ue	31302
 呆不住	dai;ow bu;dh,df zhu;xa,xg	33997
@@ -191994,7 +191994,7 @@ columns:
 唔唔唔唔	wu;oo wu;oo wu;oo wu;oo	0
 唔好意思	wu;oo hao;ya yi;bn,cn si;wn	33294
 唔开心	wu;oo kai;dz,dp,up xin;nn	31953
-唠一唠	lao;ou yi;dd lao;ou	35942
+唠一唠	lao;ou yi;dd lao;ou	32710
 唠两句	lao;ou liang;de ju;ii	31528
 唠叨两句	lao;ou dao;oi,ou liang;de ju;ii	0
 唠叨侠	lao;ou dao;oi,ou xia;xx	0
@@ -194079,7 +194079,7 @@ columns:
 啮合齿轮	nie;op he;eo chi;rp lun;ta	1
 啰唆一句	luo;of suo;oj yi;dd ju;ii	25407
 啰唆几句	luo;of suo;oj ji;ii ju;ii	27816
-啵一个	bo;ol yi;dd ge;ep	40951
+啵一个	bo;ol yi;dd ge;ep	12000
 啵啵啵	bo;ol bo;ol bo;ol	0
 啵啵虎	bo;ol bo;ol hu;pi	0
 啵啵鱼	bo;ol bo;ol yu;qq	0
@@ -194469,7 +194469,7 @@ columns:
 喘过气	chuan;oe guo;kq qi;ss	32710
 喘过气来	chuan;oe guo;kq qi;ss lai;uf,dl,ef	32345
 喜上心头	xi;go shang;pd,pu xin;nn tou;hx	29118
-喜不喜	xi;go bu;dh,df xi;go	5725
+喜不喜	xi;go bu;dh,df xi;go	3
 喜不胜收	xi;go bu;dh,df sheng;la,lg shou;rj	0
 喜与忧	xi;go yu;dd you;nh	31953
 喜与悲	xi;go yu;dd bei;pn,un	32009
@@ -195234,7 +195234,7 @@ columns:
 喝完水	he;or wan;ik shui;oo	34058
 喝完水后	he;or wan;ik shui;oo hou;uo	31302
 喝完茶	he;or wan;ik cha;zf	33674
-喝完酒	he;or wan;ik jiu;kd	35392
+喝完酒	he;or wan;ik jiu;kd	35375
 喝完酒后	he;or wan;ik jiu;kd hou;uo	0
 喝小米粥	he;or xiao;pf mi;ll zhou;rr	32759
 喝小酒	he;or xiao;pf jiu;kd	21912
@@ -195808,7 +195808,7 @@ columns:
 嘉兴原子	jia;go xing;hf yuan;rf zi;aa	0
 嘉兴嘉善	jia;go xing;hf jia;go shan;fo	12496
 嘉兴在线	jia;go xing;hf zai;dg,sg xian;ea	0
-嘉兴学院	jia;go xing;hf xue;ha yuan;bk	12000
+嘉兴学院	jia;go xing;hf xue;ha yuan;bk	0
 嘉兴市区	jia;go xing;hf shi;iy qu;dr	0
 嘉兴市委	jia;go xing;hf shi;iy wei;uy	0
 嘉兴平湖	jia;go xing;hf ping;ds,sf hu;kl	12496
@@ -196043,7 +196043,7 @@ columns:
 嘲笑一番	chao;ol xiao;nx yi;dd fan;hw,uw	0
 嘲笑他人	chao;ol xiao;nx ta;xr ren;ee	0
 嘲笑别人	chao;ol xiao;nx bie;oi ren;ee	34451
-嘲笑声	chao;ol xiao;nx sheng;gp,gu	42118
+嘲笑声	chao;ol xiao;nx sheng;gp,gu	24950
 嘲讽动作	chao;ol feng;cy dong;uu zuo;xu	0
 嘲讽声	chao;ol feng;cy sheng;gp,gu	31896
 嘲讽对手	chao;ol feng;cy dui;lk shou;up	0
@@ -196201,7 +196201,7 @@ columns:
 嘿嘿一笑	hei;on hei;on yi;dd xiao;nx	35973
 嘿嘿傻笑	hei;on hei;on sha;xj xiao;nx	0
 嘿嘿冷笑	hei;on hei;on leng;fp,fh xiao;nx	0
-嘿嘿嘿嘿	hei;on hei;on hei;on hei;on	36553
+嘿嘿嘿嘿	hei;on hei;on hei;on hei;on	29195
 嘿嘿在线	hei;on hei;on zai;dg,sg xian;ea	0
 嘿嘿漫画	hei;on hei;on man;kl hua;dp	0
 嘿嘿的笑	hei;on hei;on de;sh xiao;nx	33818
@@ -196804,7 +196804,7 @@ columns:
 四五秒	si;nk wu;gg miao;uu	31953
 四五级	si;nk wu;gg ji;eh	18675
 四五线	si;nk wu;gg xian;ea	35047
-四五趟	si;nk wu;gg tang;go,qo	40521
+四五趟	si;nk wu;gg tang;go,qo	24154
 四五辆	si;nk wu;gg liang;te	31172
 四五遍	si;nk wu;gg bian;qq	31378
 四五道	si;nk wu;gg dao;fq	19092
@@ -196953,7 +196953,7 @@ columns:
 四十余岁	si;nk shi;ss yu;ef sui;pf	15612
 四十余年	si;nk shi;ss yu;ef nian;es	27317
 四十余种	si;nk shi;ss yu;ef zhong;up	30284
-四十倍	si;nk shi;ss bei;xo	31237
+四十倍	si;nk shi;ss bei;xo	19838
 四十八寨	si;nk shi;ss ba;ff zhai;if	25936
 四十八岁	si;nk shi;ss ba;ff sui;pf	22359
 四十八年	si;nk shi;ss ba;ff nian;es	26975
@@ -204527,7 +204527,7 @@ columns:
 图谱分析	tu;nh pu;cv fen;fu,fi xi;wp	0
 图里河	tu;nh li;vg he;kj,ko	32661
 图里琛	tu;nh li;vg chen;aw	0
-图里面	tu;nh li;vg mian;dd,du	35298
+图里面	tu;nh li;vg mian;dd,du	34997
 图鉴中	tu;nh jian;pd,pf zhong;op	32345
 图鉴中国	tu;nh jian;pd,pf zhong;op guo;na,nh	27345
 图鉴大全	tu;nh jian;pd,pf da;xx quan;ea	27480
@@ -206582,7 +206582,7 @@ columns:
 坐在后排	zuo;eg zai;dg,sg hou;uo pai;ju,jp	1
 坐在后面	zuo;eg zai;dg,sg hou;uo mian;dd,du	35022
 坐在吧台	zuo;eg zai;dg,sg ba;ot tai;po	0
-坐在哪	zuo;eg zai;dg,sg na;ob	36553
+坐在哪	zuo;eg zai;dg,sg na;ob	33259
 坐在哪里	zuo;eg zai;dg,sg na;ob li;vg	37298
 坐在场边	zuo;eg zai;dg,sg chang;gu bian;uq	32710
 坐在外面	zuo;eg zai;dg,sg wai;fh mian;dd,du	0
@@ -206615,8 +206615,8 @@ columns:
 坐在车内	zuo;eg zai;dg,sg che;tt nei;oe	34058
 坐在车里	zuo;eg zai;dg,sg che;tt li;vg	35683
 坐在轮椅	zuo;eg zai;dg,sg lun;ta yi;wj,wo	35660
-坐在那	zuo;eg zai;dg,sg na;rb	42275
-坐在那儿	zuo;eg zai;dg,sg na;rb er;kk	42275
+坐在那	zuo;eg zai;dg,sg na;rb	33810
+坐在那儿	zuo;eg zai;dg,sg na;rb er;kk	30331
 坐在里面	zuo;eg zai;dg,sg li;vg mian;dd,du	36337
 坐在门口	zuo;eg zai;dg,sg men;oo kou;oo	35760
 坐在阳台	zuo;eg zai;dg,sg yang;bv tai;po	0
@@ -212119,7 +212119,7 @@ columns:
 增福祉	zeng;gv fu;hw zhi;hr	27816
 增程器	zeng;gv cheng;ua qi;oo	29548
 增程型	zeng;gv cheng;ua xing;ug	15612
-增程式	zeng;gv cheng;ua shi;dh,ha,ap	36543
+增程式	zeng;gv cheng;ua shi;dh,ha,ap	34731
 增程版	zeng;gv cheng;ua ban;ul	30690
 增程电动	zeng;gv cheng;ua dian;ee,ve dong;uu	30558
 增肌减脂	zeng;gv ji;li jian;fh zhi;lv	35738
@@ -214212,7 +214212,7 @@ columns:
 复阳病例	fu;ej yang;bv bing;me li;xi	25936
 复隔中	fu;ej ge;bp zhong;op	31366
 复音口琴	fu;ej yin;cc,bv kou;oo qin;ar	33818
-夏一可	xia;dj yi;dd ke;jj,jo	24590
+夏一可	xia;dj yi;dd ke;jj,jo	0
 夏一瑶	xia;dj yi;dd yao;ap	18675
 夏七夕	xia;dj qi;aa xi;ff	30483
 夏三月	xia;dj san;uu yue;ll	30362
@@ -217538,7 +217538,7 @@ columns:
 多影响	duo;ff ying;vu xiang;oo	36405
 多微孔	duo;ff wei;hj kong;ar	0
 多微笑	duo;ff wei;hj xiao;nx	33006
-多德士	duo;ff de;hn shi;gg	3612
+多德士	duo;ff de;hn shi;gg	1
 多心疼	duo;ff xin;nn teng;mh	33920
 多心经	duo;ff xin;nn jing;ep	33997
 多心酸	duo;ff xin;nn suan;pj	33097
@@ -218419,7 +218419,7 @@ columns:
 多药耐药	duo;ff yao;zh nai;ek yao;zh	30206
 多菲雷亚	duo;ff fei;zu lei;yw ya;dd	0
 多萝茜	duo;ff luo;zf qian;zp	12000
-多萝西	duo;ff luo;zf xi;pp	28919
+多萝西	duo;ff luo;zf xi;pp	27149
 多萝西娅	duo;ff luo;zf xi;pp ya;yd	31803
 多营养	duo;ff ying;zo yang;fp,fz	35479
 多蒙特	duo;ff meng;zh te;bk	34193
@@ -218514,9 +218514,9 @@ columns:
 多跑一趟	duo;ff pao;gt yi;dd tang;go,qo	0
 多跑几次	duo;ff pao;gt ji;ii ci;fe	0
 多跑几趟	duo;ff pao;gt ji;ii tang;go,qo	32009
-多跑步	duo;ff pao;gt bu;ru	42275
+多跑步	duo;ff pao;gt bu;ru	23028
 多跑腿	duo;ff pao;gt tui;lq	31366
-多跑跑	duo;ff pao;gt pao;gt	42275
+多跑跑	duo;ff pao;gt pao;gt	28272
 多跑路	duo;ff pao;gt lu;go	32931
 多路公交	duo;ff lu;go gong;fp jiao;iy	0
 多路况	duo;ff lu;go kuang;fk	33415
@@ -218665,7 +218665,7 @@ columns:
 多麻烦	duo;ff ma;dd,rw fan;tm	36618
 多鼓励	duo;ff gu;gl li;ru,eu	35610
 多齐尔	duo;ff qi;jp,jz er;gf	14765
-夜不归	ye;ih bu;dh,df gui;ps	10837
+夜不归	ye;ih bu;dh,df gui;ps	3
 夜不眠	ye;ih bu;dh,df mian;sr	33850
 夜世界	ye;ih shi;vr jie;wp,wz	31119
 夜之锋刃	ye;ih zhi;hh feng;da ren;ih,rh	22637
@@ -222117,7 +222117,7 @@ columns:
 大开城门	da;xx kai;dz,dp,up cheng;gh men;oo	30860
 大开放	da;xx kai;dz,dp,up fang;fj	35638
 大开本	da;xx kai;dz,dp,up ben;wd	25602
-大开眼戒	da;xx kai;dz,dp,up yan;sh jie;dh,ap,ha,az	5725
+大开眼戒	da;xx kai;dz,dp,up yan;sh jie;dh,ap,ha,az	100
 大开眼见	da;xx kai;dz,dp,up yan;sh jian;pk,pr	0
 大开脑洞	da;xx kai;dz,dp,up nao;lp,ly dong;ko	34521
 大开销	da;xx kai;dz,dp,up xiao;dl	33483
@@ -224750,7 +224750,7 @@ columns:
 大视频	da;xx shi;hk,hr pin;rm	33794
 大角咀	da;xx jiao;gp ju;ou	34791
 大角岑生	da;xx jiao;gp cen;pr sheng;eg	29458
-大角星	da;xx jiao;gp xing;vg,va	30818
+大角星	da;xx jiao;gp xing;vg,va	24543
 大角湾	da;xx jiao;gp wan;kr	10141
 大角牛	da;xx jiao;gp niu;bb	28648
 大角羊	da;xx jiao;gp yang;fp,fs	32439
@@ -228527,7 +228527,7 @@ columns:
 太亲民	tai;xh qin;bf,bw min;rr	20174
 太亲近	tai;xh qin;bf,bw jin;uq	33294
 太人性化	tai;xh ren;ee xing;ng,na hua;xa	33674
-太仁慈	tai;xh ren;xu ci;fn	29655
+太仁慈	tai;xh ren;xu ci;fn	23028
 太仆卿	tai;xh pu;xh qing;ub	13753
 太仆少卿	tai;xh pu;xh shao;fu,pu qing;ub	32292
 太仓人	tai;xh cang;et ren;ee	32398
@@ -228550,7 +228550,7 @@ columns:
 太会说话	tai;xh hui;ep shuo;ck hua;co	0
 太伟大	tai;xh wei;xp da;xx	34610
 太伤人	tai;xh shang;xu ren;ee	34163
-太伤心	tai;xh shang;xu xin;nn	36082
+太伤心	tai;xh shang;xu xin;nn	24682
 太伤感	tai;xh shang;xu gan;rn,hn	33294
 太伤感情	tai;xh shang;xu gan;rn,hn qing;nl	31685
 太低俗	tai;xh di;xh su;xo	32292
@@ -228861,7 +228861,7 @@ columns:
 太妖孽	tai;xh yao;yx nie;za	31185
 太妖艳	tai;xh yao;yx yan;at	26113
 太姥姥	tai;xh lao;ya lao;ya	32622
-太姥山镇	tai;xh lao;ya shan;pp zhen;df	23947
+太姥山镇	tai;xh lao;ya shan;pp zhen;df	12496
 太姥爷	tai;xh lao;ya ye;fb	33006
 太威武	tai;xh wei;rh wu;dr,ha	32398
 太娇惯	tai;xh jiao;yp,yz guan;nm	31685
@@ -229088,7 +229088,7 @@ columns:
 太慈桥	tai;xh ci;fn qiao;wz,wp	26546
 太慢热	tai;xh man;nl re;jn	30818
 太憋屈	tai;xh bie;fn,hn qu;qp	33778
-太懂事	tai;xh dong;ng shi;dp	36553
+太懂事	tai;xh dong;ng shi;dp	34451
 太懂你	tai;xh dong;ng ni;xf	32661
 太懒惰	tai;xh lan;nm duo;nl	31850
 太懒散	tai;xh lan;nm san;zj	31850
@@ -229332,7 +229332,7 @@ columns:
 太潦草	tai;xh liao;kf cao;zs	32480
 太潮流	tai;xh chao;kl liu;kr	30888
 太潮湿	tai;xh chao;kl shi;kd	33006
-太激动	tai;xh ji;kj dong;uu	36553
+太激动	tai;xh ji;kj dong;uu	29979
 太激情	tai;xh ji;kj qing;nl	30632
 太火热	tai;xh huo;tt re;jn	31466
 太火辣	tai;xh huo;tt la;bf	30747
@@ -230465,7 +230465,7 @@ columns:
 失恋过	shi;ee lian;in guo;kq	32931
 失恋阴影	shi;ee lian;in yin;bl ying;vu	0
 失意之人	shi;ee yi;bn,cn zhi;hh ren;ee	29271
-失意时	shi;ee yi;bn,cn shi;vk	33052
+失意时	shi;ee yi;bn,cn shi;vk	26283
 失意者	shi;ee yi;bn,cn zhe;gv	29742
 失手打死	shi;ee shou;up da;jj si;ff	32292
 失手杀人	shi;ee shou;up sha;yf ren;ee	30558
@@ -231160,7 +231160,7 @@ columns:
 夸老婆	kua;xr lao;ga po;ky	30423
 夸赞不已	kua;xr zan;bm bu;dh,df yi;tt	30888
 夸赞孩子	kua;xr zan;bm hai;ae,ah zi;aa	0
-夹一夹	jia;dx yi;dd jia;dx	25327
+夹一夹	jia;dx yi;dd jia;dx	22066
 夹一筷子	jia;dx yi;dd kuai;nx,ne zi;aa	32798
 夹克外套	jia;dx ke;sk wai;fh tao;xp,xh	0
 夹克式	jia;dx ke;sk shi;dh,ha,ap	30888
@@ -231169,7 +231169,7 @@ columns:
 夹克男装	jia;dx ke;sk nan;wu zhuang;lk	0
 夹克管	jia;dx ke;sk guan;nd	0
 夹具设计	jia;dx ju;pf,sf she;cl ji;cs	28999
-夹出来	jia;dx chu;pp,rp lai;uf,dl,ef	35632
+夹出来	jia;dx chu;pp,rp lai;uf,dl,ef	34163
 夹击中	jia;dx ji;up zhong;op	32009
 夹击之势	jia;dx ji;up zhi;hh shi;ju	31416
 夹功能	jia;dx gong;pu neng;pa	24682
@@ -233683,7 +233683,7 @@ columns:
 女性人生	nv;yy xing;ng,na ren;ee sheng;eg	0
 女性人群	nv;yy xing;ng,na ren;ee qun;rp,sp,ss	0
 女性代表	nv;yy xing;ng,na dai;xa,xh biao;ah	0
-女性们	nv;yy xing;ng,na men;xo	36553
+女性们	nv;yy xing;ng,na men;xo	34170
 女性价值	nv;yy xing;ng,na jia;xp,xz zhi;xd,xu,xs	0
 女性优先	nv;yy xing;ng,na you;xh xian;bk	32098
 女性优雅	nv;yy xing;ng,na you;xh ya;da	0
@@ -234031,7 +234031,7 @@ columns:
 女朋友看	nv;yy peng;ll you;dl,sl kan;us	34850
 女朋友问	nv;yy peng;ll you;dl,sl wen;oo	34193
 女服务	nv;yy fu;ll wu;ju	0
-女服务生	nv;yy fu;ll wu;ju sheng;eg	36553
+女服务生	nv;yy fu;ll wu;ju sheng;eg	34997
 女服装	nv;yy fu;ll zhuang;lk	0
 女本柔弱	nv;yy ben;wd rou;pw ruo;rf	29913
 女机械	nv;yy ji;wi xie;wa,wz,wp,wh	30998
@@ -236081,7 +236081,7 @@ columns:
 好想次	hao;ya xiang;wn ci;fe	0
 好想死	hao;ya xiang;wn si;ff	32759
 好想求	hao;ya xiang;wn qiu;dh,df	1
-好想法	hao;ya xiang;wn fa;kp	40163
+好想法	hao;ya xiang;wn fa;kp	34576
 好想玩	hao;ya xiang;wn wan;ak	33134
 好想生	hao;ya xiang;wn sheng;eg	31366
 好想看	hao;ya xiang;wn kan;us	34965
@@ -240110,7 +240110,7 @@ columns:
 姑娘问	gu;yo niang;yh wen;oo	34266
 姑婆山	gu;yo po;ky shan;pp	31685
 姑射仙子	gu;yo she;uk xian;xp zi;aa	28540
-姑射山	gu;yo she;uk shan;pp	25327
+姑射山	gu;yo she;uk shan;pp	17548
 姑射郡主	gu;yo she;uk jun;rb,sb zhu;ig,ha	19953
 姑息性	gu;yo xi;sn xing;ng,na	32622
 姑息纵容	gu;yo xi;sn zong;ee rong;io	31803
@@ -247292,7 +247292,7 @@ columns:
 宇宙之王	yu;is zhou;ip,id zhi;hh wang;aa	30943
 宇宙之眼	yu;is zhou;ip,id zhi;hh yan;sh	31185
 宇宙之神	yu;is zhou;ip,id zhi;hh shen;hp	0
-宇宙之种	yu;is zhou;ip,id zhi;hh zhong;up	5725
+宇宙之种	yu;is zhou;ip,id zhi;hh zhong;up	1
 宇宙之谜	yu;is zhou;ip,id zhi;hh mi;cq	0
 宇宙之间	yu;is zhou;ip,id zhi;hh jian;ov	0
 宇宙人生	yu;is zhou;ip,id ren;ee sheng;eg	0
@@ -247772,7 +247772,7 @@ columns:
 安全事宜	an;iy quan;ea shi;dp yi;iu	30558
 安全事项	an;iy quan;ea shi;dp xiang;pm	34549
 安全云	an;iy quan;ea yun;up	33600
-安全些	an;iy quan;ea xie;ru	40597
+安全些	an;iy quan;ea xie;ru	34229
 安全交底	an;iy quan;ea jiao;iy di;rh	29530
 安全交易	an;iy quan;ea jiao;iy yi;vi,vu	0
 安全交通	an;iy quan;ea jiao;iy tong;pq	0
@@ -248092,7 +248092,7 @@ columns:
 安全港	an;iy quan;ea gang;kt	32968
 安全港湾	an;iy quan;ea gang;kt wan;kr	0
 安全演练	an;iy quan;ea yan;kf lian;ef	0
-安全点	an;iy quan;ea dian;pn	36005
+安全点	an;iy quan;ea dian;pn	34423
 安全爬梯	an;iy quan;ea pa;ut ti;wu	0
 安全版	an;iy quan;ea ban;ul	0
 安全牌	an;iy quan;ea pai;us	33052
@@ -248672,7 +248672,7 @@ columns:
 安徽全椒	an;iy hui;hj quan;ea jiao;wl	0
 安徽公司	an;iy hui;hj gong;fp si;ro	0
 安徽公安	an;iy hui;hj gong;fp an;iy	0
-安徽六安	an;iy hui;hj lu;if an;iy	24590
+安徽六安	an;iy hui;hj lu;if an;iy	12496
 安徽农业	an;iy hui;hj nong;ih ye;pd,hd	0
 安徽凤台	an;iy hui;hj feng;il tai;po	0
 安徽凤阳	an;iy hui;hj feng;il yang;bv	0
@@ -257346,7 +257346,7 @@ columns:
 宫殿遗址	gong;io dian;ql yi;fq,oq zhi;gr	0
 宫河玛雅	gong;io he;kj,ko ma;az ya;da	0
 宫泽贤治	gong;io ze;kp xian;pm zhi;ko	31132
-宫濑里子	gong;io lai;km li;vg zi;aa	45887
+宫濑里子	gong;io lai;km li;vg zi;aa	12496
 宫田幸季	gong;io tian;ww xing;gs ji;ua	32398
 宫粉紫荆	gong;io fen;li,lu zi;rf jing;zi	0
 宫缩乏力	gong;io suo;eo,es fa;uh li;uu	31896
@@ -261148,7 +261148,7 @@ columns:
 寺院内	si;gk yuan;bk nei;oe	33134
 寺院里	si;gk yuan;bk li;vg	34324
 寻一人	xun;sk yi;dd ren;ee	1
-寻一寻	xun;sk yi;dd xun;sk	28496
+寻一寻	xun;sk yi;dd xun;sk	10141
 寻不见	xun;sk bu;dh,df jian;pk,pr	33170
 寻主人	xun;sk zhu;ig,ha ren;ee	30943
 寻亲之旅	xun;sk qin;bf,bw zhi;hh lv;fh	0
@@ -262668,7 +262668,7 @@ columns:
 小主子们	xiao;pf zhu;ig,ha zi;aa men;xo	31185
 小主持	xiao;pf zhu;ig,ha chi;jk	33818
 小主持人	xiao;pf zhu;ig,ha chi;jk ren;ee	33134
-小主播	xiao;pf zhu;ig,ha bo;jw	35937
+小主播	xiao;pf zhu;ig,ha bo;jw	30528
 小主机	xiao;pf zhu;ig,ha ji;wi	31685
 小主演	xiao;pf zhu;ig,ha yan;kf	30423
 小主管	xiao;pf zhu;ig,ha guan;nd	33329
@@ -264081,7 +264081,7 @@ columns:
 小孩头	xiao;pf hai;ae,ah tou;hx	33006
 小孩好	xiao;pf hai;ae,ah hao;ya	33997
 小孩子吃	xiao;pf hai;ae,ah zi;aa chi;or	34549
-小孩子嘛	xiao;pf hai;ae,ah zi;aa ma;od,ow	24590
+小孩子嘛	xiao;pf hai;ae,ah zi;aa ma;od,ow	23894
 小孩子玩	xiao;pf hai;ae,ah zi;aa wan;ak	35327
 小孩子看	xiao;pf hai;ae,ah zi;aa kan;us	35952
 小孩学习	xiao;pf hai;ae,ah xue;ha xi;dd	1
@@ -264760,7 +264760,7 @@ columns:
 小改造	xiao;pf gai;tj zao;bq	30998
 小攻略	xiao;pf gong;pj lve;wo	33097
 小故宫	xiao;pf gu;sj gong;io	30483
-小故障	xiao;pf gu;sj zhang;bs	36005
+小故障	xiao;pf gu;sj zhang;bs	33818
 小敏感	xiao;pf min;ej gan;rn,hn	32931
 小敏爷爷	xiao;pf min;ej ye;fb ye;fb	0
 小敖丙	xiao;pf ao;aj bing;de	0
@@ -264929,7 +264929,7 @@ columns:
 小朱雀	xiao;pf zhu;ee que;ia,pa,fa	0
 小朵朵	xiao;pf duo;iw duo;iw	32798
 小机会	xiao;pf ji;wi hui;ep	32531
-小机器	xiao;pf ji;wi qi;oo	39653
+小机器	xiao;pf ji;wi qi;oo	35268
 小机器人	xiao;pf ji;wi qi;oo ren;ee	34882
 小机场	xiao;pf ji;wi chang;gu	33097
 小机构	xiao;pf ji;wi gou;wp	34395
@@ -265630,7 +265630,7 @@ columns:
 小白哥	xiao;pf bai;ss ge;jj	15063
 小白喵	xiao;pf bai;ss miao;ow	0
 小白屋	xiao;pf bai;ss wu;qg	30362
-小白帽	xiao;pf bai;ss mao;ys	24590
+小白帽	xiao;pf bai;ss mao;ys	19353
 小白必看	xiao;pf bai;ss bi;nu kan;us	0
 小白提问	xiao;pf bai;ss ti;je wen;oo	0
 小白教程	xiao;pf bai;ss jiao;gj cheng;ua	0
@@ -265649,7 +265649,7 @@ columns:
 小白狗	xiao;pf bai;ss gou;bi	19092
 小白狮	xiao;pf bai;ss shi;by	1
 小白猪	xiao;pf bai;ss zhu;bv	15612
-小白猫	xiao;pf bai;ss mao;bw	28179
+小白猫	xiao;pf bai;ss mao;bw	19838
 小白玉霜	xiao;pf bai;ss yu;ah,aa shuang;ys	0
 小白玩家	xiao;pf bai;ss wan;ak jia;ih	0
 小白球	xiao;pf bai;ss qiu;ah,af	22771
@@ -266473,7 +266473,7 @@ columns:
 小苏菲	xiao;pf su;zf fei;zu	0
 小苗价格	xiao;pf miao;zw jia;xp,xz ge;wo	0
 小苗苗	xiao;pf miao;zw miao;zw	13367
-小苞片	xiao;pf bao;zt pian;ur	9337
+小苞片	xiao;pf bao;zt pian;ur	1
 小英子	xiao;pf ying;zx,ze zi;aa	22569
 小英格兰	xiao;pf ying;zx,ze ge;wo lan;fu	31745
 小英雄们	xiao;pf ying;zx,ze xiong;da,sa men;xo	28132
@@ -267276,7 +267276,7 @@ columns:
 小饺子	xiao;pf jiao;gy zi;aa	33633
 小饼干	xiao;pf bing;gz,gp gan;ss	36046
 小馆子	xiao;pf guan;gd zi;aa	36274
-小馋猫	xiao;pf chan;gh mao;bw	34771
+小馋猫	xiao;pf chan;gh mao;bw	34229
 小香包	xiao;pf xiang;uv bao;ut	30998
 小香肠	xiao;pf xiang;uv chang;lu	34395
 小香肩	xiao;pf xiang;uv jian;ql	29913
@@ -267462,7 +267462,7 @@ columns:
 小黄点	xiao;pf huang;zf dian;pn	31366
 小黄牛	xiao;pf huang;zf niu;bb	33294
 小黄狗	xiao;pf huang;zf gou;bi	33097
-小黄猫	xiao;pf huang;zf mao;bw	28179
+小黄猫	xiao;pf huang;zf mao;bw	22965
 小黄瓜水	xiao;pf huang;zf gua;uh shui;oo	32622
 小黄米	xiao;pf huang;zf mi;ll	30998
 小黄网	xiao;pf huang;zf wang;oy	30362
@@ -268681,7 +268681,7 @@ columns:
 尧建云	yao;ak,dk jian;rq,sq yun;up	28919
 尧斯丹	yao;ak,dk si;vp dan;ua,ud,uz,od,oi	0
 尧舜时代	yao;ak,dk shun;hp shi;vk dai;xa,xh	0
-尧舜禹汤	yao;ak,dk shun;hp yu;uh tang;ku	38290
+尧舜禹汤	yao;ak,dk shun;hp yu;uh tang;ku	19478
 尬出天际	ga;sp,dp,sz chu;pp,rp tian;ue ji;bf	28540
 尬性十足	ga;sp,dp,sz xing;ng,na shi;ss zu;gg	19953
 就一口	jiu;ih yi;dd kou;oo	35456
@@ -269146,7 +269146,7 @@ columns:
 尼玛搜	ni;qa ma;az sou;jl	0
 尼玛次仁	ni;qa ma;az ci;fe ren;xu	0
 尼瑞斯	ni;qa rui;ae si;vp	0
-尼甘布	ni;qa gan;vv bu;sy,dy	5725
+尼甘布	ni;qa gan;vv bu;sy,dy	2
 尼科尔斯	ni;qa ke;uh,us er;gf si;vp	1
 尼科拉	ni;qa ke;uh,us la;jb	1
 尼科斯	ni;qa ke;uh,us si;vp	0
@@ -272251,7 +272251,7 @@ columns:
 山西菜	shan;pp xi;pp cai;zw	34576
 山西襄汾	shan;pp xi;pp xiang;ih fen;ki,ku	0
 山西证券	shan;pp xi;pp zheng;cr quan;fu,fi	34576
-山西话	shan;pp xi;pp hua;co	34771
+山西话	shan;pp xi;pp hua;co	25936
 山西资讯	shan;pp xi;pp zi;fm xun;cs	19092
 山西路桥	shan;pp xi;pp lu;go qiao;wz,wp	30747
 山西通志	shan;pp xi;pp tong;pq zhi;gn	31302
@@ -275530,7 +275530,7 @@ columns:
 左先生	zuo;sp,dp xian;bk sheng;eg	33134
 左公子	zuo;sp,dp gong;fp zi;aa	28816
 左冲右撞	zuo;sp,dp chong;fp you;so,do zhuang;jg	29913
-左利手	zuo;sp,dp li;ui shou;up	30818
+左利手	zuo;sp,dp li;ui shou;up	21912
 左到右	zuo;sp,dp dao;di you;so,do	36067
 左前侧	zuo;sp,dp qian;fi ce;xi	31466
 左前大灯	zuo;sp,dp qian;fi da;xx deng;tj	0
@@ -275621,7 +275621,7 @@ columns:
 左右瞧	zuo;sp,dp you;so,do qiao;sn	31953
 左右空间	zuo;sp,dp you;so,do kong;ip jian;ov	0
 左右线	zuo;sp,dp you;so,do xian;ea	32439
-左右结构	zuo;sp,dp you;so,do jie;eo gou;wp	24103
+左右结构	zuo;sp,dp you;so,do jie;eo gou;wp	20691
 左右翻	zuo;sp,dp you;so,do fan;hd,ud	33920
 左右翻转	zuo;sp,dp you;so,do fan;hd,ud zhuan;th	31589
 左右耳	zuo;sp,dp you;so,do er;dd,du	33746
@@ -276859,7 +276859,7 @@ columns:
 已消费	yi;tt xiao;kl fei;rm	31416
 已涨价	yi;tt zhang;kh jia;xp,xz	30690
 已淘汰	yi;tt tao;kp tai;kh	33294
-已添加	yi;tt tian;kf,kh jia;uo	43774
+已添加	yi;tt tian;kf,kh jia;uo	28627
 已清洗	yi;tt qing;kl xi;kk	35479
 已清理	yi;tt qing;kl li;ag	33674
 已清盘	yi;tt qing;kl pan;td,ta	29913
@@ -277244,7 +277244,7 @@ columns:
 巴旦木仁	ba;tt dan;vd mu;ww ren;xu	26826
 巴普洛夫	ba;tt pu;fv luo;ko fu;ee	0
 巴朗山	ba;tt lang;hl shan;pp	19092
-巴松措	ba;tt song;wp cuo;jv	41432
+巴松措	ba;tt song;wp cuo;jv	20174
 巴林氏	ba;tt lin;ww shi;uh,ur,rh	0
 巴林超	ba;tt lin;ww chao;go,qo	0
 巴格内尔	ba;tt ge;wo nei;oe er;gf	0
@@ -280059,7 +280059,7 @@ columns:
 帝骑哥	di;iy qi;zj,zo ge;jj	1
 带一件	dai;zy yi;dd jian;xb	34295
 带一份	dai;zy yi;dd fen;xi,xu	34644
-带一带	dai;zy yi;dd dai;zy	34771
+带一带	dai;zy yi;dd dai;zy	33170
 带一张	dai;zy yi;dd zhang;rh	34229
 带一把	dai;zy yi;dd ba;jt	34096
 带一本书	dai;zy yi;dd ben;wd shu;rh	32798
@@ -281919,13 +281919,13 @@ columns:
 干一件	gan;ss yi;dd jian;xb	34850
 干一场	gan;ss yi;dd chang;gu	35298
 干一天	gan;ss yi;dd tian;ue	33714
-干一干	gan;ss yi;dd gan;ss	25121
+干一干	gan;ss yi;dd gan;ss	22141
 干一年	gan;ss yi;dd nian;es	33889
 干一架	gan;ss yi;dd jia;uw	33525
 干一点	gan;ss yi;dd dian;pn	34610
 干一番	gan;ss yi;dd fan;hw,uw	34576
 干一票	gan;ss yi;dd piao;pf	33415
-干不动	gan;ss bu;dh,df dong;uu	28179
+干不动	gan;ss bu;dh,df dong;uu	28132
 干不好	gan;ss bu;dh,df hao;ya	35159
 干不掉	gan;ss bu;dh,df diao;js	29078
 干与不干	gan;ss yu;dd bu;dh,df gan;ss	30558
@@ -286795,7 +286795,7 @@ columns:
 广福镇	guang;rr fu;hw zhen;df	12496
 广种福田	guang;rr zhong;up fu;hw tian;ww	30632
 广科院	guang;rr ke;uh,us yuan;bk	27940
-广积粮	guang;rr ji;uf liang;lh	36005
+广积粮	guang;rr ji;uf liang;lh	28061
 广纳人才	guang;rr na;ee ren;ee cai;su,du	0
 广纳百川	guang;rr na;ee bai;ds chuan;up	0
 广纳英才	guang;rr na;ee ying;zx,ze cai;su,du	0
@@ -287132,7 +287132,7 @@ columns:
 庆州市	qing;rx zhou;hp shi;iy	14113
 庆幸的是	qing;rx xing;gs de;sh shi;ve	36274
 庆幸遇到	qing;rx xing;gs yu;vq dao;di	31589
-庆应大学	qing;rx ying;rd da;xx xue;ha	36067
+庆应大学	qing;rx ying;rd da;xx xue;ha	8387
 庆新春	qing;rx xin;bp chun;uv	32009
 庆春广场	qing;rx chun;uv guang;rr chang;gu	1
 庆王府	qing;rx wang;aa fu;rw,rk	32292
@@ -292850,7 +292850,7 @@ columns:
 开栏语	kai;dz,dp,up lan;wu yu;co	31953
 开栓供热	kai;dz,dp,up shuan;wa gong;xf re;jn	32480
 开核主板	kai;dz,dp,up he;we,wh zhu;ig,ha ban;wl	0
-开根号	kai;dz,dp,up gen;wh hao;or	42275
+开根号	kai;dz,dp,up gen;wh hao;or	32931
 开桃花	kai;dz,dp,up tao;wh,wf hua;za	32439
 开档丝袜	kai;dz,dp,up dang;ws si;ee,rd wa;he	24000
 开档内裤	kai;dz,dp,up dang;ws nei;oe ku;ht	0
@@ -294665,7 +294665,7 @@ columns:
 张一帆	zhang;rh yi;dd fan;yh	0
 张一平	zhang;rh yi;dd ping;ds,sf	0
 张一弛	zhang;rh yi;dd chi;rr,ra	0
-张一张	zhang;rh yi;dd zhang;rh	24818
+张一张	zhang;rh yi;dd zhang;rh	20691
 张一彤	zhang;rh yi;dd tong;ou,uu	0
 张一曼	zhang;rh yi;dd man;vl	22359
 张一白	zhang;rh yi;dd bai;ss	24818
@@ -301663,7 +301663,7 @@ columns:
 往上推	wang;ha,hg shang;pd,pu tui;ja	34229
 往上提拉	wang;ha,hg shang;pd,pu ti;je la;jb	31132
 往上涨	wang;ha,hg shang;pd,pu zhang;kh	35433
-往上看	wang;ha,hg shang;pd,pu kan;us	36553
+往上看	wang;ha,hg shang;pd,pu kan;us	30646
 往上窜	wang;ha,hg shang;pd,pu cuan;ip	32218
 往上翘	wang;ha,hg shang;pd,pu qiao;ad	33170
 往上翻	wang;ha,hg shang;pd,pu fan;hd,ud	33959
@@ -301683,7 +301683,7 @@ columns:
 往下拽	wang;ha,hg xia;dh zhuai;ju	32531
 往下挖	wang;ha,hg xia;dh wa;jr	33006
 往下排	wang;ha,hg xia;dh pai;ju,jp	22359
-往下探	wang;ha,hg xia;dh tan;jw	24590
+往下探	wang;ha,hg xia;dh tan;jw	15866
 往下推	wang;ha,hg xia;dh tui;ja	33294
 往下淌	wang;ha,hg xia;dh tang;ko	33415
 往下溜	wang;ha,hg xia;dh liu;kw	31132
@@ -301730,7 +301730,7 @@ columns:
 往南飞	wang;ha,hg nan;ss,sp fei;rh	16340
 往右偏	wang;ha,hg you;so,do pian;xj,xd,xz	31065
 往右拐	wang;ha,hg you;so,do guai;ju	32759
-往右走	wang;ha,hg you;so,do zou;qq,ge	42275
+往右走	wang;ha,hg you;so,do zou;qq,ge	33600
 往右转	wang;ha,hg you;so,do zhuan;th	32398
 往后仰	wang;ha,hg hou;uo yang;xb	26383
 往后倒	wang;ha,hg hou;uo dao;xi	34671
@@ -301793,7 +301793,7 @@ columns:
 往山上走	wang;ha,hg shan;pp shang;pd,pu zou;qq,ge	33415
 往山上跑	wang;ha,hg shan;pp shang;pd,pu pao;gt	32710
 往左拐	wang;ha,hg zuo;sp,dp guai;ju	32531
-往左走	wang;ha,hg zuo;sp,dp zou;qq,ge	42275
+往左走	wang;ha,hg zuo;sp,dp zou;qq,ge	33633
 往常一样	wang;ha,hg chang;hy yi;dd yang;wp,ws	1
 往年分数	wang;ha,hg nian;es fen;fu,fi shu;lj	0
 往年同期	wang;ha,hg nian;es tong;oo qi;vl	33778
@@ -302167,8 +302167,8 @@ columns:
 待在家中	dai;hk zai;dg,sg jia;ih zhong;op	0
 待在教室	dai;hk zai;dg,sg jiao;gj shi;ig	31466
 待在车里	dai;hk zai;dg,sg che;tt li;vg	31466
-待在那	dai;hk zai;dg,sg na;rb	35931
-待在那儿	dai;hk zai;dg,sg na;rb er;kk	46961
+待在那	dai;hk zai;dg,sg na;rb	33698
+待在那儿	dai;hk zai;dg,sg na;rb er;kk	31850
 待在那里	dai;hk zai;dg,sg na;rb li;vg	33959
 待在里面	dai;hk zai;dg,sg li;vg mian;dd,du	0
 待处置	dai;hk chu;jh,uh zhi;ad,au,as	30632
@@ -305691,7 +305691,7 @@ columns:
 微微俯身	wei;hj wei;hj fu;xk,xw shen;uu	33714
 微微倾斜	wei;hj wei;hj qing;xm xie;es,eh	0
 微微冒汗	wei;hj wei;hj mao;vs,ps,ss han;ks	0
-微微凉	wei;hj wei;hj liang;ff	24590
+微微凉	wei;hj wei;hj liang;ff	18222
 微微凸起	wei;hj wei;hj tu;pd qi;qt,gt	33052
 微微出汗	wei;hj wei;hj chu;pp,rp han;ks	34133
 微微卷	wei;hj wei;hj juan;ft	32836
@@ -310985,7 +310985,7 @@ columns:
 怎么运营	zen;en me;up yun;uq ying;zo	33714
 怎么运输	zen;en me;up yun;uq shu;ti	0
 怎么进	zen;en me;up jin;uq	37057
-怎么连	zen;en me;up lian;tq	42275
+怎么连	zen;en me;up lian;tq	32701
 怎么退	zen;en me;up tui;sq,rq	35683
 怎么送	zen;en me;up song;fq	34731
 怎么逃生	zen;en me;up tao;kq,uq,fq sheng;eg	0
@@ -311204,7 +311204,7 @@ columns:
 怕不辣	pa;ns bu;dh,df la;bf	32153
 怕丢人	pa;ns diu;up,sp,sh ren;ee	33997
 怕丢脸	pa;ns diu;up,sp,sh lian;ld	33600
-怕个啥	pa;ns ge;ep sha;oo	42275
+怕个啥	pa;ns ge;ep sha;oo	20490
 怕买不到	pa;ns mai;rx bu;dh,df dao;di	32531
 怕买错	pa;ns mai;rx cuo;dv	31637
 怕事情	pa;ns shi;dp qing;nl	34266
@@ -313544,7 +313544,7 @@ columns:
 总脂肪	zong;fn zhi;lv fang;lf	32931
 总花梗	zong;fn hua;za geng;wy,wh	0
 总花费	zong;fn hua;za fei;rm	34486
-总苞片	zong;fn bao;zt pian;ur	9337
+总苞片	zong;fn bao;zt pian;ur	0
 总营收	zong;fn ying;zo shou;rj	34170
 总薪资	zong;fn xin;zp zi;fm	30747
 总薪酬	zong;fn xin;zp chou;pp	31637
@@ -314560,7 +314560,7 @@ columns:
 恩辉辉	en;nn hui;ht hui;ht	0
 恩迪亚耶	en;nn di;vq,pq ya;dd ye;db	1
 恩迪迪	en;nn di;vq,pq di;vq,pq	17548
-恩里克	en;nn li;vg ke;sk	34133
+恩里克	en;nn li;vg ke;sk	33533
 恩阳古镇	en;nn yang;bv gu;so zhen;df	0
 恪守信誉	ke;no shou;ik xin;xo,xc yu;hc,ho	0
 恪守初心	ke;no shou;ik chu;hu,hi xin;nn	0
@@ -318159,7 +318159,7 @@ columns:
 愁啊愁	chou;un a;oj,oo chou;un	30423
 愁工作	chou;un gong;pp zuo;xu	32292
 愁断肠	chou;un duan;lp chang;lu	29996
-愁死人	chou;un si;ff ren;ee	28179
+愁死人	chou;un si;ff ren;ee	15612
 愁煞人	chou;un sha;gn ren;ee	31745
 愁眉啼妆	chou;un mei;rs,qs ti;oy zhuang;ly	13753
 愁钱花	chou;un qian;da hua;za	1
@@ -318280,7 +318280,7 @@ columns:
 意境感	yi;bn,cn jing;gk gan;rn,hn	28318
 意境深远	yi;bn,cn jing;gk shen;kw yuan;uq	34229
 意境深邃	yi;bn,cn jing;gk shen;kw sui;iq	31637
-意境美	yi;bn,cn jing;gk mei;fx	24590
+意境美	yi;bn,cn jing;gk mei;fx	24204
 意境高远	yi;bn,cn jing;gk gao;io yuan;uq	31237
 意外不断	yi;bn,cn wai;fh bu;dh,df duan;lp	0
 意外丢失	yi;bn,cn wai;fh diu;up,sp,sh shi;ee	0
@@ -322330,7 +322330,7 @@ columns:
 成色不错	cheng;rh se;gt bu;dh,df cuo;dv	32480
 成色几何	cheng;rh se;gt ji;ii he;xj,xo	29690
 成色十足	cheng;rh se;gt shi;ss zu;gg	32098
-成色好	cheng;rh se;gt hao;ya	39738
+成色好	cheng;rh se;gt hao;ya	32931
 成色如何	cheng;rh se;gt ru;yo he;xj,xo	31528
 成色新	cheng;rh se;gt xin;bp	30690
 成色更足	cheng;rh se;gt geng;dy,dh zu;gg	29118
@@ -328388,7 +328388,7 @@ columns:
 手机按键	shou;up ji;wi an;jy jian;dq	32153
 手机挖矿	shou;up ji;wi wa;jr kuang;tr	0
 手机挣钱	shou;up ji;wi zheng;jp qian;da	0
-手机振动	shou;up ji;wi zhen;jh dong;uu	33842
+手机振动	shou;up ji;wi zhen;jh dong;uu	24154
 手机捕鱼	shou;up ji;wi bu;jh yu;qq	0
 手机排名	shou;up ji;wi pai;ju,jp ming;fo	0
 手机排线	shou;up ji;wi pai;ju,jp xian;ea	0
@@ -328411,7 +328411,7 @@ columns:
 手机操作	shou;up ji;wi cao;jw zuo;xu	35508
 手机操控	shou;up ji;wi cao;jw kong;jp	0
 手机支持	shou;up ji;wi zhi;sl chi;jk	34965
-手机支架	shou;up ji;wi zhi;sl jia;uw	47007
+手机支架	shou;up ji;wi zhi;sl jia;uw	34324
 手机收费	shou;up ji;wi shou;rj fei;rm	0
 手机放在	shou;up ji;wi fang;fj zai;dg,sg	35878
 手机故障	shou;up ji;wi gu;sj zhang;bs	32054
@@ -328446,7 +328446,7 @@ columns:
 手机机	shou;up ji;wi ji;wi	0
 手机杀毒	shou;up ji;wi sha;yf du;ah	0
 手机权限	shou;up ji;wi quan;wl xian;bh	0
-手机来电	shou;up ji;wi lai;uf,dl,ef dian;ee,ve	42275
+手机来电	shou;up ji;wi lai;uf,dl,ef dian;ee,ve	15866
 手机极速	shou;up ji;wi ji;wh su;dq	26826
 手机柜	shou;up ji;wi gui;wr	0
 手机柜台	shou;up ji;wi gui;wr tai;po	0
@@ -330986,7 +330986,7 @@ columns:
 打眼机	da;jj yan;sh ji;wi	22965
 打石头	da;jj shi;tt tou;hx	33134
 打石子	da;jj shi;tt zi;aa	20691
-打石机	da;jj shi;tt ji;wi	5725
+打石机	da;jj shi;tt ji;wi	1
 打石膏	da;jj shi;tt gao;il	33259
 打码器	da;jj ma;tz qi;oo	28540
 打码处理	da;jj ma;tz chu;jh,uh li;ag	30690
@@ -331230,8 +331230,8 @@ columns:
 打越南	da;jj yue;qh,gh nan;ss,sp	33294
 打趣儿	da;jj qu;ql,gl er;kk	31953
 打趣说	da;jj qu;ql,gl shuo;ck	34610
-打趣道	da;jj qu;ql,gl dao;fq	30284
-打趴下	da;jj pa;gf xia;dh	36548
+打趣道	da;jj qu;ql,gl dao;fq	27149
+打趴下	da;jj pa;gf xia;dh	34731
 打路人	da;jj lu;go ren;ee	32098
 打身体	da;jj shen;uu ti;xd	32398
 打车业务	da;jj che;tt ye;pd,hd wu;ju	0
@@ -331557,7 +331557,7 @@ columns:
 托付终身	tuo;ja,jr fu;ww,xk zhong;eh shen;uu	34698
 托伦斯	tuo;ja,jr lun;ea,xa si;vp	15612
 托儿服务	tuo;ja,jr er;kk fu;ll wu;ju	31589
-托儿索	tuo;ja,jr er;kk suo;sf	5725
+托儿索	tuo;ja,jr er;kk suo;sf	6
 托克斯	tuo;ja,jr ke;sk si;vp	34908
 托养中心	tuo;ja,jr yang;fp,fz zhong;op xin;nn	31637
 托养服务	tuo;ja,jr yang;fp,fz fu;ll wu;ju	31416
@@ -333717,7 +333717,7 @@ columns:
 找食材	zhao;ja,jh shi;eh cai;wu	31896
 找食物	zhao;ja,jh shi;eh wu;bi,bu	35582
 找餐厅	zhao;ja,jh can;ph ting;rj	33858
-找饭吃	zhao;ja,jh fan;gl chi;or	24590
+找饭吃	zhao;ja,jh fan;gl chi;or	20174
 找饭店	zhao;ja,jh fan;gl dian;ro	33889
 找驴友	zhao;ja,jh lv;zq you;dl,sl	30284
 找高手	zhao;ja,jh gao;io shou;up	32968
@@ -337158,7 +337158,7 @@ columns:
 抗高压	kang;ji gao;io ya;rh	29690
 抗高血压	kang;ji gao;io xue;ud,ua ya;rh	33858
 抗魔值	kang;ji mo;ds,rs,rp,dp zhi;xd,xu,xs	20490
-折一折	zhe;jp yi;dd zhe;jp	35433
+折一折	zhe;jp yi;dd zhe;jp	30588
 折中办法	zhe;jp zhong;op ban;uf fa;kp	31185
 折中选择	zhe;jp zhong;op xuan;bq ze;jp	31132
 折价款	zhe;jp jia;xp,xz kuan;ge	30142
@@ -343536,7 +343536,7 @@ columns:
 挂饰品	gua;jg shi;gy pin;oo	0
 挂黄牌	gua;jg huang;zf pai;us	29996
 挂黑链	gua;jg hei;nn lian;dq	0
-指一指	zhi;jv yi;dd zhi;jv	31528
+指一指	zhi;jv yi;dd zhi;jv	21834
 指两人	zhi;jv liang;de ren;ee	14765
 指中国	zhi;jv zhong;op guo;na,nh	36298
 指令下达	zhi;jv ling;ep,eh xia;dh da;xq	0
@@ -344059,7 +344059,7 @@ columns:
 指纹登录	zhi;jv wen;ej deng;rd lu;so,sf	29602
 指纹膜	zhi;jv wen;ej mo;lx	31745
 指纹芯片	zhi;jv wen;ej xin;zn pian;ur	0
-指纹解锁	zhi;jv wen;ej jie;gb suo;dm	24590
+指纹解锁	zhi;jv wen;ej jie;gb suo;dm	15866
 指纹认证	zhi;jv wen;ej ren;ce zheng;cr	0
 指纹采集	zhi;jv wen;ej cai;hw ji;xw	0
 指纹键	zhi;jv wen;ej jian;dq	31589
@@ -345555,12 +345555,12 @@ columns:
 挽起袖子	wan;jk,jr qi;qt,gt xiu;hp,hd zi;aa	34764
 挽起裤脚	wan;jk,jr qi;qt,gt ku;ht jiao;lb	31896
 挽起裤腿	wan;jk,jr qi;qt,gt ku;ht tui;lq	32207
-捂一捂	wu;jo yi;dd wu;jo	44937
+捂一捂	wu;jo yi;dd wu;jo	35508
 捂不住	wu;jo bu;dh,df zhu;xa,xg	33006
 捂不热	wu;jo bu;dh,df re;jn	32531
 捂严实	wu;jo yan;dr shi;ix	28226
 捂住嘴	wu;jo zhu;xa,xg zui;op	35660
-捂住眼睛	wu;jo zhu;xa,xg yan;sh jing;sl	42275
+捂住眼睛	wu;jo zhu;xa,xg yan;sh jing;sl	33778
 捂住胸口	wu;jo zhu;xa,xg xiong;lp,ly kou;oo	34028
 捂住鼻子	wu;jo zhu;xa,xg bi;sp,sz zi;aa	33259
 捂出来	wu;jo chu;pp,rp lai;uf,dl,ef	31391
@@ -345569,9 +345569,9 @@ columns:
 捂嘴偷笑	wu;jo zui;op tou;xi xiao;nx	33633
 捂嘴轻笑	wu;jo zui;op qing;tp xiao;nx	31366
 捂热乎	wu;jo re;jn hu;up	31466
-捂眼睛	wu;jo yan;sh jing;sl	42275
+捂眼睛	wu;jo yan;sh jing;sl	32153
 捂紧钱包	wu;jo jin;pf qian;da bao;ut	31132
-捂肚子	wu;jo du;lg zi;aa	35937
+捂肚子	wu;jo du;lg zi;aa	31953
 捂脸哭	wu;jo lian;ld ku;ob,oh	32480
 捂脸害羞	wu;jo lian;ld hai;io xiu;fg	0
 捂脸痛哭	wu;jo lian;ld tong;mp ku;ob,oh	30423
@@ -350146,7 +350146,7 @@ columns:
 措普沟	cuo;jv pu;fv gou;kp	20490
 措辞严厉	cuo;jv ci;ss yan;dr li;ru,ee	32292
 掮客人	qian;jl ke;io ren;ee	0
-掰一掰	bai;up yi;dd bai;up	25121
+掰一掰	bai;up yi;dd bai;up	24728
 掰下来	bai;up xia;dh lai;uf,dl,ef	33525
 掰不开	bai;up bu;dh,df kai;dz,dp,up	32531
 掰不弯	bai;up bu;dh,df wan;ir	30206
@@ -354334,7 +354334,7 @@ columns:
 撇清责任	pie;jj qing;kl ze;am ren;xd,xg,xa	0
 撑一把	cheng;jp yi;dd ba;jt	33372
 撑一把伞	cheng;jp yi;dd ba;jt san;es	32054
-撑一撑	cheng;jp yi;dd cheng;jp	32521
+撑一撑	cheng;jp yi;dd cheng;jp	32398
 撑下来	cheng;jp xia;dh lai;uf,dl,ef	33858
 撑不到	cheng;jp bu;dh,df dao;di	1
 撑不过	cheng;jp bu;dh,df guo;kq	34817
@@ -361332,7 +361332,7 @@ columns:
 敖心仪	ao;aj xin;nn yi;xy,xh	13367
 敖瑞鹏	ao;aj rui;ae peng;lc	13367
 敖鲁古雅	ao;aj lu;qv gu;so ya;da	32398
-教一教	jiao;gj yi;dd jiao;gj	35947
+教一教	jiao;gj yi;dd jiao;gj	30158
 教不会	jiao;gj bu;dh,df hui;ep	34028
 教不好	jiao;gj bu;dh,df hao;ya	34610
 教不教	jiao;gj bu;dh,df jiao;gj	24051
@@ -363859,7 +363859,7 @@ columns:
 数据结果	shu;lj ju;jo jie;eo guo;vw	35220
 数据统一	shu;lj ju;jo tong;ek yi;dd	33920
 数据综合	shu;lj ju;jo zong;ef he;eo	0
-数据缺乏	shu;lj ju;jo que;ex,ee fa;uh	43706
+数据缺乏	shu;lj ju;jo que;ex,ee fa;uh	20691
 数据缺失	shu;lj ju;jo que;ex,ee shi;ee	36138
 数据网	shu;lj ju;jo wang;oy	24051
 数据网格	shu;lj ju;jo wang;oy ge;wo	0
@@ -366739,7 +366739,7 @@ columns:
 文明乡村	wen;jj ming;vl xiang;ru cun;wk	0
 文明乡镇	wen;jj ming;vl xiang;ru zhen;df	0
 文明乡风	wen;jj ming;vl xiang;ru feng;iy	31803
-文明互鉴	wen;jj ming;vl hu;dd jian;pd,pf	42275
+文明互鉴	wen;jj ming;vl hu;dd jian;pd,pf	0
 文明交流	wen;jj ming;vl jiao;iy liu;kr	0
 文明交融	wen;jj ming;vl jiao;iy rong;df	0
 文明交通	wen;jj ming;vl jiao;iy tong;pq	35022
@@ -367963,7 +367963,7 @@ columns:
 斯塔曼	si;vp ta;go man;vl	0
 斯塔格	si;vp ta;go ge;wo	33097
 斯塔特	si;vp ta;go te;bk	1
-斯塔福	si;vp ta;go fu;hw	24590
+斯塔福	si;vp ta;go fu;hw	21161
 斯塔福德	si;vp ta;go fu;hw de;hn	1
 斯塔索姆	si;vp ta;go suo;sf mu;yh	1
 斯塔菲	si;vp ta;go fei;zu	0
@@ -368252,7 +368252,7 @@ columns:
 新主流	xin;bp zhu;ig,ha liu;kr	32054
 新主管	xin;bp zhu;ig,ha guan;nd	31953
 新主线	xin;bp zhu;ig,ha xian;ea	32153
-新丽华	xin;bp li;dh hua;xs	5725
+新丽华	xin;bp li;dh hua;xs	1
 新举动	xin;bp ju;hp dong;uu	30943
 新乌龙院	xin;bp wu;ud long;sh,dh yuan;bk	30998
 新九龙	xin;bp jiu;ur long;sh,dh	33714
@@ -370041,7 +370041,7 @@ columns:
 新接触	xin;bp jie;jy chu;gf	33415
 新接订单	xin;bp jie;jy ding;cj dan;fs	31416
 新控制	xin;bp kong;jp zhi;bi,ei	34193
-新推出	xin;bp tui;ja chu;pp,rp	24590
+新推出	xin;bp tui;ja chu;pp,rp	23565
 新推荐	xin;bp tui;ja jian;za	35479
 新措施	xin;bp cuo;jv shi;fr	34850
 新提升	xin;bp ti;je sheng;uz,up	34791
@@ -375115,7 +375115,7 @@ columns:
 无异响	wu;uk,ur yi;tz,tp xiang;oo	28999
 无异常	wu;uk,ur yi;tz,tp chang;hy	35683
 无异常后	wu;uk,ur yi;tz,tp chang;hy hou;uo	30206
-无异物	wu;uk,ur yi;tz,tp wu;bi,bu	43774
+无异物	wu;uk,ur yi;tz,tp wu;bi,bu	28979
 无异物感	wu;uk,ur yi;tz,tp wu;bi,bu gan;rn,hn	30943
 无异议函	wu;uk,ur yi;tz,tp yi;ch,cy han;rp	32931
 无异议后	wu;uk,ur yi;tz,tp yi;ch,cy hou;uo	33674
@@ -377088,7 +377088,7 @@ columns:
 无误后	wu;uk,ur wu;cx hou;uo	35952
 无误差	wu;uk,ur wu;cx cha;fp	30998
 无谓失误	wu;uk,ur wei;cl shi;ee wu;cx	30078
-无谓的	wu;uk,ur wei;cl de;sh	44259
+无谓的	wu;uk,ur wei;cl de;sh	29253
 无负债	wu;uk,ur fu;gm zhai;xm	32582
 无负压	wu;uk,ur fu;gm ya;rh	31237
 无负担	wu;uk,ur fu;gm dan;jd	35022
@@ -384687,7 +384687,7 @@ columns:
 是爱情啊	shi;ve ai;hl qing;nl a;oj,oo	33449
 是留给	shi;ve liu;uw gei;eo	36318
 是痛苦	shi;ve tong;mp ku;zo	36840
-是的是的	shi;ve de;sh shi;ve de;sh	36005
+是的是的	shi;ve de;sh shi;ve de;sh	27149
 是真爱啊	shi;ve zhen;sf ai;hl a;oj,oo	34324
 是知识	shi;ve zhi;eo shi;cf	35588
 是第三者	shi;ve di;nu san;uu zhe;gv	34451
@@ -387973,7 +387973,7 @@ columns:
 智龙迷城	zhi;ev long;sh,dh mi;lq cheng;gh	1
 晾一会	liang;vf yi;dd hui;ep	32207
 晾一会儿	liang;vf yi;dd hui;ep er;kk	31237
-晾一晾	liang;vf yi;dd liang;vf	34771
+晾一晾	liang;vf yi;dd liang;vf	26703
 晾一边	liang;vf yi;dd bian;uq	32207
 晾不干	liang;vf bu;dh,df gan;ss	31803
 晾凉后	liang;vf liang;ff hou;uo	34671
@@ -391277,7 +391277,7 @@ columns:
 更证明	geng;dy,dh zheng;cr ming;vl	33674
 更诚实	geng;dy,dh cheng;ch shi;ix	31745
 更诡异	geng;dy,dh gui;ct yi;tz,tp	33567
-更诱人	geng;dy,dh you;cu ren;ee	45592
+更诱人	geng;dy,dh you;cu ren;ee	35878
 更说明	geng;dy,dh shuo;ck ming;vl	34266
 更谨慎	geng;dy,dh jin;ca,cg,cd shen;nf	34395
 更豁达	geng;dy,dh huo;io da;xq	31803
@@ -394868,7 +394868,7 @@ columns:
 最考验	zui;vl kao;gr yan;zd	34549
 最耐玩	zui;vl nai;ek wan;ak	19478
 最耐看	zui;vl nai;ek kan;us	32009
-最耗时	zui;vl hao;ar,aa shi;vk	24103
+最耗时	zui;vl hao;ar,aa shi;vk	23894
 最耗电	zui;vl hao;ar,aa dian;ee,ve	30943
 最耻辱	zui;vl chi;dr ru;rk	32398
 最耿直	zui;vl geng;dt zhi;sd,su,ss	29530
@@ -402184,7 +402184,7 @@ columns:
 杀戮无数	sha;yf lu;da,dh wu;uk,ur shu;lj	0
 杀戮时刻	sha;yf lu;da,dh shi;vk ke;ii	0
 杀戮机器	sha;yf lu;da,dh ji;wi qi;oo	1
-杀戮游戏	sha;yf lu;da,dh you;ka xi;la,lh	25121
+杀戮游戏	sha;yf lu;da,dh you;ka xi;la,lh	0
 杀戮空间	sha;yf lu;da,dh kong;ip jian;ov	0
 杀戮者	sha;yf lu;da,dh zhe;gv	32250
 杀戮部队	sha;yf lu;da,dh bu;bb dui;be	26826
@@ -405113,7 +405113,7 @@ columns:
 李连胜	li;wa lian;tq sheng;la,lg	0
 李连英	li;wa lian;tq ying;zx,ze	1
 李连辉	li;wa lian;tq hui;ht	0
-李适之	li;wa shi;sq zhi;hh	3612
+李适之	li;wa shi;sq zhi;hh	1
 李选侍	li;wa xuan;bq shi;xk	1
 李途纯	li;wa tu;eq chun;er	0
 李逢吉	li;wa feng;jq ji;go	1
@@ -406483,7 +406483,7 @@ columns:
 来澳洲	lai;uf,dl,ef ao;kx zhou;kp	34610
 来爱你	lai;uf,dl,ef ai;hl ni;xf	0
 来爱我	lai;uf,dl,ef ai;hl wo;ah,ud,ha,ua,uh	0
-来猜猜	lai;uf,dl,ef cai;bl cai;bl	28179
+来猜猜	lai;uf,dl,ef cai;bl cai;bl	24401
 来玩呀	lai;uf,dl,ef wan;ak ya;ou	32207
 来玩游戏	lai;uf,dl,ef wan;ak you;ka xi;la,lh	35109
 来生再见	lai;uf,dl,ef sheng;eg zai;dd,dg jian;pk,pr	0
@@ -407854,7 +407854,7 @@ columns:
 杰罗米	jie;wn luo;af mi;ll	28496
 杰美特	jie;wn mei;fx te;bk	0
 杰美装饰	jie;wn mei;fx zhuang;lk shi;gy	24862
-杰茜卡	jie;wn qian;zp ka;ph	28919
+杰茜卡	jie;wn qian;zp ka;ph	12000
 杰西简	jie;wn xi;pp jian;nv	0
 杰诺娃	jie;wn nuo;co wa;yg	27689
 杰诺斯	jie;wn nuo;co si;vp	33858
@@ -411679,7 +411679,7 @@ columns:
 柱间细胞	zhu;wa,wg jian;ov xi;ew bao;lt	30690
 柳一刀	liu;wb yi;dd dao;ii,ru	0
 柳一鸣	liu;wb yi;dd ming;oc	0
-柳七月	liu;wb qi;aa yue;ll	3612
+柳七月	liu;wb qi;aa yue;ll	1
 柳万里	liu;wb wan;du li;vg	0
 柳三变	liu;wb san;uu bian;il	1
 柳下挥	liu;wb xia;dh hui;jt	1
@@ -412487,7 +412487,7 @@ columns:
 标记抗体	biao;wf ji;ct kang;ji ti;xd	0
 标记敌人	biao;wf ji;ct di;sj ren;ee	0
 标记数据	biao;wf ji;ct shu;lj ju;jo	0
-标记方法	biao;wf ji;ct fang;ff fa;kp	30284
+标记方法	biao;wf ji;ct fang;ff fa;kp	20691
 标记点	biao;wf ji;ct dian;pn	33052
 标记牌	biao;wf ji;ct pai;us	15612
 标记目标	biao;wf ji;ct mu;ss biao;wf	0
@@ -413689,7 +413689,7 @@ columns:
 格列宁	ge;wo lie;fi ning;ij	0
 格列汀	ge;wo lie;fi ting;kj	0
 格创东智	ge;wo chuang;ei dong;df,af zhi;ev	19953
-格利亚	ge;wo li;ui ya;dd	24103
+格利亚	ge;wo li;ui ya;dd	20691
 格利普	ge;wo li;ui pu;fv	0
 格利特	ge;wo li;ui te;bk	0
 格利茨	ge;wo li;ui ci;ze	4
@@ -414050,7 +414050,7 @@ columns:
 格里森	ge;wo li;vg sen;ww	24051
 格里沙姆	ge;wo li;vg sha;ku mu;yh	0
 格里菲	ge;wo li;vg fei;zu	0
-格里菲思	ge;wo li;vg fei;zu si;wn	43628
+格里菲思	ge;wo li;vg fei;zu si;wn	20691
 格里菲斯	ge;wo li;vg fei;zu si;vp	35519
 格里诺	ge;wo li;vg nuo;co	33097
 格里高尔	ge;wo li;vg gao;io er;gf	32207
@@ -417430,7 +417430,7 @@ columns:
 植被覆盖	zhi;wd,wu,ws bei;hl fu;pj gai;fd,fa	35268
 植鞣皮	zhi;wd,wu,ws rou;vw pi;rl	18061
 植鞣革	zhi;wd,wu,ws rou;vw ge;vs	20174
-植食性	zhi;wd,wu,ws shi;eh xing;ng,na	36000
+植食性	zhi;wd,wu,ws shi;eh xing;ng,na	27741
 椎体骨折	zhui;wa ti;xd gu;cc zhe;jp	0
 椎动脉型	zhui;wa dong;uu mai;lh,lo xing;ug	33052
 椎名柚子	zhui;wa ming;fo you;wp,wd zi;aa	0
@@ -418280,7 +418280,7 @@ columns:
 横扫湖人	heng;wf sao;js hu;kl ren;ee	0
 横扫美国	heng;wf sao;js mei;fx guo;na,nh	0
 横扫联盟	heng;wf sao;js lian;dx meng;vd,va	0
-横折钩	heng;wf zhe;jp gou;dp	42275
+横折钩	heng;wf zhe;jp gou;dp	23565
 横拉杆	heng;wf la;jb gan;ws	31302
 横插一手	heng;wf cha;js,jd yi;dd shou;up	29365
 横插一杠	heng;wf cha;js,jd yi;dd gang;wp	31850
@@ -423683,7 +423683,7 @@ columns:
 死小子	si;ff xiao;pf zi;aa	32661
 死小孩	si;ff xiao;pf hai;ae,ah	32884
 死小鬼	si;ff xiao;pf gui;ss,up	0
-死工资	si;ff gong;pp zi;fm	42275
+死工资	si;ff gong;pp zi;fm	34126
 死心不改	si;ff xin;nn bu;dh,df gai;tj	30818
 死心吧	si;ff xin;nn ba;ot	33746
 死忠球迷	si;ff zhong;on qiu;ah,af mi;lq	32661
@@ -426637,7 +426637,7 @@ columns:
 比较自由	bi;aa jiao;ty zi;ss you;vp	35404
 比较自私	bi;aa jiao;ty zi;ss si;up	33633
 比较自豪	bi;aa jiao;ty zi;ss hao;ih	0
-比较臭	bi;aa jiao;ty chou;sb,sh	31918
+比较臭	bi;aa jiao;ty chou;sb,sh	31873
 比较舒服	bi;aa jiao;ty shu;ep fu;ll	37192
 比较舒适	bi;aa jiao;ty shu;ep shi;sq	33982
 比较良心	bi;aa jiao;ty liang;hh xin;nn	33329
@@ -427087,7 +427087,7 @@ columns:
 毛毛说	mao;ur,ua mao;ur,ua shuo;ck	31685
 毛毛鞋	mao;ur,ua mao;ur,ua xie;vg	30888
 毛毛领	mao;ur,ua mao;ur,ua ling;em	30558
-毛毛鱼	mao;ur,ua mao;ur,ua yu;qq	5725
+毛毛鱼	mao;ur,ua mao;ur,ua yu;qq	1
 毛毡制品	mao;ur,ua zhan;uo zhi;bi,ei pin;oo	0
 毛毡包	mao;ur,ua zhan;uo bao;ut	31466
 毛毡布	mao;ur,ua zhan;uo bu;sy,dy	29019
@@ -429000,7 +429000,7 @@ columns:
 氢氧化镍	qing;sp yang;sp,ss hua;xa nie;dw	12000
 氢燃料车	qing;sp ran;tn liao;ls,lh che;tt	30888
 氢电池	qing;sp dian;ee,ve chi;kr	34791
-氢碘酸	qing;sp dian;tf suan;pj	30094
+氢碘酸	qing;sp dian;tf suan;pj	14765
 氢经济	qing;sp jing;ep ji;kp,kz	27715
 氢能产业	qing;sp neng;pa chan;bu,br,ir ye;pd,hd	0
 氢能利用	qing;sp neng;pa li;ui yong;lp	0
@@ -429171,7 +429171,7 @@ columns:
 氯化法	lv;so,sf hua;xa fa;kp	0
 氯化石蜡	lv;so,sf hua;xa shi;tt la;fv	1
 氯化钯	lv;so,sf hua;xa ba;dt	1
-氯化钴	lv;so,sf hua;xa gu;do	25121
+氯化钴	lv;so,sf hua;xa gu;do	23028
 氯化镍	lv;so,sf hua;xa nie;dw	30998
 氯原子	lv;so,sf yuan;rf zi;aa	29742
 氯吡脲	lv;so,sf bi;oa niao;lo	1
@@ -429188,7 +429188,7 @@ columns:
 氰酸酯	qing;sl suan;pj zhi;pv	1
 水一方	shui;oo yi;dd fang;ff	1
 水一样	shui;oo yi;dd yang;wp,ws	37057
-水一水	shui;oo yi;dd shui;oo	28202
+水一水	shui;oo yi;dd shui;oo	26795
 水一起	shui;oo yi;dd qi;qt,gt	1
 水上中心	shui;oo shang;pd,pu zhong;op xin;nn	0
 水上交通	shui;oo shang;pd,pu jiao;iy tong;pq	34521
@@ -431645,7 +431645,7 @@ columns:
 汁水饱满	zhi;ks shui;oo bao;gt man;ke	0
 汁液多	zhi;ks ye;kh duo;ff	29530
 汁液有毒	zhi;ks ye;kh you;sl,dl du;ah	32531
-求一求	qiu;dh,df yi;dd qiu;dh,df	25121
+求一求	qiu;dh,df yi;dd qiu;dh,df	15612
 求一醉	qiu;dh,df yi;dd zui;ps	27940
 求上位	qiu;dh,df shang;pd,pu wei;xb	30943
 求上帝	qiu;dh,df shang;pd,pu di;iy	34395
@@ -436990,7 +436990,7 @@ columns:
 油罐区	you;kp,kd guan;ea qu;dr	30998
 油罐清洗	you;kp,kd guan;ea qing;kl xi;kk	25936
 油老虎	you;kp,kd lao;ga hu;pi	34731
-油老鼠	you;kp,kd lao;ga shu;sr	5725
+油老鼠	you;kp,kd lao;ga shu;sr	2
 油耗一般	you;kp,kd hao;ar,aa yi;dd ban;tl	31416
 油耗上升	you;kp,kd hao;ar,aa shang;pd,pu sheng;uz,up	31302
 油耗不高	you;kp,kd hao;ar,aa bu;dh,df gao;io	31637
@@ -440822,7 +440822,7 @@ columns:
 洗水唛	xi;kk shui;oo ma;oj	29458
 洗水果	xi;kk shui;oo guo;vw	33746
 洗水标	xi;kk shui;oo biao;wf	0
-洗水池	xi;kk shui;oo chi;kr	40163
+洗水池	xi;kk shui;oo chi;kr	13367
 洗沙厂	xi;kk sha;ku chang;rr	0
 洗沙场	xi;kk sha;ku chang;gu	0
 洗沙机	xi;kk sha;ku ji;wi	0
@@ -440977,7 +440977,7 @@ columns:
 洗相片	xi;kk xiang;ws pian;ur	30632
 洗眼睛	xi;kk yan;sh jing;sl	34133
 洗眼线	xi;kk yan;sh xian;ea	0
-洗眼镜	xi;kk yan;sh jing;dk	37158
+洗眼镜	xi;kk yan;sh jing;dk	32042
 洗石机	xi;kk shi;tt ji;wi	0
 洗矿机	xi;kk kuang;tr ji;wi	24000
 洗码费	xi;kk ma;tz fei;rm	0
@@ -446554,7 +446554,7 @@ columns:
 浸鑫基金	jin;kl xin;ed,ef ji;vg jin;ed,ef	31132
 涂一层	tu;kf yi;dd ceng;qp	35189
 涂一帆	tu;kf yi;dd fan;yh	0
-涂一涂	tu;kf yi;dd tu;kf	25121
+涂一涂	tu;kf yi;dd tu;kf	22771
 涂一点	tu;kf yi;dd dian;pn	34295
 涂上口红	tu;kf shang;pd,pu kou;oo hong;ep	0
 涂上后	tu;kf shang;pd,pu hou;uo	32968
@@ -448242,7 +448242,7 @@ columns:
 润邦股份	run;ka bang;ub,ab gu;ll fen;xi,xu	31366
 涨一倍	zhang;kh yi;dd bei;xo	33483
 涨一波	zhang;kh yi;dd bo;kl	23565
-涨一涨	zhang;kh yi;dd zhang;kh	28452
+涨一涨	zhang;kh yi;dd zhang;kh	21674
 涨一点	zhang;kh yi;dd dian;pn	33746
 涨上天	zhang;kh shang;pd,pu tian;ue	31589
 涨不买	zhang;kh bu;dh,df mai;rx	1
@@ -450995,7 +450995,7 @@ columns:
 添运国际	tian;kf,kh yun;uq guo;na,nh ji;bf	19953
 添运官方	tian;kf,kh yun;uq guan;id fang;ff	19953
 清一水	qing;kl yi;dd shui;oo	21161
-清一清	qing;kl yi;dd qing;kl	28202
+清一清	qing;kl yi;dd qing;kl	22141
 清三代	qing;kl san;uu dai;xa,xh	33818
 清不掉	qing;kl bu;dh,df diao;js	21423
 清中叶	qing;kl zhong;op ye;os	32480
@@ -455626,7 +455626,7 @@ columns:
 溅起水花	jian;ka qi;qt,gt shui;oo hua;za	32622
 溏心蛋	tang;ko xin;nn dan;rf	34266
 溏心风暴	tang;ko xin;nn feng;iy bao;vf,vo	0
-溏心鸡蛋	tang;ko xin;nn ji;lc dan;rf	25900
+溏心鸡蛋	tang;ko xin;nn ji;lc dan;rf	20691
 源中瑞	yuan;kf zhong;op rui;ae	0
 源义经	yuan;kf yi;hy,yh jing;ep	26795
 源之水	yuan;kf zhi;hh shui;oo	1
@@ -456165,7 +456165,7 @@ columns:
 滑雪技巧	hua;kc xue;ys ji;jl qiao;pr	30943
 滑雪技术	hua;kc xue;ys ji;jl shu;wh	31172
 滑雪旅游	hua;kc xue;ys lv;fh you;ka	32759
-滑雪时	hua;kc xue;ys shi;vk	24590
+滑雪时	hua;kc xue;ys shi;vk	23894
 滑雪机	hua;kc xue;ys ji;wi	16979
 滑雪照	hua;kc xue;ys zhao;vn	31132
 滑雪用具	hua;kc xue;ys yong;lp ju;pf,sf	29913
@@ -457244,7 +457244,7 @@ columns:
 演一出戏	yan;kf yi;dd chu;pp,rp xi;la,lh	32398
 演一场	yan;kf yi;dd chang;gu	35327
 演一场戏	yan;kf yi;dd chang;gu xi;la,lh	32098
-演一演	yan;kf yi;dd yan;kf	25121
+演一演	yan;kf yi;dd yan;kf	21674
 演一遍	yan;kf yi;dd bian;qq	33372
 演一部戏	yan;kf yi;dd bu;bb xi;la,lh	30747
 演不好	yan;kf bu;dh,df hao;ya	33372
@@ -460516,7 +460516,7 @@ columns:
 灭菌方法	mie;dt jun;zw,zf fang;ff fa;kp	0
 灭菌时间	mie;dt jun;zw,zf shi;vk jian;ov	0
 灭菌机	mie;dt jun;zw,zf ji;wi	0
-灭菌柜	mie;dt jun;zw,zf gui;wr	35937
+灭菌柜	mie;dt jun;zw,zf gui;wr	20691
 灭菌气	mie;dt jun;zw,zf qi;ss	0
 灭菌消毒	mie;dt jun;zw,zf xiao;kl du;ah	0
 灭菌箱	mie;dt jun;zw,zf xiang;ns	0
@@ -461743,7 +461743,7 @@ columns:
 炮轰战术	pao;tt hong;tl zhan;pa,ph shu;wh	27766
 炮轰过	pao;tt hong;tl guo;kq	31589
 炯炯发光	jiong;to jiong;to fa;rh,rl guang;hk	1
-炸一炸	zha;tu yi;dd zha;tu	25121
+炸一炸	zha;tu yi;dd zha;tu	18222
 炸上天	zha;tu shang;pd,pu tian;ue	31589
 炸不死	zha;tu bu;dh,df si;ff	20788
 炸串店	zha;tu chuan;op dian;ro	30690
@@ -461792,7 +461792,7 @@ columns:
 炸辣椒油	zha;tu la;bf jiao;wl you;kp,kd	31185
 炸酥肉	zha;tu su;pw,pf rou;oe	33006
 炸里脊	zha;tu li;vg ji;fl	34324
-炸金花	zha;tu jin;ed,ef hua;za	36010
+炸金花	zha;tu jin;ed,ef hua;za	21912
 炸飞机	zha;tu fei;rh ji;wi	32531
 炸馒头片	zha;tu man;gl tou;hx pian;ur	33997
 炸香后	zha;tu xiang;uv hou;uo	12000
@@ -463066,7 +463066,7 @@ columns:
 烦闷时	fan;tm men;on shi;vk	31589
 烧一壶	shao;tk yi;dd hu;gd	19478
 烧一点	shao;tk yi;dd dian;pn	32398
-烧一烧	shao;tk yi;dd shao;tk	25121
+烧一烧	shao;tk yi;dd shao;tk	21912
 烧一锅	shao;tk yi;dd guo;de	23894
 烧不坏	shao;tk bu;dh,df huai;gh,gf	16979
 烧不死	shao;tk bu;dh,df si;ff	22359
@@ -463279,7 +463279,7 @@ columns:
 烫金工艺	tang;kt jin;ed,ef gong;pp yi;zr	0
 烫金烫银	tang;kt jin;ed,ef tang;kt yin;dh	27092
 热一点	re;jn yi;dd dian;pn	34451
-热一热	re;jn yi;dd re;jn	25121
+热一热	re;jn yi;dd re;jn	24543
 热不热啊	re;jn bu;dh,df re;jn a;oj,oo	29913
 热不起来	re;jn bu;dh,df qi;qt,gt lai;uf,dl,ef	0
 热乎乎的	re;jn hu;up hu;up de;sh	37266
@@ -465729,7 +465729,7 @@ columns:
 熔覆层	rong;to fu;pj ceng;qp	0
 熔铜炉	rong;to tong;do lu;tq	1
 熔锡炉	rong;to xi;di,du lu;tq	1
-熘肝尖	liu;tw gan;ls jian;px	28627
+熘肝尖	liu;tw gan;ls jian;px	15866
 熙宁七年	xi;dn ning;ij qi;aa nian;es	31745
 熙宁三年	xi;dn ning;ij san;uu nian;es	1
 熙宁九年	xi;dn ning;ij jiu;ur nian;es	31528
@@ -470294,7 +470294,7 @@ columns:
 物种日历	wu;bi,bu zhong;up ri;vv li;ru	0
 物种泛滥	wu;bi,bu zhong;up fan;kh lan;kd,ka	0
 物种消失	wu;bi,bu zhong;up xiao;kl shi;ee	32054
-物种灭绝	wu;bi,bu zhong;up mie;dt jue;et	31416
+物种灭绝	wu;bi,bu zhong;up mie;dt jue;et	20691
 物种生存	wu;bi,bu zhong;up sheng;eg cun;sa,da	32480
 物种组成	wu;bi,bu zhong;up zu;eu cheng;rh	0
 物种资源	wu;bi,bu zhong;up zi;fm yuan;kf	0
@@ -473065,7 +473065,7 @@ columns:
 狐狸君	hu;bh li;bg jun;ro,so	29365
 狐狸啊	hu;bh li;bg a;oj,oo	32292
 狐狸城	hu;bh li;bg cheng;gh	32398
-狐狸头	hu;bh li;bg tou;hx	42275
+狐狸头	hu;bh li;bg tou;hx	31132
 狐狸妈妈	hu;bh li;bg ma;yz ma;yz	30943
 狐狸小姐	hu;bh li;bg xiao;pf jie;yu	30943
 狐狸尾	hu;bh li;bg wei;qr,qa	34193
@@ -474289,7 +474289,7 @@ columns:
 猖狂至极	chang;bv kuang;ba zhi;dg ji;wh	29996
 猗窝座	yi;bj,bo wo;ie zuo;rg	0
 猛一点	meng;bd,ba yi;dd dian;pn	31172
-猛不猛	meng;bd,ba bu;dh,df meng;bd,ba	24728
+猛不猛	meng;bd,ba bu;dh,df meng;bd,ba	19601
 猛兽侠	meng;bd,ba shou;fo xia;xx	31850
 猛兽出笼	meng;bd,ba shou;fo chu;pp,rp long;nh	0
 猛兽族	meng;bd,ba shou;fo zu;fx	0
@@ -477716,7 +477716,7 @@ columns:
 玛雅遗址	ma;az ya;da yi;fq,oq zhi;gr	0
 玛鲁娜	ma;az lu;qv na;yb	0
 玥公子	yue;al gong;fp zi;aa	0
-玩一会	wan;ak yi;dd hui;ep	42275
+玩一会	wan;ak yi;dd hui;ep	32185
 玩一会儿	wan;ak yi;dd hui;ep er;kk	35134
 玩一周	wan;ak yi;dd zhou;oo,uo	32398
 玩一场	wan;ak yi;dd chang;gu	33415
@@ -490654,7 +490654,7 @@ columns:
 电邮通知	dian;ee,ve you;pb,vb tong;pq zhi;eo	0
 电采暖炉	dian;ee,ve cai;hw nuan;vl lu;tq	25936
 电量不够	dian;ee,ve liang;vg bu;dh,df gou;if	0
-电量不足	dian;ee,ve liang;vg bu;dh,df zu;gg	42275
+电量不足	dian;ee,ve liang;vg bu;dh,df zu;gg	28562
 电量保持	dian;ee,ve liang;vg bao;xw chi;jk	0
 电量充满	dian;ee,ve liang;vg chong;ik man;ke	0
 电量充足	dian;ee,ve liang;vg chong;ik zu;gg	0
@@ -491916,12 +491916,12 @@ columns:
 町田启太	ting;wj tian;ww qi;qo tai;xh	1
 町町单车	ting;wj ting;wj dan;fs che;tt	0
 画一个圈	hua;dp yi;dd ge;ep quan;nt	32250
-画一幅	hua;dp yi;dd fu;yw	40163
+画一幅	hua;dp yi;dd fu;yw	29365
 画一幅画	hua;dp yi;dd fu;yw hua;dp	33214
 画一张	hua;dp yi;dd zhang;rh	34644
 画一张画	hua;dp yi;dd zhang;rh hua;dp	31366
 画一条线	hua;dp yi;dd tiao;jf xian;ea	32836
-画一画	hua;dp yi;dd hua;dp	31918
+画一画	hua;dp yi;dd hua;dp	29365
 画一笔	hua;dp yi;dd bi;nr,na	31953
 画上句号	hua;dp shang;pd,pu ju;ii hao;or	34671
 画上句点	hua;dp shang;pd,pu ju;ii dian;pn	32009
@@ -492423,7 +492423,7 @@ columns:
 留下遗言	liu;uw xia;dh yi;fq,oq yan;cc,io	32836
 留不下来	liu;uw bu;dh,df xia;dh lai;uf,dl,ef	33294
 留不住你	liu;uw bu;dh,df zhu;xa,xg ni;xf	32661
-留不留	liu;uw bu;dh,df liu;uw	34691
+留不留	liu;uw bu;dh,df liu;uw	23153
 留与不留	liu;uw yu;dd bu;dh,df liu;uw	30142
 留个位置	liu;uw ge;ep wei;xb zhi;ad,au,as	32098
 留个全尸	liu;uw ge;ep quan;ea shi;qq	32292
@@ -493021,7 +493021,7 @@ columns:
 疆域面积	jiang;rd yu;gd,gh,ga mian;dd,du ji;uf	30483
 疆电外送	jiang;rd dian;ee,ve wai;fh song;fq	31685
 疆粤大战	jiang;rd yue;ur da;xx zhan;pa,ph	22637
-疍家人	dan;rd jia;ih ren;ee	35937
+疍家人	dan;rd jia;ih ren;ee	30483
 疍家文化	dan;rd jia;ih wen;jj hua;xa	29118
 疏于保养	shu;rr yu;ss bao;xw yang;fp,fz	31237
 疏于照顾	shu;rr yu;ss zhao;vn gu;rm	32582
@@ -494630,7 +494630,7 @@ columns:
 瘙痒症状	sao;mf yang;mp,ms zheng;mr zhuang;lb,lh	0
 瘙痒难忍	sao;mf yang;mp,ms nan;la ren;in,rn	32661
 瘙痒难耐	sao;mf yang;mp,ms nan;la nai;ek	0
-瘟疫公司	wen;md,ma yi;ml gong;fp si;ro	43774
+瘟疫公司	wen;md,ma yi;ml gong;fp si;ro	89
 瘟疫医生	wen;md,ma yi;ml yi;dr sheng;eg	31302
 瘟疫爆发	wen;md,ma yi;ml bao;to,tf fa;rh,rl	31850
 瘟疫肆虐	wen;md,ma yi;ml si;dp,ds nve;pd	31185
@@ -495210,7 +495210,7 @@ columns:
 登门走访	deng;rd men;oo zou;qq,ge fang;cf	0
 登门道歉	deng;rd men;oo dao;fq qian;fe	0
 登陆上海	deng;rd lu;bp shang;pd,pu hai;kh	34295
-登陆中国	deng;rd lu;bp zhong;op guo;na,nh	44946
+登陆中国	deng;rd lu;bp zhong;op guo;na,nh	35559
 登陆之日	deng;rd lu;bp zhi;hh ri;vv	31185
 登陆北京	deng;rd lu;bp bei;la jing;if	33997
 登陆我国	deng;rd lu;bp wo;ah,ud,ha,ua,uh guo;na,nh	34058
@@ -495728,7 +495728,7 @@ columns:
 白果仁	bai;ss guo;vw ren;xu	32250
 白果林	bai;ss guo;vw lin;ww	30078
 白果镇	bai;ss guo;vw zhen;df	28898
-白某某	bai;ss mou;vw mou;vw	24590
+白某某	bai;ss mou;vw mou;vw	18061
 白柳汐	bai;ss liu;wb xi;kf	30632
 白树瑾	bai;ss shu;wk jin;aa,ag,ad	0
 白桃乌龙	bai;ss tao;wh,wf wu;ud long;sh,dh	31637
@@ -499865,7 +499865,7 @@ columns:
 盗来的	dao;fa,fd lai;uf,dl,ef de;sh	32174
 盗梦者	dao;fa,fd meng;wf zhe;gv	23213
 盗火线	dao;fa,fd huo;tt xian;ea	25602
-盗火者	dao;fa,fd huo;tt zhe;gv	35931
+盗火者	dao;fa,fd huo;tt zhe;gv	23028
 盗版书籍	dao;fa,fd ban;ul shu;rh ji;nv	0
 盗版产品	dao;fa,fd ban;ul chan;bu,br,ir pin;oo	0
 盗版侵权	dao;fa,fd ban;ul qin;xl quan;wl	0
@@ -501989,7 +501989,7 @@ columns:
 相互投资	xiang;ws hu;dd tou;jl zi;fm	0
 相互折磨	xiang;ws hu;dd zhe;jp mo;dt,rt	0
 相互抱怨	xiang;ws hu;dd bao;jt yuan;fn	0
-相互抵消	xiang;ws hu;dd di;jh xiao;kl	40710
+相互抵消	xiang;ws hu;dd di;jh xiao;kl	34324
 相互拆台	xiang;ws hu;dd chai;jh tai;po	0
 相互拜年	xiang;ws hu;dd bai;ua nian;es	30690
 相互拥抱	xiang;ws hu;dd yong;jp bao;jt	33214
@@ -504064,7 +504064,7 @@ columns:
 看全国	kan;us quan;ea guo;na,nh	34850
 看全景	kan;us quan;ea jing;vf	32798
 看全球	kan;us quan;ea qiu;ah,af	35109
-看全部	kan;us quan;ea bu;bb	36553
+看全部	kan;us quan;ea bu;bb	35134
 看八卦	kan;us ba;ff gua;gh	33778
 看八字	kan;us ba;ff zi;ia	34133
 看公众号	kan;us gong;fp zhong;ee hao;or	34791
@@ -506807,7 +506807,7 @@ columns:
 真的动心	zhen;sf de;sh dong;uu xin;nn	0
 真的努力	zhen;sf de;sh nu;yu li;uu	33959
 真的勇士	zhen;sf de;sh yong;pu shi;gg	33372
-真的厉害	zhen;sf de;sh li;ru,ee hai;io	36010
+真的厉害	zhen;sf de;sh li;ru,ee hai;io	34705
 真的发现	zhen;sf de;sh fa;rh,rl xian;ak,ar	0
 真的发生	zhen;sf de;sh fa;rh,rl sheng;eg	35760
 真的受伤	zhen;sf de;sh shou;hl shang;xu	0
@@ -507977,7 +507977,7 @@ columns:
 睡一张床	shui;sg yi;dd zhang;rh chuang;rw	34933
 睡一晚	shui;sg yi;dd wan;vr,vk	34731
 睡一睡	shui;sg yi;dd shui;sg	26250
-睡一起	shui;sg yi;dd qi;qt,gt	30284
+睡一起	shui;sg yi;dd qi;qt,gt	25367
 睡一间房	shui;sg yi;dd jian;ov fang;qf	32153
 睡不够	shui;sg bu;dh,df gou;if	34731
 睡不安	shui;sg bu;dh,df an;iy	34576
@@ -511264,7 +511264,7 @@ columns:
 砥洎城	di;th ji;ks cheng;gh	28648
 砥砺前进	di;th li;te,tu qian;fi jin;uq	28919
 砥砺向前	di;th li;te,tu xiang;uo qian;fi	27480
-砥砺奋进	di;th li;te,tu fen;xw jin;uq	42275
+砥砺奋进	di;th li;te,tu fen;xw jin;uq	33006
 砥砺意志	di;th li;te,tu yi;bn,cn zhi;gn	29913
 砧板架	zhen;to ban;wl jia;uw	0
 砭萃网	bian;th cui;zs wang;oy	0
@@ -512876,7 +512876,7 @@ columns:
 碳膜电阻	tan;tt mo;lx dian;ee,ve zu;bu	29690
 碳资产	tan;tt zi;fm chan;bu,br,ir	33134
 碳足迹	tan;tt zu;gg ji;iq	35952
-碳达峰	tan;tt da;xq feng;pa	42275
+碳达峰	tan;tt da;xq feng;pa	32153
 碳配额	tan;tt pei;pt e;im	32968
 碳酸化	tan;tt suan;pj hua;xa	31416
 碳酸根	tan;tt suan;pj gen;wh	33449
@@ -513054,7 +513054,7 @@ columns:
 磕头跪拜	ke;td,ta tou;hx gui;gt bai;ua	0
 磕石机	ke;td,ta shi;tt ji;wi	0
 磕碰伤	ke;td,ta peng;td shang;xu	30888
-磨一磨	mo;dt,rt yi;dd mo;dt,rt	25121
+磨一磨	mo;dt,rt yi;dd mo;dt,rt	24051
 磨丁赌场	mo;dt,rt ding;jj du;mv chang;gu	19953
 磨下颌角	mo;dt,rt xia;dh he;em jiao;gp	27940
 磨人精	mo;dt,rt ren;ee jing;ll	31685
@@ -516191,7 +516191,7 @@ columns:
 禁止发布	jin;wf zhi;rr fa;rh,rl bu;sy,dy	0
 禁止发言	jin;wf zhi;rr fa;rh,rl yan;cc,io	0
 禁止右转	jin;wf zhi;rr you;so,do zhuan;th	0
-禁止吃	jin;wf zhi;rr chi;or	36553
+禁止吃	jin;wf zhi;rr chi;or	33920
 禁止合闸	jin;wf zhi;rr he;eo zha;op	0
 禁止同房	jin;wf zhi;rr tong;oo fang;qf	0
 禁止启动	jin;wf zhi;rr qi;qo dong;uu	0
@@ -517489,7 +517489,7 @@ columns:
 秀一字马	xiu;uu yi;dd zi;ia ma;zz	0
 秀一把	xiu;uu yi;dd ba;jt	33170
 秀一波	xiu;uu yi;dd bo;kl	28132
-秀一秀	xiu;uu yi;dd xiu;uu	33990
+秀一秀	xiu;uu yi;dd xiu;uu	26856
 秀一脸	xiu;uu yi;dd lian;ld	32480
 秀中文	xiu;uu zhong;op wen;jj	32345
 秀丽多姿	xiu;uu li;dh duo;ff zi;fy	31466
@@ -519358,7 +519358,7 @@ columns:
 科技商务	ke;uh,us ji;jl shang;io wu;ju	32054
 科技团队	ke;uh,us ji;jl tuan;nu dui;be	0
 科技国际	ke;uh,us ji;jl guo;na,nh ji;bf	0
-科技圈	ke;uh,us ji;jl quan;nt	42275
+科技圈	ke;uh,us ji;jl quan;nt	31302
 科技在线	ke;uh,us ji;jl zai;dg,sg xian;ea	0
 科技场馆	ke;uh,us ji;jl chang;gu guan;gd	0
 科技城市	ke;uh,us ji;jl cheng;gh shi;iy	0
@@ -522206,7 +522206,7 @@ columns:
 稠州北路	chou;uo zhou;hp bei;la lu;go	0
 稠江街道	chou;uo jiang;kp jie;hj,hp dao;fq	12496
 稳一点	wen;un yi;dd dian;pn	34193
-稳一稳	wen;un yi;dd wen;un	37216
+稳一稳	wen;un yi;dd wen;un	24051
 稳下来	wen;un xia;dh lai;uf,dl,ef	34486
 稳不稳	wen;un bu;dh,df wen;un	26481
 稳不稳定	wen;un bu;dh,df wen;un ding;ie	31803
@@ -524040,13 +524040,13 @@ columns:
 穿衣风格	chuan;iu yi;kk feng;iy ge;wo	1
 穿衬衣	chuan;iu chen;hk yi;kk	33567
 穿衬衫	chuan;iu chen;hk shan;hu	34698
-穿袜子	chuan;iu wa;he zi;aa	40163
+穿袜子	chuan;iu wa;he zi;aa	29929
 穿装备	chuan;iu zhuang;lk bei;jw	34163
 穿裆过人	chuan;iu dang;hs guo;kq ren;ee	30632
 穿裙装	chuan;iu qun;ho zhuang;lk	32207
 穿裤子	chuan;iu ku;ht zi;aa	35508
 穿裤装	chuan;iu ku;ht zhuang;lk	31896
-穿西服	chuan;iu xi;pp fu;ll	36005
+穿西服	chuan;iu xi;pp fu;ll	28272
 穿警服	chuan;iu jing;zo,zc fu;ll	33959
 穿豹纹	chuan;iu bao;uh wen;ej	31466
 穿超短裙	chuan;iu chao;go,qo duan;ed qun;ho	33674
@@ -525435,7 +525435,7 @@ columns:
 立方制药	li;bb fang;ff zhi;bi,ei yao;zh	25407
 立方千米	li;bb fang;ff qian;ss mi;ll	0
 立方星	li;bb fang;ff xing;vg,va	5725
-立方毫米	li;bb fang;ff hao;ia,ir mi;ll	36553
+立方毫米	li;bb fang;ff hao;ia,ir mi;ll	23213
 立春之后	li;bb chun;uv zhi;hh hou;uo	0
 立春之日	li;bb chun;uv zhi;hh ri;vv	10141
 立春以后	li;bb chun;uv yi;re hou;uo	0
@@ -529225,7 +529225,7 @@ columns:
 筱原惠美	xiao;nj yuan;rf hui;dn,sn mei;fx	28363
 筱燕秋	xiao;nj yan;vn qiu;ut	28959
 筱玲红	xiao;nj ling;ap,ah hong;ep	0
-筱田步美	xiao;nj tian;ww bu;ru mei;fx	45887
+筱田步美	xiao;nj tian;ww bu;ru mei;fx	20691
 筱航科技	xiao;nj hang;ti ke;uh,us ji;jl	19953
 筲箕湾	shao;nl ji;nf wan;kr	35375
 筷子勺子	kuai;nx,ne zi;aa shao;uh zi;aa	0
@@ -529329,7 +529329,7 @@ columns:
 签不签	qian;nd bu;dh,df qian;nd	25936
 签个到	qian;nd ge;ep dao;di	32398
 签个名吧	qian;nd ge;ep ming;fo ba;ot	31366
-签个字	qian;nd ge;ep zi;ia	36005
+签个字	qian;nd ge;ep zi;ia	29979
 签公司	qian;nd gong;fp si;ro	31601
 签到人数	qian;nd dao;di ren;ee shu;lj	0
 签到任务	qian;nd dao;di ren;xd,xg,xa wu;ju	0
@@ -534733,7 +534733,7 @@ columns:
 索非布韦	suo;sf fei;pu,up bu;sy,dy wei;up	1
 索马里猫	suo;sf ma;zz li;vg mao;bw	0
 紧一点	jin;pf yi;dd dian;pn	36472
-紧一紧	jin;pf yi;dd jin;pf	28452
+紧一紧	jin;pf yi;dd jin;pf	20788
 紧俏物资	jin;pf qiao;xl wu;bi,bu zi;fm	29602
 紧凑合理	jin;pf cou;fx he;eo li;ag	0
 紧凑哥	jin;pf cou;fx ge;jj	0
@@ -535823,7 +535823,7 @@ columns:
 红军路	hong;ep jun;it lu;go	32582
 红军部队	hong;ep jun;it bu;bb dui;be	33920
 红军队伍	hong;ep jun;it dui;be wu;xg	33525
-红凤凰	hong;ep feng;il huang;ia	42275
+红凤凰	hong;ep feng;il huang;ia	31745
 红凤菜	hong;ep feng;il cai;zw	30078
 红凯贝尔	hong;ep kai;pi bei;mm er;gf	0
 红出圈	hong;ep chu;pp,rp quan;nt	0
@@ -537692,7 +537692,7 @@ columns:
 纯化工艺	chun;er hua;xa gong;pp yi;zr	28648
 纯化技术	chun;er hua;xa ji;jl shu;wh	30747
 纯化柱	chun;er hua;xa zhu;wa,wg	0
-纯化水	chun;er hua;xa shui;oo	35814
+纯化水	chun;er hua;xa shui;oo	31237
 纯化设备	chun;er hua;xa she;cl bei;jw	24000
 纯单机	chun;er dan;fs ji;wi	30888
 纯原创	chun;er yuan;rf chuang;ei	33214
@@ -537932,7 +537932,7 @@ columns:
 纯素饮食	chun;er su;af yin;ge shi;eh	0
 纯红色	chun;er hong;ep se;gt	31850
 纯纯欲动	chun;er chun;er yu;fe dong;uu	0
-纯纯的	chun;er chun;er de;sh	39738
+纯纯的	chun;er chun;er de;sh	32641
 纯线上	chun;er xian;ea shang;pd,pu	34229
 纯绿色	chun;er lv;eo,ef se;gt	34028
 纯网络	chun;er wang;oy luo;er,eo	32292
@@ -538091,10 +538091,10 @@ columns:
 纳因戈兰	na;ee yin;nx ge;dh,aa,ha lan;fu	0
 纳坦兹	na;ee tan;gd zi;fp	1
 纳基蒂奇	na;ee ji;vg di;zy qi;xj,xo	0
-纳塔利	na;ee ta;go li;ui	25121
+纳塔利	na;ee ta;go li;ui	24204
 纳塔利娅	na;ee ta;go li;ui ya;yd	32042
 纳塔尔	na;ee ta;go er;gf	13753
-纳塔莉	na;ee ta;go li;zi	33355
+纳塔莉	na;ee ta;go li;zi	20691
 纳塔莉亚	na;ee ta;go li;zi ya;dd	1
 纳塞尔	na;ee sai;ig er;gf	29328
 纳塞瑞	na;ee sai;ig rui;ae	0
@@ -547268,7 +547268,7 @@ columns:
 绿的谐波	lv;eo,ef de;sh xie;cs bo;kl	0
 绿皮肤	lv;eo,ef pi;rl fu;le	30558
 绿盒子	lv;eo,ef he;ed,ea zi;aa	32207
-绿盲蝽	lv;eo,ef mang;is chun;fv	8387
+绿盲蝽	lv;eo,ef mang;is chun;fv	0
 绿盾征信	lv;eo,ef dun;us zheng;hr xin;xo,xc	29530
 绿眼睛	lv;eo,ef yan;sh jing;sl	33483
 绿碧玺	lv;eo,ef bi;at xi;ga,gh	31850
@@ -548355,7 +548355,7 @@ columns:
 缥缈西游	piao;ef miao;eu xi;pp you;ka	0
 缥缈道尊	piao;ef miao;eu dao;fq zun;fk	19953
 缥缥缈缈	piao;ef piao;ef miao;eu miao;eu	28837
-缩一缩	suo;eo,es yi;dd suo;eo,es	25121
+缩一缩	suo;eo,es yi;dd suo;eo,es	15612
 缩二脲	suo;eo,es er;uu niao;lo	1
 缩减成本	suo;eo,es jian;fh cheng;rh ben;wd	33052
 缩减版	suo;eo,es jian;fh ban;ul	33006
@@ -550300,7 +550300,7 @@ columns:
 网络云	wang;oy luo;er,eo yun;up	33567
 网络互动	wang;oy luo;er,eo hu;dd dong;uu	34096
 网络互助	wang;oy luo;er,eo hu;dd zhu;pu	34133
-网络互联	wang;oy luo;er,eo hu;dd lian;dx	42275
+网络互联	wang;oy luo;er,eo hu;dd lian;dx	38865
 网络互通	wang;oy luo;er,eo hu;dd tong;pq	30078
 网络交互	wang;oy luo;er,eo jiao;iy hu;dd	0
 网络交友	wang;oy luo;er,eo jiao;iy you;dl,sl	32836
@@ -550768,7 +550768,7 @@ columns:
 网络诚信	wang;oy luo;er,eo cheng;ch xin;xo,xc	0
 网络话题	wang;oy luo;er,eo hua;co ti;vm	0
 网络询价	wang;oy luo;er,eo xun;cv jia;xp,xz	0
-网络语	wang;oy luo;er,eo yu;co	43671
+网络语	wang;oy luo;er,eo yu;co	29365
 网络语音	wang;oy luo;er,eo yu;co yin;cc,bv	0
 网络诽谤	wang;oy luo;er,eo fei;cu bang;cf	0
 网络课	wang;oy luo;er,eo ke;cw	36741
@@ -558271,7 +558271,7 @@ columns:
 而你呢	er;ee ni;xf ne;oa	33746
 而后者则	er;ee hou;uo zhe;gv ze;mi	34997
 而如此	er;ee ru;yo ci;ra	34486
-而已嘛	er;ee yi;tt ma;od,ow	39614
+而已嘛	er;ee yi;tt ma;od,ow	30468
 而已矣	er;ee yi;tt yi;px	14113
 而您却	er;ee nin;xn que;gb	31237
 而我知道	er;ee wo;ah,ud,ha,ua,uh zhi;eo dao;fq	33483
@@ -558718,8 +558718,8 @@ columns:
 耗资巨大	hao;ar,aa zi;fm ju;dr da;xx	33778
 耗资源	hao;ar,aa zi;fm yuan;kf	0
 耗资百万	hao;ar,aa zi;fm bai;ds wan;du	0
-耙耙柑	ba;at ba;at gan;wv	25121
-耙耳朵	ba;at er;dd,du duo;iw	25121
+耙耙柑	ba;at ba;at gan;wv	19092
+耙耳朵	ba;at er;dd,du duo;iw	19092
 耙齿链	ba;at chi;rp lian;dq	0
 耦合作用	ou;ah he;eo zuo;xu yong;lp	0
 耦合剂	ou;ah he;eo ji;ji	31416
@@ -560999,7 +560999,7 @@ columns:
 聚色导航	ju;dh se;gt dao;tk hang;ti	1
 聚色阁	ju;dh se;gt ge;oo	0
 聚苯硫醚	ju;dh ben;zd liu;tr mi;pl,pq	1
-聚苯胺	ju;dh ben;zd an;ly	25121
+聚苯胺	ju;dh ben;zd an;ly	12000
 聚苯颗粒	ju;dh ben;zd ke;vm li;lb	0
 聚英才	ju;dh ying;zx,ze cai;su,du	29118
 聚财聚福	ju;dh cai;mu ju;dh fu;hw	26546
@@ -563735,7 +563735,7 @@ columns:
 背景显赫	bei;ll jing;vf xian;vd he;gf,gi	30888
 背景曝光	bei;ll jing;vf bao;vo,vf guang;hk	31366
 背景条件	bei;ll jing;vf tiao;jf jian;xb	33294
-背景板	bei;ll jing;vf ban;wl	37640
+背景板	bei;ll jing;vf ban;wl	35134
 背景架	bei;ll jing;vf jia;uw	0
 背景比较	bei;ll jing;vf bi;aa jiao;ty	33858
 背景海报	bei;ll jing;vf hai;kh bao;jl	27940
@@ -566794,7 +566794,7 @@ columns:
 脐绕颈	qi;lp rao;ek jing;rm	30818
 脐血库	qi;lp xue;ud,ua ku;rt	33415
 脑中浮现	nao;lp,ly zhong;op fu;ka xian;ak,ar	33483
-脑仁儿	nao;lp,ly ren;xu er;kk	36553
+脑仁儿	nao;lp,ly ren;xu er;kk	20490
 脑仁疼	nao;lp,ly ren;xu teng;mh	24543
 脑供血	nao;lp,ly gong;xf xue;ud,ua	0
 脑保护	nao;lp,ly bao;xw hu;jq	32968
@@ -567729,7 +567729,7 @@ columns:
 腋臭治疗	ye;lh chou;sb,sh zhi;ko liao;mp	0
 腋臭症状	ye;lh chou;sb,sh zheng;mr zhuang;lb,lh	0
 腋臭科	ye;lh chou;sb,sh ke;uh,us	0
-腌一腌	yan;le,lr yi;dd yan;le,lr	31918
+腌一腌	yan;le,lr yi;dd yan;le,lr	21161
 腌入味	yan;le,lr ru;ee,uh wei;oe	32836
 腌制一会	yan;le,lr zhi;bi,ei yi;dd hui;ep	33372
 腌制入味	yan;le,lr zhi;bi,ei ru;ee,uh wei;oe	33714
@@ -568428,7 +568428,7 @@ columns:
 膝盖酸痛	xi;lo,lf gai;fd,fa suan;pj tong;mp	0
 膝盖问题	xi;lo,lf gai;fd,fa wen;oo ti;vm	0
 膝盖高	xi;lo,lf gai;fd,fa gao;io	32098
-膝超伸	xi;lo,lf chao;go,qo shen;xp	35238
+膝超伸	xi;lo,lf chao;go,qo shen;xp	31953
 膝部气囊	xi;lo,lf bu;bb qi;ss nang;dh	35638
 膝部空间	xi;lo,lf bu;bb kong;ip jian;ov	32153
 膨体材料	peng;lu ti;xd cai;wu liao;ls,lh	0
@@ -570303,7 +570303,7 @@ columns:
 自攻螺丝	zi;ss gong;pj luo;ff si;ee,rd	32439
 自攻螺套	zi;ss gong;pj luo;ff tao;xp,xh	19953
 自攻钉	zi;ss gong;pj ding;dj	29530
-自放电	zi;ss fang;fj dian;ee,ve	34020
+自放电	zi;ss fang;fj dian;ee,ve	20174
 自救之路	zi;ss jiu;dj zhi;hh lu;go	0
 自救互救	zi;ss jiu;dj hu;dd jiu;dj	34058
 自救器	zi;ss jiu;dj qi;oo	28648
@@ -573148,7 +573148,7 @@ columns:
 良好道德	liang;hh hao;ya dao;fq de;hn	0
 良好预期	liang;hh hao;ya yu;pm qi;vl	0
 良好风貌	liang;hh hao;ya feng;iy mao;uk	0
-良家女	liang;hh jia;ih nv;yy	35937
+良家女	liang;hh jia;ih nv;yy	33259
 良家少女	liang;hh jia;ih shao;fu,pu nv;yy	30632
 良家美女	liang;hh jia;ih mei;fx nv;yy	24000
 良山村	liang;hh shan;pp cun;wk	12496
@@ -573762,7 +573762,7 @@ columns:
 色谱技术	se;gt pu;cv ji;jl shu;wh	0
 色谱条件	se;gt pu;cv tiao;jf jian;xb	0
 色谱柱	se;gt pu;cv zhu;wa,wg	33134
-色谱纯	se;gt pu;cv chun;er	33398
+色谱纯	se;gt pu;cv chun;er	20691
 色谱耗材	se;gt pu;cv hao;ar,aa cai;wu	22637
 色谱配件	se;gt pu;cv pei;pt jian;xb	0
 色豆豆	se;gt dou;dd dou;dd	0
@@ -575215,7 +575215,7 @@ columns:
 芬里尔	fen;zi,zu li;vg er;gf	33449
 芭东海滩	ba;zt dong;df,af hai;kh tan;ka	34058
 芭妮兰	ba;zt ni;ya lan;fu	1
-芭娜娜	ba;zt na;yb na;yb	5725
+芭娜娜	ba;zt na;yb na;yb	11
 芭比公主	ba;zt bi;aa gong;fp zhu;ig,ha	0
 芭比布朗	ba;zt bi;aa bu;sy,dy lang;hl	1
 芭比波朗	ba;zt bi;aa bo;kl lang;hl	31366
@@ -575358,7 +575358,7 @@ columns:
 花一般	hua;za yi;dd ban;tl	32087
 花三千	hua;za san;uu qian;ss	32661
 花不开	hua;za bu;dh,df kai;dz,dp,up	26250
-花不花	hua;za bu;dh,df hua;za	36005
+花不花	hua;za bu;dh,df hua;za	20788
 花不花心	hua;za bu;dh,df hua;za xin;nn	29365
 花与叶	hua;za yu;dd ye;os	30558
 花世界	hua;za shi;vr jie;wp,wz	0
@@ -576470,7 +576470,7 @@ columns:
 苏姐姐	su;zf jie;yu jie;yu	33052
 苏姑娘	su;zf gu;yo niang;yh	35022
 苏姨娘	su;zf yi;ye,yx niang;yh	34359
-苏姿丰	su;zf zi;fy feng;aa	35386
+苏姿丰	su;zf zi;fy feng;aa	30078
 苏婉儿	su;zf wan;yt er;kk	0
 苏婉婉	su;zf wan;yt wan;yt	0
 苏婷婷	su;zf ting;yj ting;yj	0
@@ -580590,7 +580590,7 @@ columns:
 莱克星顿	lai;zf,zl ke;sk xing;vg,va dun;dm	1
 莱克电气	lai;zf,zl ke;sk dian;ee,ve qi;ss	31953
 莱克茜	lai;zf,zl ke;sk qian;zp	20691
-莱克西	lai;zf,zl ke;sk xi;pp	28919
+莱克西	lai;zf,zl ke;sk xi;pp	20691
 莱克魔洁	lai;zf,zl ke;sk mo;ds,rs,rp,dp jie;ko	0
 莱切城	lai;zf,zl qie;ai,au cheng;gh	31850
 莱博顿	lai;zf,zl bo;sk dun;dm	0
@@ -583223,7 +583223,7 @@ columns:
 蒲辅周	pu;zh fu;th zhou;oo,uo	13753
 蒲阳镇	pu;zh yang;bv zhen;df	12496
 蒲鲜万奴	pu;zh xian;qp,qs wan;du nu;yl	32250
-蒸一蒸	zheng;zn yi;dd zheng;zn	25121
+蒸一蒸	zheng;zn yi;dd zheng;zn	23333
 蒸一锅	zheng;zn yi;dd guo;de	17548
 蒸不熟	zheng;zn bu;dh,df shu;in	26975
 蒸制时间	zheng;zn zhi;bi,ei shi;vk jian;ov	30126
@@ -584829,7 +584829,7 @@ columns:
 蘑菇车联	mo;zt gu;zo che;tt lian;dx	24000
 蘑菇酱	mo;zt gu;zo jiang;ld	34850
 蘑菇钉	mo;zt gu;zo ding;dj	31850
-蘸一蘸	zhan;zn yi;dd zhan;zn	34771
+蘸一蘸	zhan;zn yi;dd zhan;zn	30916
 蘸料吃	zhan;zn liao;ls,lh chi;or	33329
 蘸点水	zhan;zn dian;pn shui;oo	29673
 蘸辣椒	zhan;zn la;bf jiao;wl	32710
@@ -586029,7 +586029,7 @@ columns:
 蜜袋鼯	mi;if dai;xk wu;so	31237
 蜜语红	mi;if yu;co hong;ep	0
 蜜雪儿	mi;if xue;ys er;kk	18061
-蜜雪冰城	mi;if xue;ys bing;fo cheng;gh	42275
+蜜雪冰城	mi;if xue;ys bing;fo cheng;gh	37100
 蜜食记	mi;if shi;eh ji;ct	0
 蜜饯果干	mi;if jian;ga guo;vw gan;ss	28919
 蜜饯果脯	mi;if jian;ga guo;vw pu;lh	30284
@@ -589514,7 +589514,7 @@ columns:
 被保存	bei;hl bao;xw cun;sa,da	35404
 被保密	bei;hl bao;xw mi;ip	32439
 被保留	bei;hl bao;xw liu;uw	35781
-被保级	bei;hl bao;xw ji;eh	24590
+被保级	bei;hl bao;xw ji;eh	1
 被保证	bei;hl bao;xw zheng;cr	31953
 被保送	bei;hl bao;xw song;fq	34521
 被保险	bei;hl bao;xw xian;bd	37040
@@ -590720,11 +590720,11 @@ columns:
 被智能	bei;hl zhi;ev neng;pa	0
 被暂停	bei;hl zan;tv ting;xj	35433
 被暂扣	bei;hl zan;tv kou;jo	33415
-被暖到	bei;hl nuan;vl dao;di	36553
+被暖到	bei;hl nuan;vl dao;di	17548
 被暗恋	bei;hl an;vc,vv lian;in	33889
 被暗改	bei;hl an;vc,vv gai;tj	26826
 被暗杀	bei;hl an;vc,vv sha;yf	35375
-被暴击	bei;hl bao;vf,vo ji;up	28179
+被暴击	bei;hl bao;vf,vo ji;up	13753
 被暴力	bei;hl bao;vf,vo li;uu	34163
 被暴打	bei;hl bao;vf,vo da;jj	33920
 被暴露	bei;hl bao;vf,vo lu;yr,yo	34324
@@ -591065,7 +591065,7 @@ columns:
 被看扁	bei;hl kan;us bian;qj,qd,qz	30558
 被看见	bei;hl kan;us jian;pk,pr	34965
 被看轻	bei;hl kan;us qing;tp	32531
-被看透	bei;hl kan;us tou;uq	36005
+被看透	bei;hl kan;us tou;uq	29476
 被真相	bei;hl zhen;sf xiang;ws	0
 被真空	bei;hl zhen;sf kong;ip	30483
 被眷顾	bei;hl juan;fs gu;rm	30206
@@ -591936,7 +591936,7 @@ columns:
 装一把	zhuang;lk yi;dd ba;jt	32207
 装一点	zhuang;lk yi;dd dian;pn	33633
 装一网	zhuang;lk yi;dd wang;oy	0
-装一装	zhuang;lk yi;dd zhuang;lk	25121
+装一装	zhuang;lk yi;dd zhuang;lk	24818
 装上假肢	zhuang;lk shang;pd,pu jia;xl zhi;ll	29913
 装上后	zhuang;lk shang;pd,pu hou;uo	34576
 装上车	zhuang;lk shang;pd,pu che;tt	33006
@@ -592805,7 +592805,7 @@ columns:
 裤带面	ku;ht dai;zy mian;dd,du	33600
 裤脚口	ku;ht jiao;lb kou;oo	30206
 裤腰里	ku;ht yao;ly li;vg	31896
-裤衩子	ku;ht cha;hh zi;aa	28179
+裤衩子	ku;ht cha;hh zi;aa	27989
 裤袜视界	ku;ht wa;he shi;hk,hr jie;wp,wz	0
 裤装搭配	ku;ht zhuang;lk da;jo pei;pt	0
 裤装穿搭	ku;ht zhuang;lk chuan;iu da;jo	24862
@@ -599309,7 +599309,7 @@ columns:
 记一次	ji;ct yi;dd ci;fe	33858
 记一笔	ji;ct yi;dd bi;nr,na	32968
 记一等功	ji;ct yi;dd deng;nk gong;pu	32480
-记一记	ji;ct yi;dd ji;ct	35315
+记一记	ji;ct yi;dd ji;ct	30029
 记一辈子	ji;ct yi;dd bei;pt,ut zi;aa	33959
 记三等功	ji;ct san;uu deng;nk gong;pu	30423
 记上一笔	ji;ct shang;pd,pu yi;dd bi;nr,na	32661
@@ -599604,8 +599604,8 @@ columns:
 讲一遍	jiang;cp,cz yi;dd bian;qq	35047
 讲不好	jiang;cp,cz bu;dh,df hao;ya	33959
 讲不完	jiang;cp,cz bu;dh,df wan;ik	34423
-讲不清	jiang;cp,cz bu;dh,df qing;kl	46409
-讲不清楚	jiang;cp,cz bu;dh,df qing;kl chu;we	47660
+讲不清	jiang;cp,cz bu;dh,df qing;kl	28061
+讲不清楚	jiang;cp,cz bu;dh,df qing;kl chu;we	34610
 讲专业	jiang;cp,cz zhuan;uh ye;pd,hd	34229
 讲世界	jiang;cp,cz shi;vr jie;wp,wz	35433
 讲中国	jiang;cp,cz zhong;op guo;na,nh	37074
@@ -599917,7 +599917,7 @@ columns:
 许先哲	xu;cs xian;bk zhe;jo	0
 许光汉	xu;cs guang;hk han;kl	1
 许公子	xu;cs gong;fp zi;aa	13367
-许兰苕	xu;cs lan;fu shao;zo	5725
+许兰苕	xu;cs lan;fu shao;zo	1
 许冠华	xu;cs guan;ik hua;xs	0
 许冬瑾	xu;cs dong;jh jin;aa,ag,ad	1
 许凯白鹿	xu;cs kai;pi bai;ss lu;ra	0
@@ -601353,7 +601353,7 @@ columns:
 设计如此	she;cl ji;cs ru;yo ci;ra	0
 设计婚纱	she;cl ji;cs hun;yv sha;eu	0
 设计字体	she;cl ji;cs zi;ia ti;xd	0
-设计学	she;cl ji;cs xue;ha	39738
+设计学	she;cl ji;cs xue;ha	37040
 设计学习	she;cl ji;cs xue;ha xi;dd	0
 设计学科	she;cl ji;cs xue;ha ke;uh,us	30543
 设计学类	she;cl ji;cs xue;ha lei;lx	31896
@@ -602840,7 +602840,7 @@ columns:
 译者序	yi;cp zhe;gv xu;rp	32798
 试一下吧	shi;cp yi;dd xia;dh ba;ot	35078
 试一把	shi;cp yi;dd ba;jt	33818
-试一次	shi;cp yi;dd ci;fe	43880
+试一次	shi;cp yi;dd ci;fe	38841
 试一试吧	shi;cp yi;dd shi;cp ba;ot	34359
 试乘体验	shi;cp cheng;sf,sa ti;xd yan;zd	32207
 试乘试驾	shi;cp cheng;sf,sa shi;cp jia;uz	26886
@@ -608262,7 +608262,7 @@ columns:
 负一层	fu;gm yi;dd ceng;qp	35610
 负一屏	fu;gm yi;dd ping;qp,qz	28061
 负三层	fu;gm san;uu ceng;qp	32009
-负主责	fu;gm zhu;ig,ha ze;am	35937
+负主责	fu;gm zhu;ig,ha ze;am	10141
 负二代	fu;gm er;uu dai;xa,xh	30483
 负二层	fu;gm er;uu ceng;qp	33674
 负二楼	fu;gm er;uu lou;wy	32250
@@ -612305,7 +612305,7 @@ columns:
 贾文龙	jia;pm wen;jj long;sh,dh	29195
 贾斯丁	jia;pm si;vp ding;jj	21674
 贾斯帕	jia;pm si;vp pa;ys	20788
-贾斯廷	jia;pm si;vp ting;sq,uq	42868
+贾斯廷	jia;pm si;vp ting;sq,uq	32710
 贾斯特	jia;pm si;vp te;bk	18957
 贾斯珀	jia;pm si;vp po;as	20174
 贾无双	jia;pm wu;uk,ur shuang;ll	0
@@ -613747,7 +613747,7 @@ columns:
 赎回金额	shu;mx hui;no jin;ed,ef e;im	34549
 赎旧买新	shu;mx jiu;pv mai;rx xin;bp	22637
 赎罪祭	shu;mx zui;au ji;ff,uf	31065
-赏一赏	shang;hm yi;dd shang;hm	25121
+赏一赏	shang;hm yi;dd shang;hm	7224
 赏个脸	shang;hm ge;ep lian;ld	32398
 赏主播	shang;hm zhu;ig,ha bo;jw	33006
 赏味期限	shang;hm wei;oe qi;vl xian;bh	31953
@@ -616474,7 +616474,7 @@ columns:
 赵黎浩	zhao;qy,gy li;uo,uf hao;ko	0
 赵默笙	zhao;qy,gy mo;nb,nh sheng;na,ng	1
 赵龙豪	zhao;qy,gy long;sh,dh hao;ih	29996
-赶一赶	gan;gs,qs yi;dd gan;gs,qs	34771
+赶一赶	gan;gs,qs yi;dd gan;gs,qs	21592
 赶上下雨	gan;gs,qs shang;pd,pu xia;dh yu;yy	0
 赶上世界	gan;gs,qs shang;pd,pu shi;vr jie;wp,wz	0
 赶上周末	gan;gs,qs shang;pd,pu zhou;oo,uo mo;ee	0
@@ -617985,7 +617985,7 @@ columns:
 超级女神	chao;go,qo ji;eh nv;yy shen;hp	0
 超级奶妈	chao;go,qo ji;eh nai;yu ma;yz	0
 超级奶爸	chao;go,qo ji;eh nai;yu ba;ft	33818
-超级好	chao;go,qo ji;eh hao;ya	46961
+超级好	chao;go,qo ji;eh hao;ya	38413
 超级好吃	chao;go,qo ji;eh hao;ya chi;or	37583
 超级好听	chao;go,qo ji;eh hao;ya ting;op	0
 超级好喝	chao;go,qo ji;eh hao;ya he;or	0
@@ -618239,7 +618239,7 @@ columns:
 超级真菌	chao;go,qo ji;eh zhen;sf jun;zw,zf	0
 超级眼	chao;go,qo ji;eh yan;sh	0
 超级短线	chao;go,qo ji;eh duan;ed xian;ea	0
-超级硅	chao;go,qo ji;eh gui;tg	5725
+超级硅	chao;go,qo ji;eh gui;tg	1
 超级硬	chao;go,qo ji;eh ying;ty,th	33449
 超级硬汉	chao;go,qo ji;eh ying;ty,th han;kl	0
 超级碗	chao;go,qo ji;eh wan;tt	36067
@@ -618354,7 +618354,7 @@ columns:
 超级跑跑	chao;go,qo ji;eh pao;gt pao;gt	0
 超级跳	chao;go,qo ji;eh tiao;gh,gf	31528
 超级轻松	chao;go,qo ji;eh qing;tp song;wp	0
-超级辣	chao;go,qo ji;eh la;bf	42275
+超级辣	chao;go,qo ji;eh la;bf	19092
 超级辣妈	chao;go,qo ji;eh la;bf ma;yz	0
 超级过瘾	chao;go,qo ji;eh guo;kq yin;mn	0
 超级运动	chao;go,qo ji;eh yun;uq dong;uu	0
@@ -621096,7 +621096,7 @@ columns:
 路牌广告	lu;go pai;us guang;rr gao;bo	0
 路牙石	lu;go ya;du shi;tt	31366
 路特斯	lu;go te;bk si;vp	33920
-路环岛	lu;go huan;ah,af dao;up	25121
+路环岛	lu;go huan;ah,af dao;up	16340
 路生梅	lu;go sheng;eg mei;wh	0
 路由信息	lu;go you;vp xin;xo,xc xi;sn	0
 路由测试	lu;go you;vp ce;ki shi;cp	0
@@ -621786,7 +621786,7 @@ columns:
 蹭蹭蹭	ceng;gv ceng;gv ceng;gv	35433
 蹭顿饭	ceng;gv dun;dm fan;gl	31685
 蹲一波	dun;gk yi;dd bo;kl	30206
-蹲一蹲	dun;gk yi;dd dun;gk	34771
+蹲一蹲	dun;gk yi;dd dun;gk	33858
 蹲下时	dun;gk xia;dh shi;vk	32250
 蹲下起立	dun;gk xia;dh qi;qt,gt li;bb	0
 蹲下身	dun;gk xia;dh shen;uu	36576
@@ -621807,7 +621807,7 @@ columns:
 蹲点指导	dun;gk dian;pn zhi;jv dao;tk	28452
 蹲过监狱	dun;gk guo;kq jian;pd,pa yu;bb,bh	30888
 蹲马桶	dun;gk ma;zz tong;wp	32884
-蹿一蹿	cuan;gp yi;dd cuan;gp	33982
+蹿一蹿	cuan;gp yi;dd cuan;gp	30253
 蹿出来	cuan;gp chu;pp,rp lai;uf,dl,ef	30588
 蹿红网络	cuan;gp hong;ep wang;oy luo;er,eo	0
 躁动不已	zao;gw dong;uu bu;dh,df yi;tt	30483
@@ -622877,7 +622877,7 @@ columns:
 躲镜头	duo;uw jing;dk tou;hx	34576
 躺一会	tang;uo yi;dd hui;ep	34324
 躺一天	tang;uo yi;dd tian;ue	32098
-躺一躺	tang;uo yi;dd tang;uo	34771
+躺一躺	tang;uo yi;dd tang;uo	32798
 躺下休息	tang;uo xia;dh xiu;xw xi;sn	34096
 躺下后	tang;uo xia;dh hou;uo	33746
 躺下吧	tang;uo xia;dh ba;ot	31416
@@ -636197,7 +636197,7 @@ columns:
 送一束花	song;fq yi;dd shu;df hua;za	31065
 送一次	song;fq yi;dd ci;fe	34882
 送一血	song;fq yi;dd xue;ud,ua	31589
-送一送	song;fq yi;dd song;fq	25121
+送一送	song;fq yi;dd song;fq	21592
 送上一句	song;fq shang;pd,pu yi;dd ju;ii	0
 送上一波	song;fq shang;pd,pu yi;dd bo;kl	0
 送上前线	song;fq shang;pd,pu qian;fi xian;ea	0
@@ -636852,7 +636852,7 @@ columns:
 适宜范围	shi;sq yi;iu fan;zt wei;np	30888
 适宜运动	shi;sq yi;iu yun;uq dong;uu	31589
 适应世界	shi;sq ying;rd shi;vr jie;wp,wz	0
-适应中	shi;sq ying;rd zhong;op	43774
+适应中	shi;sq ying;rd zhong;op	35351
 适应中国	shi;sq ying;rd zhong;op guo;na,nh	34817
 适应之力	shi;sq ying;rd zhi;hh li;uu	25936
 适应人	shi;sq ying;rd ren;ee	35582
@@ -637385,7 +637385,7 @@ columns:
 逆向研发	ni;fq xiang;uo yan;tp,tz fa;rh,rl	31803
 逆向设计	ni;fq xiang;uo she;cl ji;cs	30423
 逆向车道	ni;fq xiang;uo che;tt dao;fq	31466
-逆否命题	ni;fq fou;do ming;eb ti;vm	37053
+逆否命题	ni;fq fou;do ming;eb ti;vm	25602
 逆周期	ni;fq zhou;oo,uo qi;vl	34359
 逆回购	ni;fq hui;no gou;mp	28959
 逆城市化	ni;fq cheng;gh shi;iy hua;xa	28408
@@ -637506,7 +637506,7 @@ columns:
 选一张	xuan;bq yi;dd zhang;rh	34058
 选一条	xuan;bq yi;dd tiao;jf	33959
 选一种	xuan;bq yi;dd zhong;up	35022
-选一选	xuan;bq yi;dd xuan;bq	32054
+选一选	xuan;bq yi;dd xuan;bq	24254
 选一首	xuan;bq yi;dd shou;fs	33415
 选不到	xuan;bq bu;dh,df dao;di	33997
 选不好	xuan;bq bu;dh,df hao;ya	33525
@@ -639139,7 +639139,7 @@ columns:
 逗逗孩子	dou;dq dou;dq hai;ae,ah zi;aa	30632
 逗逗猫	dou;dq dou;dq mao;bw	31637
 逗鱼时刻	dou;dq yu;qq shi;vk ke;ii	1
-通一通	tong;pq yi;dd tong;pq	25121
+通一通	tong;pq yi;dd tong;pq	18957
 通上电	tong;pq shang;pd,pu dian;ee,ve	33214
 通下水	tong;pq xia;dh shui;oo	33633
 通乌门	tong;pq wu;ud men;oo	1
@@ -640905,7 +640905,7 @@ columns:
 遇桃花	yu;vq tao;wh,wf hua;za	30998
 遇水变	yu;vq shui;oo bian;il	10141
 遇水变色	yu;vq shui;oo bian;il se;gt	28132
-遇水搭桥	yu;vq shui;oo da;jo qiao;wz,wp	18222
+遇水搭桥	yu;vq shui;oo da;jo qiao;wz,wp	1
 遇水膨胀	yu;vq shui;oo peng;lu zhang;lh	30690
 遇渣男	yu;vq zha;kd nan;wu	30818
 遇火时	yu;vq huo;tt shi;vk	0
@@ -644901,7 +644901,7 @@ columns:
 郝润泽	hao;gb run;ka ze;kp	0
 郝祥海	hao;gb xiang;hp,hs hai;kh	1
 郝红梅	hao;gb hong;ep mei;wh	30971
-郝经理	hao;gb jing;ep li;ag	5725
+郝经理	hao;gb jing;ep li;ag	1
 郝美丽	hao;gb mei;fx li;dh	1
 郝老师	hao;gb lao;ga shi;py	32153
 郝英俊	hao;gb ying;zx,ze jun;xj	1
@@ -646431,7 +646431,7 @@ columns:
 配置的话	pei;pt zhi;ad,au,as de;sh hua;co	0
 配置盘	pei;pt zhi;ad,au,as pan;td,ta	31416
 配置相关	pei;pt zhi;ad,au,as xiang;ws guan;fx	0
-配置示例	pei;pt zhi;ad,au,as shi;uf li;xi	42275
+配置示例	pei;pt zhi;ad,au,as shi;uf li;xi	24862
 配置程序	pei;pt zhi;ad,au,as cheng;ua xu;rp	0
 配置策略	pei;pt zhi;ad,au,as ce;nh lve;wo	34791
 配置简单	pei;pt zhi;ad,au,as jian;nv dan;fs	0
@@ -648418,7 +648418,7 @@ columns:
 野外活动	ye;vp wai;fh huo;ko dong;uu	0
 野外游玩	ye;vp wai;fh you;ka wan;ak	0
 野外激情	ye;vp wai;fh ji;kj qing;nl	0
-野外灭绝	ye;vp wai;fh mie;dt jue;et	31416
+野外灭绝	ye;vp wai;fh mie;dt jue;et	20691
 野外烧烤	ye;vp wai;fh shao;tk kao;tr	0
 野外狩猎	ye;vp wai;fh shou;bk lie;bv	0
 野外现场	ye;vp wai;fh xian;ak,ar chang;gu	0
@@ -649311,7 +649311,7 @@ columns:
 金孝轩	jin;ed,ef xiao;ga xuan;ts	0
 金学峰	jin;ed,ef xue;ha feng;pa	28132
 金宇彬	jin;ed,ef yu;is bin;wu	18675
-金宇澄	jin;ed,ef yu;is cheng;kd	24590
+金宇澄	jin;ed,ef yu;is cheng;kd	22359
 金宇硕	jin;ed,ef yu;is shuo;tm	10141
 金宇路	jin;ed,ef yu;is lu;go	0
 金安国纪	jin;ed,ef an;iy guo;na,nh ji;et	32759
@@ -650332,7 +650332,7 @@ columns:
 金眼镜	jin;ed,ef yan;sh jing;dk	28452
 金睛兽	jin;ed,ef jing;sl shou;fo	1
 金知妍	jin;ed,ef zhi;eo yan;yp,yz	22066
-金知硕	jin;ed,ef zhi;eo shuo;tm	3612
+金知硕	jin;ed,ef zhi;eo shuo;tm	1
 金石之声	jin;ed,ef shi;tt zhi;hh sheng;gp,gu	30284
 金石书画	jin;ed,ef shi;tt shu;rh hua;dp	32345
 金石味	jin;ed,ef shi;tt wei;oe	29777
@@ -661411,7 +661411,7 @@ columns:
 阿莫斯	a;bj,bo mo;zx si;vp	20174
 阿莫里	a;bj,bo mo;zx li;vg	0
 阿莱克	a;bj,bo lai;zf,zl ke;sk	1
-阿莱克斯	a;bj,bo lai;zf,zl ke;sk si;vp	9337
+阿莱克斯	a;bj,bo lai;zf,zl ke;sk si;vp	1
 阿莱士	a;bj,bo lai;zf,zl shi;gg	1
 阿莱娜	a;bj,bo lai;zf,zl na;yb	1
 阿莱尼亚	a;bj,bo lai;zf,zl ni;qa ya;dd	1
@@ -662100,7 +662100,7 @@ columns:
 陈一天	chen;bf yi;dd tian;ue	0
 陈一峰	chen;bf yi;dd feng;pa	0
 陈一帆	chen;bf yi;dd fan;yh	0
-陈一新	chen;bf yi;dd xin;bp	7224
+陈一新	chen;bf yi;dd xin;bp	0
 陈一舟	chen;bf yi;dd zhou;tt	30846
 陈一诺	chen;bf yi;dd nuo;co	33600
 陈一飞	chen;bf yi;dd fei;rh	0
@@ -662299,7 +662299,7 @@ columns:
 陈北玄	chen;bf bei;la xuan;ip	0
 陈匡怡	chen;bf kuang;dr yi;no	1
 陈医师	chen;bf yi;dr shi;py	16340
-陈医生	chen;bf yi;dr sheng;eg	36005
+陈医生	chen;bf yi;dr sheng;eg	29879
 陈十一	chen;bf shi;ss yi;dd	0
 陈十三	chen;bf shi;ss san;uu	0
 陈升卫	chen;bf sheng;uz,up wei;bd,rd	0
@@ -665763,7 +665763,7 @@ columns:
 隐性壁垒	yin;bn xing;ng,na bi;qg lei;pg	32250
 隐性担保	yin;bn xing;ng,na dan;jd bao;xw	33415
 隐性收费	yin;bn xing;ng,na shou;rj fei;rm	30998
-隐性消费	yin;bn xing;ng,na xiao;kl fei;rm	3612
+隐性消费	yin;bn xing;ng,na xiao;kl fei;rm	1
 隐性疾病	yin;bn xing;ng,na ji;mx bing;me	30078
 隐性福利	yin;bn xing;ng,na fu;hw li;ui	33170
 隐性负债	yin;bn xing;ng,na fu;gm zhai;xm	30818
@@ -669999,7 +669999,7 @@ columns:
 霁虹桥	ji;yz,yp hong;fp qiao;wz,wp	31745
 霄娘娘	xiao;yl niang;yh niang;yh	0
 霄字科	xiao;yl zi;ia ke;uh,us	1
-震一震	zhen;yh yi;dd zhen;yh	23392
+震一震	zhen;yh yi;dd zhen;yh	16979
 震中杯	zhen;yh zhong;op bei;wh,wf	32207
 震中距	zhen;yh zhong;op ju;gr	33329
 震为雷	zhen;yh wei;hh,uu lei;yw	13753
@@ -677517,7 +677517,7 @@ columns:
 顺序安排	shun;um xu;rp an;iy pai;ju,jp	0
 顺序录取	shun;um xu;rp lu;so,sf qu;dl	0
 顺序性	shun;um xu;rp xing;ng,na	33097
-顺序排序	shun;um xu;rp pai;ju,jp xu;rp	24590
+顺序排序	shun;um xu;rp pai;ju,jp xu;rp	0
 顺序播放	shun;um xu;rp bo;jw fang;fj	0
 顺序码	shun;um xu;rp ma;tz	32292
 顺序练习	shun;um xu;rp lian;ef xi;dd	29530
@@ -678257,7 +678257,7 @@ columns:
 预定房间	yu;pm ding;ie fang;qf jian;ov	0
 预定新兵	yu;pm ding;ie xin;bp bing;uf	29271
 预定方式	yu;pm ding;ie fang;ff shi;dh,ha,ap	0
-预定时间	yu;pm ding;ie shi;vk jian;ov	43167
+预定时间	yu;pm ding;ie shi;vk jian;ov	24950
 预定服务	yu;pm ding;ie fu;ll wu;ju	0
 预定机票	yu;pm ding;ie ji;wi piao;pf	1
 预定海域	yu;pm ding;ie hai;kh yu;gd,gh,ga	30632
@@ -682184,7 +682184,7 @@ columns:
 食品管理	shi;eh pin;oo guan;nd li;ag	33170
 食品类别	shi;eh pin;oo lei;lx bie;oi	32582
 食品类目	shi;eh pin;oo lei;lx mu;ss	30142
-食品级	shi;eh pin;oo ji;eh	42275
+食品级	shi;eh pin;oo ji;eh	35333
 食品级别	shi;eh pin;oo ji;eh bie;oi	29777
 食品经营	shi;eh pin;oo jing;ep ying;zo	35268
 食品综合	shi;eh pin;oo zong;ef he;eo	31185
@@ -685063,7 +685063,7 @@ columns:
 马上就做	ma;zz shang;pd,pu jiu;ih zuo;xj	32250
 马上就办	ma;zz shang;pd,pu jiu;ih ban;uf	34229
 马上就吃	ma;zz shang;pd,pu jiu;ih chi;or	0
-马上就回	ma;zz shang;pd,pu jiu;ih hui;no	36553
+马上就回	ma;zz shang;pd,pu jiu;ih hui;no	34521
 马上就睡	ma;zz shang;pd,pu jiu;ih shui;sg	31466
 马上就走	ma;zz shang;pd,pu jiu;ih zou;qq,ge	33959
 马上帮	ma;zz shang;pd,pu bang;uy,ay	33959
@@ -688598,7 +688598,7 @@ columns:
 高开叉裙	gao;io kai;dz,dp,up cha;lh qun;ho	0
 高开后	gao;io kai;dz,dp,up hou;uo	34933
 高开太多	gao;io kai;dz,dp,up tai;xh duo;ff	0
-高开衩	gao;io kai;dz,dp,up cha;hh	26113
+高开衩	gao;io kai;dz,dp,up cha;hh	23947
 高开道	gao;io kai;dz,dp,up dao;fq	32531
 高开震荡	gao;io kai;dz,dp,up zhen;yh dang;zu	33567
 高开高走	gao;io kai;dz,dp,up gao;io zou;qq,ge	35351
@@ -697138,8 +697138,8 @@ columns:
 黑黄相间	hei;nn huang;zf xiang;ws jian;ov	31637
 黑黄色	hei;nn huang;zf se;gt	32153
 黑黑瘦瘦	hei;nn hei;nn shou;ml shou;ml	32345
-黑黑黑	hei;nn hei;nn hei;nn	5725
-黑黑黑黑	hei;nn hei;nn hei;nn hei;nn	5725
+黑黑黑	hei;nn hei;nn hei;nn	9
+黑黑黑黑	hei;nn hei;nn hei;nn hei;nn	5
 黑鼻头	hei;nn bi;sp,sz tou;hx	30284
 黑齿常之	hei;nn chi;rp chang;hy zhi;hh	0
 黑龙一族	hei;nn long;sh,dh yi;dd zu;fx	30206
