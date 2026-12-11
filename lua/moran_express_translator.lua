@@ -159,7 +159,7 @@ function top.func(input, seg, env)
 
     -- ===== 整句'简码'整句'简码 分段拼接 =====
     -- 整句词库不含简词(原版干净)；想用简词时按 Shift 插 ' 分段：
-    -- 奇数段查整句、偶数段查简词，拼成一个候选置顶。
+    -- 每段先查整句再查简词，谁有词用谁；末尾段没打完就跳过，保留已拼部分。
     if input:find("'", 1, true) and env.quick ~= nil then
         local parts = {}
         for seg_text in input:gmatch("([^']*)") do
@@ -170,14 +170,19 @@ function top.func(input, seg, env)
             local ok = true
             for i, piece in ipairs(parts) do
                 local text = nil
-                if i % 2 == 1 then
-                    for c in moran.query_translation(env.smart, piece, seg, nil) do text = c.text; break end
-                else
+                -- 不按段号奇偶死分：每段先查整句、再查简词，谁有词用谁
+                for c in moran.query_translation(env.smart, piece, seg, nil) do text = c.text; break end
+                if not text then
                     for c in moran.query_translation(env.quick, piece, seg, nil) do text = c.text; break end
                 end
-                if text then combined = combined .. text else ok = false; break end
+                if text then
+                    combined = combined .. text
+                else
+                    -- 末尾段可能还没打完，跳过它，保留已能拼好的部分，候选栏不空
+                    ok = false
+                end
             end
-            if ok and combined ~= "" then
+            if combined ~= "" then
                 local merged = Candidate("sentence", seg._start, seg._end, combined, "")
                 merged.quality = 1000
                 yield(merged)
