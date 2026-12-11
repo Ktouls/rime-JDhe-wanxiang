@@ -108,7 +108,7 @@ smart:
   enable_completion: false
   enable_sentence: true
   enable_user_dict: true
-  initial_quality: 1.2
+  initial_quality: 7
   comment_format:
     - xform/^.*$//
   core_word_length: 4
