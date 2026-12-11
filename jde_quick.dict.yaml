@@ -1,0 +1,8 @@
+# 简词表编译入口：引用 cn_dicts/pinyin/jde_quick
+---
+name: jde_quick
+version: "9.3-wanxiang"
+sort: by_weight
+import_tables:
+  - cn_dicts/pinyin/jde_quick
+...

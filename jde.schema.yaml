@@ -12,6 +12,7 @@ schema:
     - 简单
   language: zh
   dependencies:
+    - jde_quick
     - jde_fixed
     - jdh_sentence
     - jde_pinyin
@@ -117,6 +118,18 @@ smart:
   disable_user_dict_for_patterns:
     - "^[a-z]$"
     - "^[a-z]{2}$"
+
+# 简词独立翻译器（分段拼接时按需查简码）
+quick:
+  dictionary: jde_quick
+  prism: jde_quick
+  enable_encoder: false
+  enable_sentence: false
+  enable_completion: false
+  enable_user_dict: false
+  initial_quality: 1
+  comment_format:
+    - xform/^.*$//
 
 # 魔然控制参数（同步自 rimeinn/rime-JDhe）
 moran:

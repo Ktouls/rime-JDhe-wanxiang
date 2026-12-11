@@ -1,0 +1,26 @@
+# 简词表独立编译入口（分段拼接时 quick translator 使用）
+schema:
+  schema_id: jde_quick
+  name: 简词表
+  version: "9.3"
+  language: zh
+
+engine:
+  processors: [ascii_composer, speller, selector, navigator, express_editor]
+  segmentors: [ascii_segmentor, abc_segmentor, fallback_segmentor]
+  translators:
+    - script_translator
+  filters:
+    - uniquifier
+
+speller:
+  alphabet: zyxwvutsrqponmlkjihgfedcba
+  delimiter: " '"
+  max_code_length: 8
+
+translator:
+  dictionary: jde_quick
+  prism: jde_quick
+  enable_completion: false
+  enable_sentence: false
+  enable_user_dict: false

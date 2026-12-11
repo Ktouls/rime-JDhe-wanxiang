@@ -87,6 +87,7 @@ function top.init(env)
     -- Rime 組件
     env.fixed = Component.Translator(env.engine, "", "table_translator@fixed")
     env.smart = Component.Translator(env.engine, "", "script_translator@smart")
+    env.quick = Component.Translator(env.engine, "", "table_translator@quick")
     env.rfixed = moran.Thunk(function()
             return ReverseLookup(env.engine.schema.config:get_string("fixed/dictionary") or "moran_fixed")
     end)
@@ -137,6 +138,7 @@ end
 function top.fini(env)
     env.fixed = nil
     env.smart = nil
+    env.quick = nil
     env.rfixed = nil
     env.output_injected_secondary = nil
     collectgarbage()
@@ -154,6 +156,35 @@ function top.func(input, seg, env)
     local inflexible = env.engine.context:get_option("inflexible")
     local indicator = env.quick_code_indicator
     local suppress_smart = env.disable_sentence_candidates_upto >= input_len
+
+    -- ===== 整句'简码'整句'简码 分段拼接 =====
+    -- 整句词库不含简词(原版干净)；想用简词时按 Shift 插 ' 分段：
+    -- 奇数段查整句、偶数段查简词，拼成一个候选置顶。
+    if input:find("'", 1, true) and env.quick ~= nil then
+        local parts = {}
+        for seg_text in input:gmatch("([^']*)") do
+            if seg_text ~= "" then table.insert(parts, seg_text) end
+        end
+        if #parts > 1 then
+            local combined = ""
+            local ok = true
+            for i, piece in ipairs(parts) do
+                local text = nil
+                if i % 2 == 1 then
+                    for c in moran.query_translation(env.smart, piece, seg, nil) do text = c.text; break end
+                else
+                    for c in moran.query_translation(env.quick, piece, seg, nil) do text = c.text; break end
+                end
+                if text then combined = combined .. text else ok = false; break end
+            end
+            if ok and combined ~= "" then
+                local merged = Candidate("sentence", seg._start, seg._end, combined, "")
+                merged.quality = 1000
+                yield(merged)
+            end
+        end
+    end
+    -- ===== 分段拼接结束 =====
 
     -- 用戶尚未選過字時，調用碼表。
     local is_sentence_making = not (env.engine.context.input == input)
