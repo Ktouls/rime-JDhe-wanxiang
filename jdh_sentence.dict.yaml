@@ -12,4 +12,5 @@ import_tables:
   - cn_dicts/pinyin/tencent
   - cn_dicts/pinyin/moe
   - cn_dicts/my_user
+  - cn_dicts/pinyin/jde_quick  # 简词表：让整句能用简码分词
 ...
