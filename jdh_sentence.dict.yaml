@@ -5,6 +5,7 @@ name: jdh_sentence
 version: "9.3-wanxiang"
 sort: by_weight
 import_tables:
+  - cn_dicts/jde/jde  # 简单鹤单字全码(师=uipy等)，补整句断词
   - cn_dicts/pinyin/8105
   - cn_dicts/pinyin/41448
   - cn_dicts/pinyin/base
