@@ -45,14 +45,15 @@ def main():
                 except: pass
 
     def pct_map(freq):
-        # 词 -> 归一化分(0-100000)：log频率相对该库词频范围的位置
+        # 词 -> 标准化 log 频率分：用 z-score 对齐分布(消除两库分布形状/量级差异)
+        # score = 50000 + (logfreq - mean) / std * 15000，截断到0-100000
         logs={w:math.log10(v+1) for w,v in freq.items()}
-        vals=sorted(logs.values())
-        lo=vals[int(len(vals)*0.01)]   # 1%分位作下限，避免长尾极端值
-        hi=vals[int(len(vals)*0.99999)]  # 近似最大值作上限，保留超高频词区分度
+        vals=list(logs.values())
+        mean=sum(vals)/len(vals)
+        std=(sum((x-mean)**2 for x in vals)/len(vals))**0.5 or 1
         out={}
         for w,lv in logs.items():
-            out[w]=max(0,min(100000,int((lv-lo)/(hi-lo)*100000)))
+            out[w]=max(0,min(100000,int(50000+(lv-mean)/std*15000)))
         return out
     wx_pct=pct_map(wx_freq)
     ice_pct=pct_map(ice_freq)
