@@ -38,6 +38,7 @@ FILES = [
     "cn_dicts/pinyin/moe.dict.yaml",
     "cn_dicts/pinyin/tencent.dict.yaml",
     "cn_dicts/pinyin/words.dict.yaml",
+    "cn_dicts/pinyin/jde_quick.dict.yaml",  # jdh_sentence 整句词库依赖
     "lua/chaifen_toggle.lua",
     "lua/moran.lua",
     "lua/moran_express_translator.lua",
