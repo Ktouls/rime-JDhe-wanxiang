@@ -28,29 +28,45 @@ def main():
     args=ap.parse_args()
     wx_freq=load_wx_freq(args.wx)
     print(f'万象词频表: {len(wx_freq)} 词')
-    # 万象词频与雾凇词频都是真实频率，但标尺不同：
-    # - 两者都有的词：用万象（归一到万象分数档）
-    # - 雾凇特有的词：用雾凇词频归一后统一降档，排在万象词之后
+    # 两个词库都是真实词频，但标尺/分布不同。用「百分位排名」统一标尺后融合：
+    # 一个词在各自词库中所处的百分位(0-1)是可比的，取两者平均即平衡点。
+    # 只有一个库收录的词，用该库百分位（降权一点，因缺乏交叉验证）。
     import math
-    score={w:min(99999,int(math.log10(v+1)*12000)) for w,v in wx_freq.items() if v>0}
-    wx_min=min(score.values()) if score else 0  # 万象最低分
+    wx_freq=load_wx_freq(args.wx)
+    ice_freq={}
     ice_path=os.path.join(args.ice,'cn_dicts/base.dict.yaml')
-    ice_n=0
     if os.path.exists(ice_path):
         for line in open(ice_path,encoding='utf-8'):
             parts=line.rstrip('\n').split('\t')
             if len(parts)>=3 and parts[0] and not parts[0].startswith('#'):
                 try:
                     v=int(parts[2])
-                    if v<=0: continue
-                    if parts[0] in score:
-                        continue  # 万象已有的词，用万象词频，不覆盖
-                    # 雾凇特有：log归一后压到万象最低分以下，内部仍按雾凇词频排序
-                    sc=int(math.log10(v+1)*12000)
-                    score[parts[0]]=max(1, wx_min - 1000 + sc//100)
-                    ice_n+=1
+                    if v>0 and v>ice_freq.get(parts[0],0): ice_freq[parts[0]]=v
                 except: pass
-        print(f'雾凇特有词降档补充: {ice_n} 词, 合并后 {len(score)} 词')
+
+    def pct_map(freq):
+        # 词 -> 归一化分(0-100000)：log频率相对该库词频范围的位置
+        logs={w:math.log10(v+1) for w,v in freq.items()}
+        vals=sorted(logs.values())
+        lo=vals[int(len(vals)*0.01)]   # 1%分位作下限，避免长尾极端值
+        hi=vals[int(len(vals)*0.99999)]  # 近似最大值作上限，保留超高频词区分度
+        out={}
+        for w,lv in logs.items():
+            out[w]=max(0,min(100000,int((lv-lo)/(hi-lo)*100000)))
+        return out
+    wx_pct=pct_map(wx_freq)
+    ice_pct=pct_map(ice_freq)
+    score={}
+    allw=set(wx_pct)|set(ice_pct)
+    for w in allw:
+        a=wx_pct.get(w); b=ice_pct.get(w)
+        if a is not None and b is not None:
+            score[w]=(a+b)//2            # 两库都有：平均，互为印证
+        elif a is not None:
+            score[w]=int(a*0.85)         # 只万象有：轻度降权
+        else:
+            score[w]=int(b*0.80)         # 只雾凇有：降权更多
+    print(f'融合词频表: {len(score)} 词（两库都有 {len(set(wx_pct)&set(ice_pct))}）')
 
     files=['base','tencent','8105','moe','words','41448']
     total=0; matched=0
