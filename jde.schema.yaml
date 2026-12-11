@@ -105,7 +105,7 @@ fixed:
 smart:
   dictionary: jdh_sentence
   prism: jdh_sentence
-  enable_completion: true
+  enable_completion: false
   enable_sentence: true
   enable_user_dict: true
   initial_quality: 1.2
