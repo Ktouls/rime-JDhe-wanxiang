@@ -112,7 +112,7 @@ smart:
   comment_format:
     - xform/^.*$//
   core_word_length: 4
-  max_word_length: 10
+  max_word_length: 7
   spelling_hints: 0
   disable_user_dict_for_patterns:
     - "^[a-z]$"
@@ -236,3 +236,7 @@ melt_eng:
 recognizer_secondary:
   patterns:
     english: '(^[A-Za-z]{4}[A-Za-z]*)|(^[A-Z][A-Za-z]*)|(^[a-z][A-Z][a-zA-Z]*)|(^[a-z][a-z][A-Z][a-zA-Z]*)'
+
+# 候选每页数量
+menu:
+  page_size: 6
