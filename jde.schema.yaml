@@ -238,6 +238,7 @@ grammar:
 
 # 中英混输：英文翻译器（输入≥4英文字母或含大写时触发）
 melt_eng:
+  tag: english
   dictionary: melt_eng
   enable_sentence: false
   enable_user_dict: false
