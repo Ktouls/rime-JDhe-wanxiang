@@ -44,13 +44,14 @@
 
 ## 英文输入（English 方案）
 
-仓库内置独立英文方案 **English**（`english.schema.yaml` + `english.dict.yaml`，约 5.8 万词，来源 [rime-english](https://github.com/sdadonkey/rime-english) / ECDICT）。
+仓库内置独立英文方案 **English**（`english.schema.yaml` + `english.dict.yaml`，74 万词，来源 [rime-easy-en](https://github.com/BlindingDark/rime-easy-en)）。
 
 - 部署后在方案选单选择「English」即可当英文键盘用
 - 输入字母出英文单词候选（前缀补全），例如打 `hel` 出 `hello`
+- **连写自动切分**：打 `helloworld` 直接给出 `hello world` 候选；连续输入时词组间自动补空格。由 `lua/english_split.lua`（词频 DP 分词）+ `lua/english_spacing.lua`（前导空格）+ `lua/en_freq.lua`（从词库提取的常用词频表）实现，无需外部分词库。开关 `english_split` 可关。
 - 词库由自动更新每天从上游重新生成
 
-说明：简单鹤是小鹤双拼+字根的音形方案，中文整句里混入英文单词会与编码冲突，所以英文用独立的 English 方案。
+说明：简单鹤是小鹤双拼+字根的音形方案，中文整句里混入英文单词会与编码冲突，所以英文用独立的 English 方案；简单鹤方案内另通过 `melt_eng` 提供受控的中英混输（≥4 字母或含大写才触发）。
 
 ## 自动跟随万象更新
 

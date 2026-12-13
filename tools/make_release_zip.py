@@ -42,6 +42,9 @@ FILES = [
     "cn_dicts/pinyin/words.dict.yaml",
     "cn_dicts/pinyin/jde_quick.dict.yaml",  # jdh_sentence 整句词库依赖
     "lua/chaifen_toggle.lua",
+    "lua/english_spacing.lua",
+    "lua/english_split.lua",
+    "lua/en_freq.lua",
     "lua/moran.lua",
     "lua/moran_express_translator.lua",
     "lua/moran_hint_filter.lua",

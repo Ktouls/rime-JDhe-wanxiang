@@ -19,6 +19,9 @@ switches:
   - name: english_spacing
     reset: 1
     states: [ 空格关, 空格开 ]
+  - name: english_split
+    reset: 1
+    states: [ 切分关, 切分开 ]
   - name: ascii_punct
     reset: 1
     states: [ 。，, ．， ]
@@ -41,6 +44,7 @@ engine:
     - table_translator
     - punct_translator
   filters:
+    - lua_filter@*english_split
     - lua_filter@*english_spacing
 
 translator:
