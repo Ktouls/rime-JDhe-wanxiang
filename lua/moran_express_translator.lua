@@ -170,10 +170,20 @@ function top.func(input, seg, env)
             local ok = true
             for i, piece in ipairs(parts) do
                 local text = nil
-                -- 不按段号奇偶死分：每段先查整句、再查简词，谁有词用谁
-                for c in moran.query_translation(env.smart, piece, seg, nil) do text = c.text; break end
-                if not text then
-                    for c in moran.query_translation(env.quick, piece, seg, nil) do text = c.text; break end
+                -- 短段(<=3字母)是简码：先查主词库fixed(与单打同序,urf=输入法首选),
+                -- 再查简词表quick补充,最后smart兜底。避免取到quick里权重更高的杀人犯。
+                -- 长段是整句：先smart,再fixed,quick兜底。
+                local order
+                if #piece <= 3 then
+                    order = {env.fixed, env.quick, env.smart}
+                else
+                    order = {env.smart, env.fixed, env.quick}
+                end
+                for _, tr in ipairs(order) do
+                    if tr then
+                        for c in moran.query_translation(tr, piece, seg, nil) do text = c.text; break end
+                    end
+                    if text then break end
                 end
                 if text then
                     combined = combined .. text
