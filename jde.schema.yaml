@@ -29,15 +29,15 @@ switches:
     states: [ 不拆, 扌斥 ]
   - name: inflexible
     reset: 1
-  - name: context_reorder
-    reset: 1
-    states: [ 上下文关, 上下文开 ]
+  - options: [user_predict_off, user_predict_reorder, user_predict_post]
+    reset: 2
+    states: [ 关闭预测, 上下文调频, 弹出预测 ]
 
 engine:
   processors:
     - lua_processor@*chaifen_toggle
     - lua_processor@*moran_pin*pin_processor
-    - lua_processor@*wanxiang.context_reorder*P
+    - lua_processor@*wanxiang.user_predict*P  # 上下文学习与预测开关
     - ascii_composer
     - recognizer
     - key_binder
@@ -56,6 +56,7 @@ engine:
     - punct_segmentor
     - fallback_segmentor
   translators:
+    - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator
     - table_translator@pinyin_lookup
     - table_translator@radical_lookup
@@ -69,7 +70,7 @@ engine:
     - lua_filter@*moran_hint_filter
     - reverse_lookup_filter@jde_rev
     - lua_filter@*moran_pin*pin_filter
-    - lua_filter@*wanxiang.context_reorder*F
+    - lua_filter@*wanxiang.user_predict*F  # 输入编码后的上下文调频
     - simplifier@chaifen
     - uniquifier
 
@@ -221,10 +222,23 @@ punctuator:
   half_shape:
     '"': {pair: ["“", "”"]}
 
-# 上下文调频：学习真实上屏习惯（1-Gram/2-Gram），常用词越用越靠前
-context_reorder:
-  db_name: context_reorder
+# 上下文预测：弹出下一词联想 + 上下文调频（v18.4.0 user_predict）
+user_predict:
+  db_name: predict
+  max_candidates: 5
+  max_predictions: 3
+  enable_fallback_reorder: false
   context_timeout: 5000
+  max_context_length: 8
+  custom_classifiers:
+    - 个只名位口人头匹条群批伙多
+    - 张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆
+    - 双对副套打串束排阵堆叠摞扎
+    - 杯瓶盒包份碗锅盆桶袋罐盘
+    - 次场局回趟顿番遍声项宗桩款步招
+    - 年月天周岁秒分刻代期届任夜季
+    - 本册篇首句段卷幅节堂门帖字行
+    - 米寸尺里斤两吨克升元角毛笔百千万亿
 
 # 语法模型：提升整句候选的合理性（万象 48GB 语料模型）
 grammar:

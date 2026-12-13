@@ -54,7 +54,7 @@ FILES = [
     "lua/zrmdb.txt",
     "lua/wanxiang/wanxiang.lua",
     "lua/wanxiang/userdb.lua",
-    "lua/wanxiang/context_reorder.lua",
+    "lua/wanxiang/user_predict.lua",
     "opencc/jdh_cf.json",
     "opencc/jdh_cf.ocd2",
     "fonts/ChaiPUA.ttf",
