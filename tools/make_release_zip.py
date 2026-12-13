@@ -69,6 +69,11 @@ FILES = [
     "hot_words.dict.yaml",
     "english.dict.yaml",
     "english.schema.yaml",
+    # 中英混输（jde.schema 引用 melt_eng，缺这些会导致部署报缺失）
+    "melt_eng.dict.yaml",
+    "melt_eng.schema.yaml",
+    "en_dicts/en.dict.yaml",
+    "en_dicts/en_ext.dict.yaml",
 ]
 
 PACKAGES = [
