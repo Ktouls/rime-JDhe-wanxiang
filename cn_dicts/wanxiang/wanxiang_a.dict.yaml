@@ -439,7 +439,6 @@ sort: by_weight
 白读	bddu	-9998230
 百多	bddo	-9998196
 白俄	bdee	-9998210
-百二	bder	-9998542
 拜尔	bder	-9998688
 百发	bdfa	-9998230
 摆法	bdfa	-9998290
@@ -2652,7 +2651,6 @@ sort: by_weight
 产油	ijyz	-9996260
 禅语	ijyu	-9998570
 潺湲	ijyr	-9998600
-常爱	ihai	-9998628
 唱罢	ihba	-9993635
 长板	ihbj	-9993157
 厂办	ihbj	-9995375
@@ -2707,7 +2705,6 @@ sort: by_weight
 长跪	ihgv	-9996935
 常轨	ihgv	-9998001
 厂规	ihgv	-9997980
-昌国	ihgo	-9998873
 长航	ihhh	-9995225
 常喝	ihhe	-9992275
 常和	ihho	-9990750
@@ -2968,7 +2965,7 @@ sort: by_weight
 车线	iexm	-9995159
 车游	ieyz	-9998776
 车源	ieyr	-9998889
-车在	iez	-9997950
+车在	iez	-9998949
 车重	ieis	-9997778
 车资	iezi	-9996970
 车走	iez	-9991280
@@ -5197,7 +5194,6 @@ sort: by_weight
 底楼	dilz	-9992535
 敌楼	dilz	-9996305
 的卢	delu	-9989165
-地埋	demd	-9998952
 低密	dimi	-9998902
 抵免	dimm	-9987640
 涤棉	dimm	-9992015
@@ -5209,7 +5205,7 @@ sort: by_weight
 堤内	dinw	-9998715
 低扭	dinq	-9997515
 迪欧	diou	-9998862
-地平	depk	-9998528
+地平	depk	-9998602
 地气	deqi	-9993540
 底漆	diqi	-9996764
 地契	deqi	-9997505
@@ -5251,7 +5247,6 @@ sort: by_weight
 低维	diww	-9997778
 地问	dewf	-9994445
 底纹	diwf	-9993030
-低涡	digo	-9998938
 底物	diwu	-9994130
 抵牾	diwu	-9998770
 弟媳	dixi	-9996455
@@ -5313,7 +5308,7 @@ sort: by_weight
 滇池	dmii	-9978420
 典出	dmi	-9998156
 点处	dmiu	-9998253
-点此	dmc	-9995488
+点此	dmc	-9998889
 点醋	dmcu	-9998938
 点档	dmdh	-9998956
 电导	dmdc	-9993705
@@ -5342,7 +5337,6 @@ sort: by_weight
 点好	dmhc	-9982010
 垫好	dmhc	-9998820
 点红	dmhs	-9998767
-点会	dmh	-9998646
 点货	dmho	-9998280
 电机	dmji	-9762060
 电极	dmji	-9933390
@@ -5358,7 +5352,6 @@ sort: by_weight
 电浆	dmjl	-9998220
 点胶	dmjn	-9997110
 电教	dmjn	-9995795
-点酒	dmjq	-9998736
 点卡	dmka	-9948410
 电卡	dmka	-9994841
 电抗	dmkh	-9997675
@@ -5566,7 +5559,7 @@ sort: by_weight
 鼎立	dkli	-9985505
 定例	dkli	-9998215
 丁零	dklk	-9996667
-订明	dkmk	-9998690
+订明	dkmk	-9998756
 丁某	dkmz	-9995170
 丁目	dkmu	-9998623
 顶篷	dkpg	-9997805
@@ -5581,7 +5574,6 @@ sort: by_weight
 盯视	dkui	-9997470
 顶事	dkui	-9998850
 订书	dkuu	-9993090
-顶死	dksi	-9998978
 盯死	dksi	-9990980
 丁酸	dksr	-9994404
 顶他	dkta	-9998900
@@ -25875,9 +25867,9 @@ sort: by_weight
 通览	tslj	-9997025
 通栏	tslj	-9986635
 通廊	tslh	-9997830
-痛了	tsle	-9979500
-捅了	tsle	-9990220
 通了	tsle	-9952330
+捅了	tsle	-9990220
+痛了	tsle	-9979500
 酮类	tslw	-9996285
 桶里	tsli	-9991112
 同里	tsli	-9998820
